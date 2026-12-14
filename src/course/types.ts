@@ -36,6 +36,16 @@ export interface CourseManifest {
   icon?: string;
   /** Unit ids, in learning order. Each must have a file in units/<id>.json. */
   units: string[];
+  /** Where the material comes from. Required when content is taken from outside sources. */
+  credits?: Credit[];
+}
+
+export interface Credit {
+  /** Source name, e.g. "Tatoeba". */
+  name: string;
+  url: string;
+  /** License of the material taken from this source, e.g. "CC BY 2.0 FR". */
+  license: string;
 }
 
 export interface VocabularyItem {
@@ -50,6 +60,10 @@ export interface VocabularyItem {
   notes?: string;
   /** Path to an audio file relative to the course folder, e.g. "audio/ciao.mp3". */
   audio?: string;
+  /** Credit for this item when it comes from an outside source, e.g. "Tatoeba #4567 by alice". */
+  attribution?: string;
+  /** Link to the original, e.g. the Tatoeba sentence page. */
+  sourceUrl?: string;
 }
 
 export interface MultipleChoiceExercise {

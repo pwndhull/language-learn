@@ -1,5 +1,6 @@
 import type { Course, Lesson, Unit } from "../course/types";
 import { href } from "../router";
+import { Credits } from "./Credits";
 
 /**
  * Step 1 shows a lesson's content. Interactive exercises and spaced repetition
@@ -24,8 +25,15 @@ export function LessonPage({ course, unit, lesson }: { course: Course; unit: Uni
           {lesson.vocabulary.map((v) => (
             <tr key={v.id}>
               <td lang={course.target}><strong>{v.term}</strong></td>
-              <td>{v.translation}</td>
-              <td className="muted">{v.notes}</td>
+              <td lang={course.source}>{v.translation}</td>
+              <td className="muted">
+                {v.notes}
+                {v.attribution && (
+                  <small className="attribution">
+                    {v.sourceUrl ? <a href={v.sourceUrl} target="_blank" rel="noreferrer">{v.attribution}</a> : v.attribution}
+                  </small>
+                )}
+              </td>
             </tr>
           ))}
         </tbody>
@@ -34,6 +42,7 @@ export function LessonPage({ course, unit, lesson }: { course: Course; unit: Uni
         <strong>Practice is coming soon.</strong> This lesson has {lesson.exercises.length} exercises ready; the
         interactive practice mode is the next part we're building.
       </div>
+      <Credits credits={course.credits} />
     </>
   );
 }
