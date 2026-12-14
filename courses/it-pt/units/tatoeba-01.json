@@ -1,0 +1,683 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1003624",
+          "term": "E tu?",
+          "translation": "E você?",
+          "attribution": "Tatoeba #1003624 by Guybrush88; translation #1197486 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003624"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "Te amo.",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #369537 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389",
+          "alternatives": [
+            "Amo você.",
+            "Amo a ti.",
+            "Eu te amo."
+          ]
+        },
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "Não sei.",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #331975 by fabioedri",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606",
+          "alternatives": [
+            "Eu não sei."
+          ]
+        },
+        {
+          "id": "tatoeba-2190375",
+          "term": "È cibo.",
+          "translation": "É comida.",
+          "attribution": "Tatoeba #2190375 by Guybrush88; translation #5146915 by bill",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190375"
+        },
+        {
+          "id": "tatoeba-4562066",
+          "term": "È ateo.",
+          "translation": "É um ateu.",
+          "attribution": "Tatoeba #4562066 by Guybrush88; translation #6394895 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4562066"
+        },
+        {
+          "id": "tatoeba-375326",
+          "term": "Sì, due.",
+          "translation": "Sim, dois.",
+          "attribution": "Tatoeba #375326 by Pharamp; translation #1198140 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/375326"
+        },
+        {
+          "id": "tatoeba-395849",
+          "term": "Chi sei?",
+          "translation": "Quem é você?",
+          "attribution": "Tatoeba #395849 by Pharamp; translation #378454 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/395849"
+        },
+        {
+          "id": "tatoeba-531442",
+          "term": "Lo vivo.",
+          "translation": "Eu vivo isso.",
+          "attribution": "Tatoeba #531442 by Pharamp; translation #6631134 by flaviodesousa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/531442"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E tu?\"",
+          "choices": [
+            "Te amo.",
+            "Não sei.",
+            "E você?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ti amo.",
+          "direction": "to-source",
+          "answers": [
+            "Te amo.",
+            "Amo você.",
+            "Amo a ti.",
+            "Eu te amo.",
+            "Eu amo você.",
+            "Eu amo você!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Não sei.",
+          "direction": "to-target",
+          "answers": [
+            "Non so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È cibo.",
+          "answers": [
+            "È cibo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È ateo.\"",
+          "choices": [
+            "É um ateu.",
+            "E você?",
+            "Te amo."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sì, due.",
+          "direction": "to-source",
+          "answers": [
+            "Sim, dois."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Quem é você?",
+          "direction": "to-target",
+          "answers": [
+            "Chi sei?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo vivo.",
+          "answers": [
+            "Lo vivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-664274",
+          "term": "È amore?",
+          "translation": "É amor?",
+          "attribution": "Tatoeba #664274 by Guybrush88; translation #1053070 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/664274"
+        },
+        {
+          "id": "tatoeba-1115448",
+          "term": "Vai via.",
+          "translation": "Vá embora.",
+          "attribution": "Tatoeba #1115448 by Guybrush88; translation #1458151 by roger_rf",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1115448"
+        },
+        {
+          "id": "tatoeba-1836942",
+          "term": "È pazza?",
+          "translation": "Estás louca?",
+          "attribution": "Tatoeba #1836942 by Guybrush88; translation #8234321 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1836942"
+        },
+        {
+          "id": "tatoeba-2194139",
+          "term": "Ti odio!",
+          "translation": "Te odeio.",
+          "attribution": "Tatoeba #2194139 by Guybrush88; translation #828928 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2194139",
+          "alternatives": [
+            "Eu te odeio."
+          ]
+        },
+        {
+          "id": "tatoeba-2595379",
+          "term": "È Tokyo.",
+          "translation": "É Tóquio.",
+          "attribution": "Tatoeba #2595379 by Guybrush88; translation #5571652 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2595379"
+        },
+        {
+          "id": "tatoeba-3881722",
+          "term": "Lo odio.",
+          "translation": "Eu odeio ele.",
+          "attribution": "Tatoeba #3881722 by Guybrush88; translation #4953780 by Noktuo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3881722"
+        },
+        {
+          "id": "tatoeba-4257754",
+          "term": "È rossa.",
+          "translation": "É vermelha.",
+          "attribution": "Tatoeba #4257754 by Guybrush88; translation #4686862 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4257754"
+        },
+        {
+          "id": "tatoeba-5292937",
+          "term": "Sei qui.",
+          "translation": "Tu estás aqui.",
+          "attribution": "Tatoeba #5292937 by Guybrush88; translation #12010639 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5292937"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È amore?\"",
+          "choices": [
+            "Vá embora.",
+            "Estás louca?",
+            "É amor?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Vai via.",
+          "direction": "to-source",
+          "answers": [
+            "Vá embora."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Estás louca?",
+          "direction": "to-target",
+          "answers": [
+            "È pazza?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ti odio!",
+          "answers": [
+            "Ti odio!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È Tokyo.\"",
+          "choices": [
+            "Vá embora.",
+            "É amor?",
+            "É Tóquio."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo odio.",
+          "direction": "to-source",
+          "answers": [
+            "Eu odeio ele."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "É vermelha.",
+          "direction": "to-target",
+          "answers": [
+            "È rossa."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei qui.",
+          "answers": [
+            "Sei qui."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "Phrases 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4380",
+          "term": "E allora?",
+          "translation": "E então?",
+          "attribution": "Tatoeba #4380 by Pharamp; translation #1198123 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4380"
+        },
+        {
+          "id": "tatoeba-4515",
+          "term": "Dove vai?",
+          "translation": "Para onde você está indo?",
+          "attribution": "Tatoeba #4515 by Guybrush88; translation #405091 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4515"
+        },
+        {
+          "id": "tatoeba-376172",
+          "term": "Dove sei?",
+          "translation": "Onde estás?",
+          "attribution": "Tatoeba #376172 by martin; translation #920633 by zvaigzne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376172",
+          "alternatives": [
+            "Onde você está?"
+          ]
+        },
+        {
+          "id": "tatoeba-392313",
+          "term": "So tutto.",
+          "translation": "Eu sei de tudo.",
+          "attribution": "Tatoeba #392313 by Guybrush88; translation #397708 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/392313"
+        },
+        {
+          "id": "tatoeba-397488",
+          "term": "Di nulla.",
+          "translation": "De nada.",
+          "attribution": "Tatoeba #397488 by Pharamp; translation #380433 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/397488"
+        },
+        {
+          "id": "tatoeba-653767",
+          "term": "Sto bene.",
+          "translation": "Eu vou bem.",
+          "attribution": "Tatoeba #653767 by Guybrush88; translation #1201135 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/653767"
+        },
+        {
+          "id": "tatoeba-978329",
+          "term": "Vive qui?",
+          "translation": "Ele mora aqui?",
+          "attribution": "Tatoeba #978329 by riccioberto; translation #379004 by ignea",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/978329"
+        },
+        {
+          "id": "tatoeba-1054019",
+          "term": "Non fuma.",
+          "translation": "Ele não fuma.",
+          "attribution": "Tatoeba #1054019 by Guybrush88; translation #406534 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1054019"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E allora?\"",
+          "choices": [
+            "Para onde você está indo?",
+            "Onde estás?",
+            "E então?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove vai?",
+          "direction": "to-source",
+          "answers": [
+            "Para onde você está indo?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Onde estás?",
+          "direction": "to-target",
+          "answers": [
+            "Dove sei?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "So tutto.",
+          "answers": [
+            "So tutto."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Di nulla.\"",
+          "choices": [
+            "De nada.",
+            "Para onde você está indo?",
+            "E então?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sto bene.",
+          "direction": "to-source",
+          "answers": [
+            "Eu vou bem."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ele mora aqui?",
+          "direction": "to-target",
+          "answers": [
+            "Vive qui?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non fuma.",
+          "answers": [
+            "Non fuma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "Phrases 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1061307",
+          "term": "È sabato.",
+          "translation": "É sábado.",
+          "attribution": "Tatoeba #1061307 by leonardo; translation #960508 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1061307"
+        },
+        {
+          "id": "tatoeba-1255429",
+          "term": "Mi piace.",
+          "translation": "Eu gosto dele.",
+          "attribution": "Tatoeba #1255429 by Guybrush88; translation #1319219 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255429"
+        },
+        {
+          "id": "tatoeba-1300663",
+          "term": "È celibe.",
+          "translation": "É celibatário.",
+          "attribution": "Tatoeba #1300663 by maldidenti; translation #5456492 by Henrixion",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1300663"
+        },
+        {
+          "id": "tatoeba-1389088",
+          "term": "Mi sparò.",
+          "translation": "Ele atirou em mim.",
+          "attribution": "Tatoeba #1389088 by Guybrush88; translation #1313335 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389088"
+        },
+        {
+          "id": "tatoeba-1577972",
+          "term": "Odio Tom.",
+          "translation": "Odeio Tom.",
+          "attribution": "Tatoeba #1577972 by Guybrush88; translation #1693750 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1577972"
+        },
+        {
+          "id": "tatoeba-1946458",
+          "term": "Ho caldo.",
+          "translation": "Tenho calor.",
+          "attribution": "Tatoeba #1946458 by Guybrush88; translation #974408 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1946458"
+        },
+        {
+          "id": "tatoeba-2433192",
+          "term": "Ho tutto.",
+          "translation": "Tenho tudo.",
+          "attribution": "Tatoeba #2433192 by Guybrush88; translation #8263618 by iart61",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2433192"
+        },
+        {
+          "id": "tatoeba-2552668",
+          "term": "Lo sanno?",
+          "translation": "Eles sabem?",
+          "attribution": "Tatoeba #2552668 by Guybrush88; translation #5596532 by bill",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2552668"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È sabato.\"",
+          "choices": [
+            "É sábado.",
+            "É celibatário.",
+            "Eu gosto dele."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi piace.",
+          "direction": "to-source",
+          "answers": [
+            "Eu gosto dele."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "É celibatário.",
+          "direction": "to-target",
+          "answers": [
+            "È celibe."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi sparò.",
+          "answers": [
+            "Mi sparò."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Odio Tom.\"",
+          "choices": [
+            "É sábado.",
+            "Eu gosto dele.",
+            "Odeio Tom."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ho caldo.",
+          "direction": "to-source",
+          "answers": [
+            "Tenho calor."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tenho tudo.",
+          "direction": "to-target",
+          "answers": [
+            "Ho tutto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo sanno?",
+          "answers": [
+            "Lo sanno?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "Phrases 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2559860",
+          "term": "Vedo Tom.",
+          "translation": "Eu vejo o Tom.",
+          "attribution": "Tatoeba #2559860 by Guybrush88; translation #5878279 by Hic_Space",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2559860"
+        },
+        {
+          "id": "tatoeba-2731143",
+          "term": "Sono Tom.",
+          "translation": "Sou Tom.",
+          "attribution": "Tatoeba #2731143 by Guybrush88; translation #2009352 by dafp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2731143"
+        },
+        {
+          "id": "tatoeba-2764588",
+          "term": "Le piace?",
+          "translation": "Gostou?",
+          "attribution": "Tatoeba #2764588 by Guybrush88; translation #411466 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2764588",
+          "alternatives": [
+            "Ela gostou?",
+            "Você gostou?"
+          ]
+        },
+        {
+          "id": "tatoeba-3468831",
+          "term": "È meglio.",
+          "translation": "É melhor.",
+          "attribution": "Tatoeba #3468831 by Guybrush88; translation #1199914 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3468831"
+        },
+        {
+          "id": "tatoeba-3996537",
+          "term": "Che idea!",
+          "translation": "Que ideia!",
+          "attribution": "Tatoeba #3996537 by Guybrush88; translation #4740568 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3996537"
+        },
+        {
+          "id": "tatoeba-4531853",
+          "term": "È tipico.",
+          "translation": "É típico.",
+          "attribution": "Tatoeba #4531853 by Guybrush88; translation #4532045 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4531853"
+        },
+        {
+          "id": "tatoeba-4566230",
+          "term": "Tom finì.",
+          "translation": "Tom terminou.",
+          "attribution": "Tatoeba #4566230 by Guybrush88; translation #4605299 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4566230",
+          "alternatives": [
+            "O Tom terminou."
+          ]
+        },
+        {
+          "id": "tatoeba-5288308",
+          "term": "È matura.",
+          "translation": "Você é madura.",
+          "attribution": "Tatoeba #5288308 by Guybrush88; translation #12037684 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5288308"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vedo Tom.\"",
+          "choices": [
+            "Eu vejo o Tom.",
+            "Sou Tom.",
+            "Gostou?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono Tom.",
+          "direction": "to-source",
+          "answers": [
+            "Sou Tom."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Gostou?",
+          "direction": "to-target",
+          "answers": [
+            "Le piace?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È meglio.",
+          "answers": [
+            "È meglio."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Che idea!\"",
+          "choices": [
+            "Que ideia!",
+            "Sou Tom.",
+            "Eu vejo o Tom."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È tipico.",
+          "direction": "to-source",
+          "answers": [
+            "É típico."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tom terminou.",
+          "direction": "to-target",
+          "answers": [
+            "Tom finì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È matura.",
+          "answers": [
+            "È matura."
+          ]
+        }
+      ]
+    }
+  ]
+}

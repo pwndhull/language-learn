@@ -1,0 +1,679 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1561275",
+          "term": "È là.",
+          "translation": "Es ist dort.",
+          "attribution": "Tatoeba #1561275 by ninuzzo; translation #1567362 by wojchiechjola",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561275"
+        },
+        {
+          "id": "tatoeba-1561277",
+          "term": "È lì.",
+          "translation": "Es ist dort.",
+          "attribution": "Tatoeba #1561277 by ninuzzo; translation #1567362 by wojchiechjola",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561277"
+        },
+        {
+          "id": "tatoeba-401784",
+          "term": "Lo so.",
+          "translation": "Ich weiß.",
+          "attribution": "Tatoeba #401784 by Pharamp; translation #358382 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/401784"
+        },
+        {
+          "id": "tatoeba-1299278",
+          "term": "Oh no!",
+          "translation": "O nein!",
+          "attribution": "Tatoeba #1299278 by Guybrush88; translation #1806266 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1299278",
+          "alternatives": [
+            "Oh, Nein!"
+          ]
+        },
+        {
+          "id": "tatoeba-1826330",
+          "term": "È gay.",
+          "translation": "Er ist schwul.",
+          "attribution": "Tatoeba #1826330 by Guybrush88; translation #3454707 by Manfredo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826330"
+        },
+        {
+          "id": "tatoeba-5283813",
+          "term": "È qui.",
+          "translation": "Es ist hier.",
+          "attribution": "Tatoeba #5283813 by Guybrush88; translation #5284084 by bonny37",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5283813"
+        },
+        {
+          "id": "tatoeba-8542642",
+          "term": "Lo fa.",
+          "translation": "Er macht das.",
+          "attribution": "Tatoeba #8542642 by Guybrush88; translation #9004572 by wolfgangth",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8542642"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "Ich liebe dich!",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #376087 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È là.\"",
+          "choices": [
+            "Es ist dort.",
+            "Ich weiß.",
+            "Es ist dort."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È lì.",
+          "direction": "to-source",
+          "answers": [
+            "Es ist dort."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich weiß.",
+          "direction": "to-target",
+          "answers": [
+            "Lo so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Oh no!",
+          "answers": [
+            "Oh no!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È gay.\"",
+          "choices": [
+            "Es ist dort.",
+            "Es ist dort.",
+            "Er ist schwul."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È qui.",
+          "direction": "to-source",
+          "answers": [
+            "Es ist hier."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Er macht das.",
+          "direction": "to-target",
+          "answers": [
+            "Lo fa."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ti amo.",
+          "answers": [
+            "Ti amo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "Ich weiß nicht.",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #351740 by human600",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606",
+          "alternatives": [
+            "Weiß ich nicht."
+          ]
+        },
+        {
+          "id": "tatoeba-428083",
+          "term": "Mi ami?",
+          "translation": "Liebst du mich?",
+          "attribution": "Tatoeba #428083 by Pharamp; translation #379825 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/428083"
+        },
+        {
+          "id": "tatoeba-1255444",
+          "term": "È alto?",
+          "translation": "Ist er groß?",
+          "attribution": "Tatoeba #1255444 by Guybrush88; translation #4901295 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255444"
+        },
+        {
+          "id": "tatoeba-1389600",
+          "term": "Lo ama.",
+          "translation": "Sie liebt ihn.",
+          "attribution": "Tatoeba #1389600 by Guybrush88; translation #1341137 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389600"
+        },
+        {
+          "id": "tatoeba-1826333",
+          "term": "È gaio.",
+          "translation": "Er ist schwul.",
+          "attribution": "Tatoeba #1826333 by Guybrush88; translation #3454707 by Manfredo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826333"
+        },
+        {
+          "id": "tatoeba-2190375",
+          "term": "È cibo.",
+          "translation": "Dies ist Essen.",
+          "attribution": "Tatoeba #2190375 by Guybrush88; translation #1561837 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190375",
+          "alternatives": [
+            "Es ist Nahrung.",
+            "Dies ist Nahrung."
+          ]
+        },
+        {
+          "id": "tatoeba-3343633",
+          "term": "Che ho?",
+          "translation": "Was habe ich?",
+          "attribution": "Tatoeba #3343633 by bailujia; translation #362128 by Wolf",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3343633"
+        },
+        {
+          "id": "tatoeba-5185726",
+          "term": "È vile.",
+          "translation": "Er ist feige.",
+          "attribution": "Tatoeba #5185726 by Guybrush88; translation #5186924 by Sciuro_Kvar",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5185726",
+          "alternatives": [
+            "Sie ist feige.",
+            "Sie sind feige."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non so.\"",
+          "choices": [
+            "Ich weiß nicht.",
+            "Liebst du mich?",
+            "Ist er groß?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi ami?",
+          "direction": "to-source",
+          "answers": [
+            "Liebst du mich?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ist er groß?",
+          "direction": "to-target",
+          "answers": [
+            "È alto?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo ama.",
+          "answers": [
+            "Lo ama."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È gaio.\"",
+          "choices": [
+            "Liebst du mich?",
+            "Ich weiß nicht.",
+            "Er ist schwul."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È cibo.",
+          "direction": "to-source",
+          "answers": [
+            "Dies ist Essen.",
+            "Es ist Nahrung.",
+            "Dies ist Nahrung."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Was habe ich?",
+          "direction": "to-target",
+          "answers": [
+            "Che ho?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È vile.",
+          "answers": [
+            "È vile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "Phrases 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-10002780",
+          "term": "È roco.",
+          "translation": "Er ist heiser.",
+          "attribution": "Tatoeba #10002780 by Guybrush88; translation #12459082 by Waldelfe",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10002780"
+        },
+        {
+          "id": "tatoeba-4436",
+          "term": "È grave?",
+          "translation": "Ist es schlimm?",
+          "attribution": "Tatoeba #4436 by Guybrush88; translation #470 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4436"
+        },
+        {
+          "id": "tatoeba-335154",
+          "term": "Ho riso.",
+          "translation": "Ich habe gelacht.",
+          "attribution": "Tatoeba #335154 by axcutul; translation #589883 by cost",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335154"
+        },
+        {
+          "id": "tatoeba-350954",
+          "term": "Che fai?",
+          "translation": "Was machst du?",
+          "attribution": "Tatoeba #350954 by martin; translation #376073 by megamanenm",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350954"
+        },
+        {
+          "id": "tatoeba-373325",
+          "term": "Come va?",
+          "translation": "Wie geht es dir?",
+          "attribution": "Tatoeba #373325 by Guybrush88; translation #358124 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373325"
+        },
+        {
+          "id": "tatoeba-375326",
+          "term": "Sì, due.",
+          "translation": "Ja, zwei.",
+          "attribution": "Tatoeba #375326 by Pharamp; translation #606216 by virgil",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/375326"
+        },
+        {
+          "id": "tatoeba-378822",
+          "term": "Sì e no.",
+          "translation": "Jein.",
+          "attribution": "Tatoeba #378822 by Pharamp; translation #1021596 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/378822",
+          "alternatives": [
+            "Ja und nein."
+          ]
+        },
+        {
+          "id": "tatoeba-379689",
+          "term": "Ho fame!",
+          "translation": "Ich habe Hunger!",
+          "attribution": "Tatoeba #379689 by Pharamp; translation #378885 by dreiundzwanzig",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379689"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È roco.\"",
+          "choices": [
+            "Ich habe gelacht.",
+            "Er ist heiser.",
+            "Ist es schlimm?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È grave?",
+          "direction": "to-source",
+          "answers": [
+            "Ist es schlimm?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich habe gelacht.",
+          "direction": "to-target",
+          "answers": [
+            "Ho riso."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Che fai?",
+          "answers": [
+            "Che fai?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Come va?\"",
+          "choices": [
+            "Er ist heiser.",
+            "Ist es schlimm?",
+            "Wie geht es dir?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sì, due.",
+          "direction": "to-source",
+          "answers": [
+            "Ja, zwei."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Jein.",
+          "direction": "to-target",
+          "answers": [
+            "Sì e no."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ho fame!",
+          "answers": [
+            "Ho fame!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "Phrases 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-475694",
+          "term": "Ho sete.",
+          "translation": "Ich habe Durst.",
+          "attribution": "Tatoeba #475694 by Pharamp; translation #461402 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/475694"
+        },
+        {
+          "id": "tatoeba-848187",
+          "term": "Lo farò.",
+          "translation": "Ich werde es tun.",
+          "attribution": "Tatoeba #848187 by riccioberto; translation #438707 by xtofu80",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/848187"
+        },
+        {
+          "id": "tatoeba-1255447",
+          "term": "È morta.",
+          "translation": "Sie ist tot.",
+          "attribution": "Tatoeba #1255447 by Guybrush88; translation #430923 by MikeDee",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255447"
+        },
+        {
+          "id": "tatoeba-1389605",
+          "term": "Ha fame?",
+          "translation": "Haben Sie Hunger?",
+          "attribution": "Tatoeba #1389605 by Guybrush88; translation #1499114 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389605"
+        },
+        {
+          "id": "tatoeba-1454146",
+          "term": "Da capo!",
+          "translation": "Nochmal!",
+          "attribution": "Tatoeba #1454146 by al_ex_an_der; translation #1454107 by Vortarulo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1454146"
+        },
+        {
+          "id": "tatoeba-1966430",
+          "term": "Dove va?",
+          "translation": "Wo gehen Sie hin?",
+          "attribution": "Tatoeba #1966430 by alexmarcelo; translation #7002994 by felix63",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1966430"
+        },
+        {
+          "id": "tatoeba-2224604",
+          "term": "È sordo?",
+          "translation": "Sind Sie taub?",
+          "attribution": "Tatoeba #2224604 by Guybrush88; translation #11575802 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2224604"
+        },
+        {
+          "id": "tatoeba-2224606",
+          "term": "È sorda?",
+          "translation": "Sind Sie taub?",
+          "attribution": "Tatoeba #2224606 by Guybrush88; translation #11575802 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2224606"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho sete.\"",
+          "choices": [
+            "Ich habe Durst.",
+            "Sie ist tot.",
+            "Ich werde es tun."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo farò.",
+          "direction": "to-source",
+          "answers": [
+            "Ich werde es tun."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sie ist tot.",
+          "direction": "to-target",
+          "answers": [
+            "È morta."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha fame?",
+          "answers": [
+            "Ha fame?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Da capo!\"",
+          "choices": [
+            "Nochmal!",
+            "Ich habe Durst.",
+            "Ich werde es tun."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove va?",
+          "direction": "to-source",
+          "answers": [
+            "Wo gehen Sie hin?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sind Sie taub?",
+          "direction": "to-target",
+          "answers": [
+            "È sordo?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È sorda?",
+          "answers": [
+            "È sorda?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "Phrases 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2477657",
+          "term": "È scuro.",
+          "translation": "Es ist dunkel.",
+          "attribution": "Tatoeba #2477657 by Guybrush88; translation #2139215 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2477657"
+        },
+        {
+          "id": "tatoeba-2731135",
+          "term": "Sei Tom?",
+          "translation": "Bist du Tom?",
+          "attribution": "Tatoeba #2731135 by Guybrush88; translation #1495921 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2731135"
+        },
+        {
+          "id": "tatoeba-2808945",
+          "term": "Era mia.",
+          "translation": "Das war meine.",
+          "attribution": "Tatoeba #2808945 by Guybrush88; translation #3766639 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2808945"
+        },
+        {
+          "id": "tatoeba-3251783",
+          "term": "Ha sete.",
+          "translation": "Sie hat Durst.",
+          "attribution": "Tatoeba #3251783 by Guybrush88; translation #8320802 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3251783",
+          "alternatives": [
+            "Sie haben Durst."
+          ]
+        },
+        {
+          "id": "tatoeba-3881723",
+          "term": "La odio.",
+          "translation": "Ich hasse sie.",
+          "attribution": "Tatoeba #3881723 by Guybrush88; translation #7456457 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3881723"
+        },
+        {
+          "id": "tatoeba-4475439",
+          "term": "Chi, io?",
+          "translation": "Wer? Ich?",
+          "attribution": "Tatoeba #4475439 by Guybrush88; translation #4477458 by raggione",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4475439"
+        },
+        {
+          "id": "tatoeba-4570064",
+          "term": "È umana.",
+          "translation": "Sie ist ein Mensch.",
+          "attribution": "Tatoeba #4570064 by Guybrush88; translation #7712255 by wolfgangth",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4570064"
+        },
+        {
+          "id": "tatoeba-5102645",
+          "term": "Era Tom?",
+          "translation": "War das Tom?",
+          "attribution": "Tatoeba #5102645 by Guybrush88; translation #5103592 by kolonjano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5102645"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È scuro.\"",
+          "choices": [
+            "Es ist dunkel.",
+            "Das war meine.",
+            "Bist du Tom?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei Tom?",
+          "direction": "to-source",
+          "answers": [
+            "Bist du Tom?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Das war meine.",
+          "direction": "to-target",
+          "answers": [
+            "Era mia."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha sete.",
+          "answers": [
+            "Ha sete."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La odio.\"",
+          "choices": [
+            "Es ist dunkel.",
+            "Ich hasse sie.",
+            "Bist du Tom?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Chi, io?",
+          "direction": "to-source",
+          "answers": [
+            "Wer? Ich?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sie ist ein Mensch.",
+          "direction": "to-target",
+          "answers": [
+            "È umana."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Era Tom?",
+          "answers": [
+            "Era Tom?"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "id": "tatoeba-02",
+  "title": "Everyday sentences 2",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-6",
+      "title": "Phrases 6",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2477656",
+          "term": "È buio.",
+          "translation": "C'est sombre.",
+          "attribution": "Tatoeba #2477656 by Guybrush88; translation #2310759 by Wakano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2477656"
+        },
+        {
+          "id": "tatoeba-2551861",
+          "term": "Ero lì.",
+          "translation": "J'étais là.",
+          "attribution": "Tatoeba #2551861 by Guybrush88; translation #5064937 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2551861"
+        },
+        {
+          "id": "tatoeba-3002044",
+          "term": "È Tony.",
+          "translation": "C'est Tony.",
+          "attribution": "Tatoeba #3002044 by Guybrush88; translation #1291791 by Scott",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3002044"
+        },
+        {
+          "id": "tatoeba-3240318",
+          "term": "E come!",
+          "translation": "Et comment !",
+          "attribution": "Tatoeba #3240318 by Guybrush88; translation #3240314 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3240318"
+        },
+        {
+          "id": "tatoeba-4522334",
+          "term": "E dopo?",
+          "translation": "Et après ?",
+          "attribution": "Tatoeba #4522334 by Guybrush88; translation #458847 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4522334"
+        },
+        {
+          "id": "tatoeba-4604427",
+          "term": "È solo.",
+          "translation": "Il est seul.",
+          "attribution": "Tatoeba #4604427 by Guybrush88; translation #793995 by carou",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4604427"
+        },
+        {
+          "id": "tatoeba-4609025",
+          "term": "È vaga.",
+          "translation": "Elle est vague.",
+          "attribution": "Tatoeba #4609025 by Guybrush88; translation #862084 by nimfeo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4609025"
+        },
+        {
+          "id": "tatoeba-4618764",
+          "term": "Li amo.",
+          "translation": "Je les aime.",
+          "attribution": "Tatoeba #4618764 by Guybrush88; translation #888767 by Scott",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4618764"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È buio.\"",
+          "choices": [
+            "C'est Tony.",
+            "J'étais là.",
+            "C'est sombre."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ero lì.",
+          "direction": "to-source",
+          "answers": [
+            "J'étais là."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est Tony.",
+          "direction": "to-target",
+          "answers": [
+            "È Tony."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E come!",
+          "answers": [
+            "E come!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E dopo?\"",
+          "choices": [
+            "J'étais là.",
+            "C'est sombre.",
+            "Et après ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È solo.",
+          "direction": "to-source",
+          "answers": [
+            "Il est seul."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Elle est vague.",
+          "direction": "to-target",
+          "answers": [
+            "È vaga."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Li amo.",
+          "answers": [
+            "Li amo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-7",
+      "title": "Phrases 7",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4618766",
+          "term": "Le amo.",
+          "translation": "Je les aime.",
+          "attribution": "Tatoeba #4618766 by Guybrush88; translation #888767 by Scott",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4618766"
+        },
+        {
+          "id": "tatoeba-4923958",
+          "term": "A loro.",
+          "translation": "À eux.",
+          "attribution": "Tatoeba #4923958 by Guybrush88; translation #4923955 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923958",
+          "alternatives": [
+            "À elles."
+          ]
+        },
+        {
+          "id": "tatoeba-4949247",
+          "term": "Al tre!",
+          "translation": "À trois !",
+          "attribution": "Tatoeba #4949247 by Guybrush88; translation #4949227 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4949247"
+        },
+        {
+          "id": "tatoeba-5159196",
+          "term": "Tu vai.",
+          "translation": "Tu vas.",
+          "attribution": "Tatoeba #5159196 by Guybrush88; translation #5159192 by rudycogniaux",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5159196"
+        },
+        {
+          "id": "tatoeba-5163264",
+          "term": "Ero io.",
+          "translation": "C'était moi.",
+          "attribution": "Tatoeba #5163264 by Guybrush88; translation #13626938 by Rovo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5163264"
+        },
+        {
+          "id": "tatoeba-5185726",
+          "term": "È vile.",
+          "translation": "Il est vil.",
+          "attribution": "Tatoeba #5185726 by Guybrush88; translation #4602664 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5185726"
+        },
+        {
+          "id": "tatoeba-5778112",
+          "term": "Ci ama.",
+          "translation": "Il nous aime.",
+          "attribution": "Tatoeba #5778112 by Guybrush88; translation #4904382 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5778112"
+        },
+        {
+          "id": "tatoeba-6706447",
+          "term": "Oh, OK.",
+          "translation": "Oh, OK.",
+          "attribution": "Tatoeba #6706447 by Guybrush88; translation #7801743 by theachaean",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6706447"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Le amo.\"",
+          "choices": [
+            "À trois !",
+            "Je les aime.",
+            "À eux."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "A loro.",
+          "direction": "to-source",
+          "answers": [
+            "À eux.",
+            "À elles."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "À trois !",
+          "direction": "to-target",
+          "answers": [
+            "Al tre!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Tu vai.",
+          "answers": [
+            "Tu vai."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ero io.\"",
+          "choices": [
+            "À eux.",
+            "C'était moi.",
+            "Je les aime."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È vile.",
+          "direction": "to-source",
+          "answers": [
+            "Il est vil."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Il nous aime.",
+          "direction": "to-target",
+          "answers": [
+            "Ci ama."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Oh, OK.",
+          "answers": [
+            "Oh, OK."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-8",
+      "title": "Phrases 8",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4436",
+          "term": "È grave?",
+          "translation": "C'est grave ?",
+          "attribution": "Tatoeba #4436 by Guybrush88; translation #3484 by bourdu",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4436"
+        },
+        {
+          "id": "tatoeba-335151",
+          "term": "Sono io.",
+          "translation": "C'est moi.",
+          "attribution": "Tatoeba #335151 by axcutul; translation #12365 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335151"
+        },
+        {
+          "id": "tatoeba-335154",
+          "term": "Ho riso.",
+          "translation": "J'ai ri.",
+          "attribution": "Tatoeba #335154 by axcutul; translation #378637 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335154"
+        },
+        {
+          "id": "tatoeba-350954",
+          "term": "Che fai?",
+          "translation": "Que fais-tu ?",
+          "attribution": "Tatoeba #350954 by martin; translation #334351 by sysko",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350954",
+          "alternatives": [
+            "Tu fais quoi ?",
+            "Qu'est-ce que tu fais ?"
+          ]
+        },
+        {
+          "id": "tatoeba-373325",
+          "term": "Come va?",
+          "translation": "Comment ça va ?",
+          "attribution": "Tatoeba #373325 by Guybrush88; translation #4189529 by lbdx",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373325"
+        },
+        {
+          "id": "tatoeba-373837",
+          "term": "È nuovo.",
+          "translation": "C'est neuf.",
+          "attribution": "Tatoeba #373837 by Pharamp; translation #822114 by U2FS",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373837",
+          "alternatives": [
+            "C'est nouveau."
+          ]
+        },
+        {
+          "id": "tatoeba-375326",
+          "term": "Sì, due.",
+          "translation": "Oui, deux.",
+          "attribution": "Tatoeba #375326 by Pharamp; translation #375327 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/375326"
+        },
+        {
+          "id": "tatoeba-379689",
+          "term": "Ho fame!",
+          "translation": "J'ai faim !",
+          "attribution": "Tatoeba #379689 by Pharamp; translation #10146 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379689"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È grave?\"",
+          "choices": [
+            "C'est grave ?",
+            "C'est moi.",
+            "J'ai ri."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono io.",
+          "direction": "to-source",
+          "answers": [
+            "C'est moi."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "J'ai ri.",
+          "direction": "to-target",
+          "answers": [
+            "Ho riso."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Che fai?",
+          "answers": [
+            "Che fai?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Come va?\"",
+          "choices": [
+            "C'est grave ?",
+            "C'est moi.",
+            "Comment ça va ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È nuovo.",
+          "direction": "to-source",
+          "answers": [
+            "C'est neuf.",
+            "C'est nouveau."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Oui, deux.",
+          "direction": "to-target",
+          "answers": [
+            "Sì, due."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ho fame!",
+          "answers": [
+            "Ho fame!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-9",
+      "title": "Phrases 9",
+      "vocabulary": [
+        {
+          "id": "tatoeba-425754",
+          "term": "Ci vado.",
+          "translation": "J’y vais.",
+          "attribution": "Tatoeba #425754 by Pharamp; translation #425747 by sysko",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/425754"
+        },
+        {
+          "id": "tatoeba-475694",
+          "term": "Ho sete.",
+          "translation": "J'ai soif.",
+          "attribution": "Tatoeba #475694 by Pharamp; translation #3636 by TRANG",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/475694"
+        },
+        {
+          "id": "tatoeba-531438",
+          "term": "Lo vidi.",
+          "translation": "Je le vis.",
+          "attribution": "Tatoeba #531438 by Pharamp; translation #531271 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/531438"
+        },
+        {
+          "id": "tatoeba-531442",
+          "term": "Lo vivo.",
+          "translation": "Je le vis.",
+          "attribution": "Tatoeba #531442 by Pharamp; translation #531271 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/531442"
+        },
+        {
+          "id": "tatoeba-664274",
+          "term": "È amore?",
+          "translation": "Est-ce de l'amour ?",
+          "attribution": "Tatoeba #664274 by Guybrush88; translation #955834 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/664274"
+        },
+        {
+          "id": "tatoeba-745287",
+          "term": "Ha riso.",
+          "translation": "Il a ri.",
+          "attribution": "Tatoeba #745287 by Guybrush88; translation #337049 by Gawell",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/745287"
+        },
+        {
+          "id": "tatoeba-848187",
+          "term": "Lo farò.",
+          "translation": "Je vais le faire.",
+          "attribution": "Tatoeba #848187 by riccioberto; translation #1291347 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/848187"
+        },
+        {
+          "id": "tatoeba-897674",
+          "term": "Cosa fa?",
+          "translation": "Que fait-elle ?",
+          "attribution": "Tatoeba #897674 by Guybrush88; translation #452136 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/897674"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ci vado.\"",
+          "choices": [
+            "J'ai soif.",
+            "Je le vis.",
+            "J’y vais."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ho sete.",
+          "direction": "to-source",
+          "answers": [
+            "J'ai soif."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Je le vis.",
+          "direction": "to-target",
+          "answers": [
+            "Lo vidi."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo vivo.",
+          "answers": [
+            "Lo vivo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È amore?\"",
+          "choices": [
+            "J’y vais.",
+            "J'ai soif.",
+            "Est-ce de l'amour ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ha riso.",
+          "direction": "to-source",
+          "answers": [
+            "Il a ri."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Je vais le faire.",
+          "direction": "to-target",
+          "answers": [
+            "Lo farò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Cosa fa?",
+          "answers": [
+            "Cosa fa?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-10",
+      "title": "Phrases 10",
+      "vocabulary": [
+        {
+          "id": "tatoeba-989670",
+          "term": "Vai via!",
+          "translation": "Casse-toi !",
+          "attribution": "Tatoeba #989670 by riccioberto; translation #8643 by aandrusiak",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/989670"
+        },
+        {
+          "id": "tatoeba-1117321",
+          "term": "È forte.",
+          "translation": "Il est fort.",
+          "attribution": "Tatoeba #1117321 by Guybrush88; translation #2825437 by bleton",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1117321",
+          "alternatives": [
+            "Elle est forte."
+          ]
+        },
+        {
+          "id": "tatoeba-1255149",
+          "term": "È tardi.",
+          "translation": "Il est tard.",
+          "attribution": "Tatoeba #1255149 by Guybrush88; translation #13640 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255149"
+        },
+        {
+          "id": "tatoeba-1255426",
+          "term": "È un DJ.",
+          "translation": "Il est DJ.",
+          "attribution": "Tatoeba #1255426 by Guybrush88; translation #181146 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255426"
+        },
+        {
+          "id": "tatoeba-1255447",
+          "term": "È morta.",
+          "translation": "Elle est morte.",
+          "attribution": "Tatoeba #1255447 by Guybrush88; translation #435303 by jerom",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255447"
+        },
+        {
+          "id": "tatoeba-1272357",
+          "term": "È tutto.",
+          "translation": "C'est tout.",
+          "attribution": "Tatoeba #1272357 by ValentinaM; translation #12299 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1272357",
+          "alternatives": [
+            "C’est tout."
+          ]
+        },
+        {
+          "id": "tatoeba-1293733",
+          "term": "La farò.",
+          "translation": "Je vais le faire.",
+          "attribution": "Tatoeba #1293733 by Guybrush88; translation #1291347 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1293733"
+        },
+        {
+          "id": "tatoeba-1327114",
+          "term": "Si lavi.",
+          "translation": "Lavez-vous !",
+          "attribution": "Tatoeba #1327114 by Guybrush88; translation #579762 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1327114"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vai via!\"",
+          "choices": [
+            "Il est fort.",
+            "Casse-toi !",
+            "Il est tard."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È forte.",
+          "direction": "to-source",
+          "answers": [
+            "Il est fort.",
+            "Elle est forte."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Il est tard.",
+          "direction": "to-target",
+          "answers": [
+            "È tardi."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È un DJ.",
+          "answers": [
+            "È un DJ."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È morta.\"",
+          "choices": [
+            "Il est fort.",
+            "Casse-toi !",
+            "Elle est morte."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È tutto.",
+          "direction": "to-source",
+          "answers": [
+            "C'est tout.",
+            "C’est tout."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Je vais le faire.",
+          "direction": "to-target",
+          "answers": [
+            "La farò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Si lavi.",
+          "answers": [
+            "Si lavi."
+          ]
+        }
+      ]
+    }
+  ]
+}

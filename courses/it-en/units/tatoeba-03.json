@@ -1,0 +1,699 @@
+{
+  "id": "tatoeba-03",
+  "title": "Everyday sentences 3",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "Phrases 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2742942",
+          "term": "Vi ama.",
+          "translation": "He loves you.",
+          "attribution": "Tatoeba #2742942 by Guybrush88; translation #2742841 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2742942"
+        },
+        {
+          "id": "tatoeba-2742958",
+          "term": "La ami.",
+          "translation": "Love her.",
+          "attribution": "Tatoeba #2742958 by Guybrush88; translation #11311110 by ddnktr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2742958",
+          "alternatives": [
+            "You love her."
+          ]
+        },
+        {
+          "id": "tatoeba-3002044",
+          "term": "È Tony.",
+          "translation": "He's Tony.",
+          "attribution": "Tatoeba #3002044 by Guybrush88; translation #2445328 by MarlonX19",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3002044",
+          "alternatives": [
+            "He is Tony."
+          ]
+        },
+        {
+          "id": "tatoeba-3189833",
+          "term": "Ci sei?",
+          "translation": "Are you there?",
+          "attribution": "Tatoeba #3189833 by Guybrush88; translation #30970 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3189833"
+        },
+        {
+          "id": "tatoeba-3236926",
+          "term": "Va beh.",
+          "translation": "Whatever.",
+          "attribution": "Tatoeba #3236926 by Guybrush88; translation #1123948 by AlanF_US",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3236926"
+        },
+        {
+          "id": "tatoeba-3437178",
+          "term": "Ora va.",
+          "translation": "It works now.",
+          "attribution": "Tatoeba #3437178 by Guybrush88; translation #3437184 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3437178"
+        },
+        {
+          "id": "tatoeba-3594126",
+          "term": "Sei lì?",
+          "translation": "Are you there?",
+          "attribution": "Tatoeba #3594126 by Guybrush88; translation #30970 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3594126"
+        },
+        {
+          "id": "tatoeba-3663131",
+          "term": "E cosa?",
+          "translation": "And what?",
+          "attribution": "Tatoeba #3663131 by Guybrush88; translation #3663118 by Luciosp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3663131"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vi ama.\"",
+          "choices": [
+            "He loves you.",
+            "Love her.",
+            "He's Tony."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "La ami.",
+          "direction": "to-source",
+          "answers": [
+            "Love her.",
+            "You love her."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He's Tony.",
+          "direction": "to-target",
+          "answers": [
+            "È Tony."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci sei?",
+          "answers": [
+            "Ci sei?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Va beh.\"",
+          "choices": [
+            "Whatever.",
+            "Love her.",
+            "He loves you."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Ora va.",
+          "direction": "to-source",
+          "answers": [
+            "It works now."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Are you there?",
+          "direction": "to-target",
+          "answers": [
+            "Sei lì?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E cosa?",
+          "answers": [
+            "E cosa?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "Phrases 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4150234",
+          "term": "È equo.",
+          "translation": "That's fair.",
+          "attribution": "Tatoeba #4150234 by Guybrush88; translation #3824782 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4150234"
+        },
+        {
+          "id": "tatoeba-4459356",
+          "term": "Che fa?",
+          "translation": "What does he do?",
+          "attribution": "Tatoeba #4459356 by Guybrush88; translation #4732533 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4459356",
+          "alternatives": [
+            "What do you make?",
+            "What does she do?"
+          ]
+        },
+        {
+          "id": "tatoeba-4522334",
+          "term": "E dopo?",
+          "translation": "And afterward?",
+          "attribution": "Tatoeba #4522334 by Guybrush88; translation #434212 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4522334"
+        },
+        {
+          "id": "tatoeba-4531827",
+          "term": "Era lì.",
+          "translation": "It was there.",
+          "attribution": "Tatoeba #4531827 by Guybrush88; translation #4495345 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4531827",
+          "alternatives": [
+            "He was there.",
+            "You were there."
+          ]
+        },
+        {
+          "id": "tatoeba-4561152",
+          "term": "Ah, OK!",
+          "translation": "Ah, okay!",
+          "attribution": "Tatoeba #4561152 by Guybrush88; translation #623728 by BraveSentry",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4561152"
+        },
+        {
+          "id": "tatoeba-4562066",
+          "term": "È ateo.",
+          "translation": "He's atheist.",
+          "attribution": "Tatoeba #4562066 by Guybrush88; translation #8145113 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4562066",
+          "alternatives": [
+            "He is an atheist."
+          ]
+        },
+        {
+          "id": "tatoeba-4564515",
+          "term": "Vai lì.",
+          "translation": "Go there.",
+          "attribution": "Tatoeba #4564515 by Guybrush88; translation #1098736 by cntrational",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564515"
+        },
+        {
+          "id": "tatoeba-4565688",
+          "term": "Già lì?",
+          "translation": "There yet?",
+          "attribution": "Tatoeba #4565688 by Guybrush88; translation #1796037 by ifethereal",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4565688"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È equo.\"",
+          "choices": [
+            "And afterward?",
+            "That's fair.",
+            "What does he do?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Che fa?",
+          "direction": "to-source",
+          "answers": [
+            "What does he do?",
+            "What do you make?",
+            "What does she do?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "And afterward?",
+          "direction": "to-target",
+          "answers": [
+            "E dopo?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Era lì.",
+          "answers": [
+            "Era lì."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ah, OK!\"",
+          "choices": [
+            "What does he do?",
+            "That's fair.",
+            "Ah, okay!"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È ateo.",
+          "direction": "to-source",
+          "answers": [
+            "He's atheist.",
+            "He is an atheist."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Go there.",
+          "direction": "to-target",
+          "answers": [
+            "Vai lì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Già lì?",
+          "answers": [
+            "Già lì?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "Phrases 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4604427",
+          "term": "È solo.",
+          "translation": "He's alone.",
+          "attribution": "Tatoeba #4604427 by Guybrush88; translation #8475641 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4604427",
+          "alternatives": [
+            "He's lonely.",
+            "You are alone."
+          ]
+        },
+        {
+          "id": "tatoeba-4609025",
+          "term": "È vaga.",
+          "translation": "You're vague.",
+          "attribution": "Tatoeba #4609025 by Guybrush88; translation #2203564 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4609025"
+        },
+        {
+          "id": "tatoeba-4618764",
+          "term": "Li amo.",
+          "translation": "I love them.",
+          "attribution": "Tatoeba #4618764 by Guybrush88; translation #3339236 by pne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4618764"
+        },
+        {
+          "id": "tatoeba-4618766",
+          "term": "Le amo.",
+          "translation": "I love them.",
+          "attribution": "Tatoeba #4618766 by Guybrush88; translation #3339236 by pne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4618766"
+        },
+        {
+          "id": "tatoeba-4644595",
+          "term": "Li ama.",
+          "translation": "He loves them.",
+          "attribution": "Tatoeba #4644595 by Guybrush88; translation #524791 by paulina",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4644595",
+          "alternatives": [
+            "You love them.",
+            "She loves them."
+          ]
+        },
+        {
+          "id": "tatoeba-4644597",
+          "term": "Le ama.",
+          "translation": "He loves them.",
+          "attribution": "Tatoeba #4644597 by Guybrush88; translation #524791 by paulina",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4644597",
+          "alternatives": [
+            "You love them.",
+            "She loves them."
+          ]
+        },
+        {
+          "id": "tatoeba-4715002",
+          "term": "Va ora?",
+          "translation": "Does it work now?",
+          "attribution": "Tatoeba #4715002 by Guybrush88; translation #3437183 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4715002"
+        },
+        {
+          "id": "tatoeba-4949247",
+          "term": "Al tre!",
+          "translation": "On the count of three!",
+          "attribution": "Tatoeba #4949247 by Guybrush88; translation #3763348 by cromwellt",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4949247"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È solo.\"",
+          "choices": [
+            "He's alone.",
+            "You're vague.",
+            "I love them."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È vaga.",
+          "direction": "to-source",
+          "answers": [
+            "You're vague."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "I love them.",
+          "direction": "to-target",
+          "answers": [
+            "Li amo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Le amo.",
+          "answers": [
+            "Le amo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Li ama.\"",
+          "choices": [
+            "He loves them.",
+            "He's alone.",
+            "You're vague."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Le ama.",
+          "direction": "to-source",
+          "answers": [
+            "He loves them.",
+            "You love them.",
+            "She loves them."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Does it work now?",
+          "direction": "to-target",
+          "answers": [
+            "Va ora?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Al tre!",
+          "answers": [
+            "Al tre!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "Phrases 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4973426",
+          "term": "È vago.",
+          "translation": "He's vague.",
+          "attribution": "Tatoeba #4973426 by Guybrush88; translation #8475862 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4973426",
+          "alternatives": [
+            "You're vague."
+          ]
+        },
+        {
+          "id": "tatoeba-5163264",
+          "term": "Ero io.",
+          "translation": "That was me.",
+          "attribution": "Tatoeba #5163264 by Guybrush88; translation #2250960 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5163264"
+        },
+        {
+          "id": "tatoeba-5285455",
+          "term": "Eri lì?",
+          "translation": "Were you there?",
+          "attribution": "Tatoeba #5285455 by Guybrush88; translation #1839605 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5285455"
+        },
+        {
+          "id": "tatoeba-5335094",
+          "term": "Chi va?",
+          "translation": "Who's going?",
+          "attribution": "Tatoeba #5335094 by Guybrush88; translation #2203687 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5335094"
+        },
+        {
+          "id": "tatoeba-5642516",
+          "term": "È rude.",
+          "translation": "She is curt.",
+          "attribution": "Tatoeba #5642516 by Guybrush88; translation #312474 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5642516"
+        },
+        {
+          "id": "tatoeba-5683901",
+          "term": "Lei sa.",
+          "translation": "She knows.",
+          "attribution": "Tatoeba #5683901 by Guybrush88; translation #5006944 by tibuurcio",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5683901"
+        },
+        {
+          "id": "tatoeba-5717921",
+          "term": "E loro?",
+          "translation": "What about them?",
+          "attribution": "Tatoeba #5717921 by Guybrush88; translation #3920588 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5717921"
+        },
+        {
+          "id": "tatoeba-5778112",
+          "term": "Ci ama.",
+          "translation": "He loves us.",
+          "attribution": "Tatoeba #5778112 by Guybrush88; translation #1816823 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5778112",
+          "alternatives": [
+            "You love us.",
+            "She loves us."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È vago.\"",
+          "choices": [
+            "That was me.",
+            "He's vague.",
+            "Were you there?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ero io.",
+          "direction": "to-source",
+          "answers": [
+            "That was me."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Were you there?",
+          "direction": "to-target",
+          "answers": [
+            "Eri lì?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Chi va?",
+          "answers": [
+            "Chi va?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È rude.\"",
+          "choices": [
+            "He's vague.",
+            "She is curt.",
+            "That was me."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Lei sa.",
+          "direction": "to-source",
+          "answers": [
+            "She knows."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "What about them?",
+          "direction": "to-target",
+          "answers": [
+            "E loro?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci ama.",
+          "answers": [
+            "Ci ama."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "Phrases 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5778123",
+          "term": "Ci ami.",
+          "translation": "You love us.",
+          "attribution": "Tatoeba #5778123 by Guybrush88; translation #1816833 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5778123"
+        },
+        {
+          "id": "tatoeba-6572643",
+          "term": "È nero?",
+          "translation": "Is it black?",
+          "attribution": "Tatoeba #6572643 by Guybrush88; translation #6358691 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6572643"
+        },
+        {
+          "id": "tatoeba-6572644",
+          "term": "È nera?",
+          "translation": "Is it black?",
+          "attribution": "Tatoeba #6572644 by Guybrush88; translation #6358691 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6572644"
+        },
+        {
+          "id": "tatoeba-6706447",
+          "term": "Oh, OK.",
+          "translation": "Oh, OK.",
+          "attribution": "Tatoeba #6706447 by Guybrush88; translation #6586956 by Eccles17",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6706447"
+        },
+        {
+          "id": "tatoeba-7796526",
+          "term": "È Anna.",
+          "translation": "You are Anna.",
+          "attribution": "Tatoeba #7796526 by Guybrush88; translation #7796501 by sharris123",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7796526"
+        },
+        {
+          "id": "tatoeba-7800371",
+          "term": "Sii lì.",
+          "translation": "Be there.",
+          "attribution": "Tatoeba #7800371 by Guybrush88; translation #6176216 by sundown",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7800371"
+        },
+        {
+          "id": "tatoeba-7800372",
+          "term": "Sia lì.",
+          "translation": "Be there.",
+          "attribution": "Tatoeba #7800372 by Guybrush88; translation #6176216 by sundown",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7800372"
+        },
+        {
+          "id": "tatoeba-7800374",
+          "term": "Sii là.",
+          "translation": "Be there.",
+          "attribution": "Tatoeba #7800374 by Guybrush88; translation #6176216 by sundown",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7800374"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ci ami.\"",
+          "choices": [
+            "Is it black?",
+            "Is it black?",
+            "You love us."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È nero?",
+          "direction": "to-source",
+          "answers": [
+            "Is it black?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is it black?",
+          "direction": "to-target",
+          "answers": [
+            "È nera?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Oh, OK.",
+          "answers": [
+            "Oh, OK."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È Anna.\"",
+          "choices": [
+            "You are Anna.",
+            "You love us.",
+            "Is it black?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sii lì.",
+          "direction": "to-source",
+          "answers": [
+            "Be there."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Be there.",
+          "direction": "to-target",
+          "answers": [
+            "Sia lì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sii là.",
+          "answers": [
+            "Sii là."
+          ]
+        }
+      ]
+    }
+  ]
+}

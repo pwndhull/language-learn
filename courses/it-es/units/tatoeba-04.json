@@ -1,0 +1,663 @@
+{
+  "id": "tatoeba-04",
+  "title": "Everyday sentences 4",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-16",
+      "title": "Phrases 16",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1209799",
+          "term": "Cosa dici?",
+          "translation": "¿Qué dices?",
+          "attribution": "Tatoeba #1209799 by Shishir; translation #941802 by melissa83",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1209799"
+        },
+        {
+          "id": "tatoeba-1241649",
+          "term": "Sai chi è.",
+          "translation": "Sabes quién es.",
+          "attribution": "Tatoeba #1241649 by Guybrush88; translation #981614 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1241649"
+        },
+        {
+          "id": "tatoeba-1255261",
+          "term": "Ti voglio.",
+          "translation": "Te quiero.",
+          "attribution": "Tatoeba #1255261 by Guybrush88; translation #2639 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255261"
+        },
+        {
+          "id": "tatoeba-1255438",
+          "term": "È gentile.",
+          "translation": "Él es gentil.",
+          "attribution": "Tatoeba #1255438 by Guybrush88; translation #1296111 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255438"
+        },
+        {
+          "id": "tatoeba-1273447",
+          "term": "Sei scemo.",
+          "translation": "Eres tonto.",
+          "attribution": "Tatoeba #1273447 by Guybrush88; translation #4073217 by gianich73",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1273447"
+        },
+        {
+          "id": "tatoeba-1274712",
+          "term": "Sei ricco.",
+          "translation": "Eres rico.",
+          "attribution": "Tatoeba #1274712 by riccioberto; translation #533373 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1274712"
+        },
+        {
+          "id": "tatoeba-1274910",
+          "term": "Fui amato.",
+          "translation": "Fui amado.",
+          "attribution": "Tatoeba #1274910 by riccioberto; translation #1343160 by laserchanto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1274910"
+        },
+        {
+          "id": "tatoeba-1275436",
+          "term": "Io lavoro.",
+          "translation": "Yo trabajo.",
+          "attribution": "Tatoeba #1275436 by zhou24; translation #333597 by al",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1275436",
+          "alternatives": [
+            "Estoy trabajando."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Cosa dici?\"",
+          "choices": [
+            "Te quiero.",
+            "¿Qué dices?",
+            "Sabes quién es."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sai chi è.",
+          "direction": "to-source",
+          "answers": [
+            "Sabes quién es."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Te quiero.",
+          "direction": "to-target",
+          "answers": [
+            "Ti voglio."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È gentile.",
+          "answers": [
+            "È gentile."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sei scemo.\"",
+          "choices": [
+            "¿Qué dices?",
+            "Sabes quién es.",
+            "Eres tonto."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei ricco.",
+          "direction": "to-source",
+          "answers": [
+            "Eres rico."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Fui amado.",
+          "direction": "to-target",
+          "answers": [
+            "Fui amato."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io lavoro.",
+          "answers": [
+            "Io lavoro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-17",
+      "title": "Phrases 17",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1385355",
+          "term": "Chi è lui?",
+          "translation": "¿Quién es él?",
+          "attribution": "Tatoeba #1385355 by Guybrush88; translation #329919 by tatoerique",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1385355"
+        },
+        {
+          "id": "tatoeba-1516342",
+          "term": "Sul serio?",
+          "translation": "¿En serio?",
+          "attribution": "Tatoeba #1516342 by marco87; translation #344138 by tatoerique",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1516342"
+        },
+        {
+          "id": "tatoeba-1689192",
+          "term": "È partito.",
+          "translation": "Él está borracho.",
+          "attribution": "Tatoeba #1689192 by alexmarcelo; translation #338531 by tatoerique",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1689192"
+        },
+        {
+          "id": "tatoeba-1895395",
+          "term": "È un dono!",
+          "translation": "¡Esto es un regalo!",
+          "attribution": "Tatoeba #1895395 by Guybrush88; translation #12131136 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1895395"
+        },
+        {
+          "id": "tatoeba-1953688",
+          "term": "È sposata?",
+          "translation": "¿Está casada?",
+          "attribution": "Tatoeba #1953688 by Guybrush88; translation #699002 by darinmex",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1953688"
+        },
+        {
+          "id": "tatoeba-2001320",
+          "term": "Lo sa già.",
+          "translation": "Ella ya lo sabe.",
+          "attribution": "Tatoeba #2001320 by Guybrush88; translation #10521942 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2001320"
+        },
+        {
+          "id": "tatoeba-2190600",
+          "term": "Tom è qui.",
+          "translation": "Tom está aquí.",
+          "attribution": "Tatoeba #2190600 by Guybrush88; translation #2422114 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190600"
+        },
+        {
+          "id": "tatoeba-2193828",
+          "term": "È amorale.",
+          "translation": "Eso es inmoral.",
+          "attribution": "Tatoeba #2193828 by Guybrush88; translation #2150031 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193828"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Chi è lui?\"",
+          "choices": [
+            "¿En serio?",
+            "¿Quién es él?",
+            "Él está borracho."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sul serio?",
+          "direction": "to-source",
+          "answers": [
+            "¿En serio?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Él está borracho.",
+          "direction": "to-target",
+          "answers": [
+            "È partito."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È un dono!",
+          "answers": [
+            "È un dono!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È sposata?\"",
+          "choices": [
+            "¿Quién es él?",
+            "¿En serio?",
+            "¿Está casada?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo sa già.",
+          "direction": "to-source",
+          "answers": [
+            "Ella ya lo sabe."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tom está aquí.",
+          "direction": "to-target",
+          "answers": [
+            "Tom è qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È amorale.",
+          "answers": [
+            "È amorale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-18",
+      "title": "Phrases 18",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2193963",
+          "term": "È crudele.",
+          "translation": "Es cruel.",
+          "attribution": "Tatoeba #2193963 by Guybrush88; translation #4508510 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193963"
+        },
+        {
+          "id": "tatoeba-2296504",
+          "term": "Ha capito?",
+          "translation": "¿Entendió?",
+          "attribution": "Tatoeba #2296504 by Guybrush88; translation #2444358 by fgreco",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2296504"
+        },
+        {
+          "id": "tatoeba-2391791",
+          "term": "Io non so.",
+          "translation": "No sé.",
+          "attribution": "Tatoeba #2391791 by Guybrush88; translation #376608 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2391791"
+        },
+        {
+          "id": "tatoeba-2437882",
+          "term": "Gli credi?",
+          "translation": "¿Le crees?",
+          "attribution": "Tatoeba #2437882 by Guybrush88; translation #793037 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2437882"
+        },
+        {
+          "id": "tatoeba-2480118",
+          "term": "È un'arpa.",
+          "translation": "Es un arpa.",
+          "attribution": "Tatoeba #2480118 by Guybrush88; translation #1126224 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2480118"
+        },
+        {
+          "id": "tatoeba-2524510",
+          "term": "Io mangio.",
+          "translation": "Yo como.",
+          "attribution": "Tatoeba #2524510 by Guybrush88; translation #3967123 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2524510"
+        },
+        {
+          "id": "tatoeba-2555798",
+          "term": "La volete?",
+          "translation": "¿Lo quieres?",
+          "attribution": "Tatoeba #2555798 by Guybrush88; translation #2074088 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2555798",
+          "alternatives": [
+            "¿La quieres?"
+          ]
+        },
+        {
+          "id": "tatoeba-2576600",
+          "term": "Tom cadde.",
+          "translation": "Tom se cayó.",
+          "attribution": "Tatoeba #2576600 by Guybrush88; translation #1410209 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2576600"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È crudele.\"",
+          "choices": [
+            "¿Entendió?",
+            "Es cruel.",
+            "No sé."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ha capito?",
+          "direction": "to-source",
+          "answers": [
+            "¿Entendió?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "No sé.",
+          "direction": "to-target",
+          "answers": [
+            "Io non so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Gli credi?",
+          "answers": [
+            "Gli credi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È un'arpa.\"",
+          "choices": [
+            "Es cruel.",
+            "Es un arpa.",
+            "¿Entendió?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Io mangio.",
+          "direction": "to-source",
+          "answers": [
+            "Yo como."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Lo quieres?",
+          "direction": "to-target",
+          "answers": [
+            "La volete?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Tom cadde.",
+          "answers": [
+            "Tom cadde."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-19",
+      "title": "Phrases 19",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2596753",
+          "term": "Sì, lo so.",
+          "translation": "Sí, lo sé.",
+          "attribution": "Tatoeba #2596753 by Guybrush88; translation #1281228 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2596753"
+        },
+        {
+          "id": "tatoeba-2697429",
+          "term": "Sono solo.",
+          "translation": "Estoy solo.",
+          "attribution": "Tatoeba #2697429 by Guybrush88; translation #3777990 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2697429"
+        },
+        {
+          "id": "tatoeba-2742563",
+          "term": "Dov'è lei?",
+          "translation": "¿Dónde está ella?",
+          "attribution": "Tatoeba #2742563 by Guybrush88; translation #3850880 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2742563"
+        },
+        {
+          "id": "tatoeba-2777803",
+          "term": "Non canto.",
+          "translation": "Yo no canto.",
+          "attribution": "Tatoeba #2777803 by Zaghawa; translation #2251809 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2777803"
+        },
+        {
+          "id": "tatoeba-2794127",
+          "term": "Tom mentì.",
+          "translation": "Tom mintió.",
+          "attribution": "Tatoeba #2794127 by Guybrush88; translation #3143021 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2794127"
+        },
+        {
+          "id": "tatoeba-2915652",
+          "term": "Eccolo lì.",
+          "translation": "Ahí está.",
+          "attribution": "Tatoeba #2915652 by Guybrush88; translation #1098544 by Espi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2915652"
+        },
+        {
+          "id": "tatoeba-2941932",
+          "term": "Siamo qui!",
+          "translation": "¡Estamos aquí!",
+          "attribution": "Tatoeba #2941932 by Guybrush88; translation #817506 by BraveSentry",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2941932"
+        },
+        {
+          "id": "tatoeba-3342329",
+          "term": "È giovedì?",
+          "translation": "¿Es jueves?",
+          "attribution": "Tatoeba #3342329 by Guybrush88; translation #12959379 by Borbie",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3342329"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sì, lo so.\"",
+          "choices": [
+            "Estoy solo.",
+            "¿Dónde está ella?",
+            "Sí, lo sé."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono solo.",
+          "direction": "to-source",
+          "answers": [
+            "Estoy solo."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Dónde está ella?",
+          "direction": "to-target",
+          "answers": [
+            "Dov'è lei?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non canto.",
+          "answers": [
+            "Non canto."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom mentì.\"",
+          "choices": [
+            "Estoy solo.",
+            "Sí, lo sé.",
+            "Tom mintió."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Eccolo lì.",
+          "direction": "to-source",
+          "answers": [
+            "Ahí está."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¡Estamos aquí!",
+          "direction": "to-target",
+          "answers": [
+            "Siamo qui!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È giovedì?",
+          "answers": [
+            "È giovedì?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-20",
+      "title": "Phrases 20",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3415801",
+          "term": "Cosa vedo?",
+          "translation": "¿Qué estoy viendo?",
+          "attribution": "Tatoeba #3415801 by Guybrush88; translation #1173895 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3415801"
+        },
+        {
+          "id": "tatoeba-3495995",
+          "term": "Bevi meno.",
+          "translation": "Bebe menos.",
+          "attribution": "Tatoeba #3495995 by Guybrush88; translation #10141449 by saverius",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3495995"
+        },
+        {
+          "id": "tatoeba-3781188",
+          "term": "Sai tutto.",
+          "translation": "Sabes todo.",
+          "attribution": "Tatoeba #3781188 by Guybrush88; translation #3929914 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3781188"
+        },
+        {
+          "id": "tatoeba-3834015",
+          "term": "Va meglio.",
+          "translation": "Estoy mejor.",
+          "attribution": "Tatoeba #3834015 by Guybrush88; translation #2075084 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3834015"
+        },
+        {
+          "id": "tatoeba-3838141",
+          "term": "È qui Tom?",
+          "translation": "¿Está aquí Tom?",
+          "attribution": "Tatoeba #3838141 by Guybrush88; translation #2409262 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3838141"
+        },
+        {
+          "id": "tatoeba-4536317",
+          "term": "C'è tempo?",
+          "translation": "¿Hay tiempo?",
+          "attribution": "Tatoeba #4536317 by Guybrush88; translation #4536369 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4536317"
+        },
+        {
+          "id": "tatoeba-4569593",
+          "term": "Pua canta.",
+          "translation": "Pua canta.",
+          "attribution": "Tatoeba #4569593 by Guybrush88; translation #3203268 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4569593"
+        },
+        {
+          "id": "tatoeba-4586699",
+          "term": "Lei legge.",
+          "translation": "Ella lee.",
+          "attribution": "Tatoeba #4586699 by Guybrush88; translation #6618575 by rccg",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4586699"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Cosa vedo?\"",
+          "choices": [
+            "Sabes todo.",
+            "Bebe menos.",
+            "¿Qué estoy viendo?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Bevi meno.",
+          "direction": "to-source",
+          "answers": [
+            "Bebe menos."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sabes todo.",
+          "direction": "to-target",
+          "answers": [
+            "Sai tutto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Va meglio.",
+          "answers": [
+            "Va meglio."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È qui Tom?\"",
+          "choices": [
+            "¿Qué estoy viendo?",
+            "¿Está aquí Tom?",
+            "Bebe menos."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "C'è tempo?",
+          "direction": "to-source",
+          "answers": [
+            "¿Hay tiempo?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Pua canta.",
+          "direction": "to-target",
+          "answers": [
+            "Pua canta."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lei legge.",
+          "answers": [
+            "Lei legge."
+          ]
+        }
+      ]
+    }
+  ]
+}

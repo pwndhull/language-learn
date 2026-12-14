@@ -1,0 +1,23 @@
+{
+  "id": "it-fr",
+  "target": "it",
+  "source": "fr",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "description": "Learn Italian from French with short, real sentences translated by people.",
+  "level": "A1",
+  "icon": "🇮🇹",
+  "units": [
+    "tatoeba-01",
+    "tatoeba-02",
+    "tatoeba-03",
+    "tatoeba-04"
+  ],
+  "credits": [
+    {
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org",
+      "license": "CC BY 2.0 FR"
+    }
+  ]
+}

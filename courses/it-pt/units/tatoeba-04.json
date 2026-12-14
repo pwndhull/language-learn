@@ -1,0 +1,663 @@
+{
+  "id": "tatoeba-04",
+  "title": "Everyday sentences 4",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-16",
+      "title": "Phrases 16",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1255681",
+          "term": "È popolare?",
+          "translation": "É popular?",
+          "attribution": "Tatoeba #1255681 by Guybrush88; translation #11715988 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255681"
+        },
+        {
+          "id": "tatoeba-1273498",
+          "term": "Lui spacca.",
+          "translation": "Ele detona.",
+          "attribution": "Tatoeba #1273498 by Guybrush88; translation #5080572 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1273498"
+        },
+        {
+          "id": "tatoeba-1464160",
+          "term": "È un'ombra.",
+          "translation": "É uma sombra.",
+          "attribution": "Tatoeba #1464160 by Guybrush88; translation #2624925 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1464160"
+        },
+        {
+          "id": "tatoeba-1516985",
+          "term": "È una foto.",
+          "translation": "É uma foto.",
+          "attribution": "Tatoeba #1516985 by Guybrush88; translation #1799739 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1516985"
+        },
+        {
+          "id": "tatoeba-1861634",
+          "term": "Non è così.",
+          "translation": "Não é assim.",
+          "attribution": "Tatoeba #1861634 by Guybrush88; translation #1441573 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1861634"
+        },
+        {
+          "id": "tatoeba-1899450",
+          "term": "Sei sagace.",
+          "translation": "Você é sagas.",
+          "attribution": "Tatoeba #1899450 by Guybrush88; translation #3694697 by edson1267camaforte",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1899450"
+        },
+        {
+          "id": "tatoeba-2034818",
+          "term": "Ti sognerò.",
+          "translation": "Eu sonharei com você.",
+          "attribution": "Tatoeba #2034818 by Guybrush88; translation #4969479 by ianna",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2034818"
+        },
+        {
+          "id": "tatoeba-2087183",
+          "term": "Ha ragione.",
+          "translation": "Tem razão.",
+          "attribution": "Tatoeba #2087183 by Guybrush88; translation #2087188 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2087183"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È popolare?\"",
+          "choices": [
+            "É uma sombra.",
+            "Ele detona.",
+            "É popular?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Lui spacca.",
+          "direction": "to-source",
+          "answers": [
+            "Ele detona."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "É uma sombra.",
+          "direction": "to-target",
+          "answers": [
+            "È un'ombra."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È una foto.",
+          "answers": [
+            "È una foto."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non è così.\"",
+          "choices": [
+            "Ele detona.",
+            "É popular?",
+            "Não é assim."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei sagace.",
+          "direction": "to-source",
+          "answers": [
+            "Você é sagas."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eu sonharei com você.",
+          "direction": "to-target",
+          "answers": [
+            "Ti sognerò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha ragione.",
+          "answers": [
+            "Ha ragione."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-17",
+      "title": "Phrases 17",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2191598",
+          "term": "Sono folli.",
+          "translation": "São tolos.",
+          "attribution": "Tatoeba #2191598 by Guybrush88; translation #3781957 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2191598",
+          "alternatives": [
+            "São idiotas."
+          ]
+        },
+        {
+          "id": "tatoeba-2283869",
+          "term": "Bevo alcol.",
+          "translation": "Eu bebo álcool.",
+          "attribution": "Tatoeba #2283869 by Guybrush88; translation #1111843 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2283869"
+        },
+        {
+          "id": "tatoeba-2413707",
+          "term": "Non fu Tom.",
+          "translation": "Aquele não era o Tom.",
+          "attribution": "Tatoeba #2413707 by Guybrush88; translation #2668837 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2413707"
+        },
+        {
+          "id": "tatoeba-2478009",
+          "term": "È un falso.",
+          "translation": "Isso é um fake.",
+          "attribution": "Tatoeba #2478009 by Guybrush88; translation #4833469 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2478009"
+        },
+        {
+          "id": "tatoeba-2512407",
+          "term": "È ridicolo.",
+          "translation": "Você é ridículo.",
+          "attribution": "Tatoeba #2512407 by Guybrush88; translation #4850232 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2512407"
+        },
+        {
+          "id": "tatoeba-2515070",
+          "term": "Sei triste.",
+          "translation": "Tu estás triste.",
+          "attribution": "Tatoeba #2515070 by Guybrush88; translation #5432045 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2515070"
+        },
+        {
+          "id": "tatoeba-2816007",
+          "term": "È un pesce.",
+          "translation": "Aquilo é um peixe.",
+          "attribution": "Tatoeba #2816007 by Guybrush88; translation #2179306 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2816007"
+        },
+        {
+          "id": "tatoeba-2918317",
+          "term": "Mary entrò.",
+          "translation": "Mary entrou.",
+          "attribution": "Tatoeba #2918317 by Guybrush88; translation #949006 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2918317"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sono folli.\"",
+          "choices": [
+            "Aquele não era o Tom.",
+            "São tolos.",
+            "Eu bebo álcool."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Bevo alcol.",
+          "direction": "to-source",
+          "answers": [
+            "Eu bebo álcool."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Aquele não era o Tom.",
+          "direction": "to-target",
+          "answers": [
+            "Non fu Tom."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È un falso.",
+          "answers": [
+            "È un falso."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È ridicolo.\"",
+          "choices": [
+            "Eu bebo álcool.",
+            "Você é ridículo.",
+            "São tolos."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei triste.",
+          "direction": "to-source",
+          "answers": [
+            "Tu estás triste."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Aquilo é um peixe.",
+          "direction": "to-target",
+          "answers": [
+            "È un pesce."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mary entrò.",
+          "answers": [
+            "Mary entrò."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-18",
+      "title": "Phrases 18",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2931526",
+          "term": "Tom scappò?",
+          "translation": "O Tom escapou?",
+          "attribution": "Tatoeba #2931526 by Guybrush88; translation #7330540 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2931526"
+        },
+        {
+          "id": "tatoeba-2934974",
+          "term": "Sei timido.",
+          "translation": "Tu és tímido.",
+          "attribution": "Tatoeba #2934974 by Guybrush88; translation #5493799 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2934974"
+        },
+        {
+          "id": "tatoeba-2934976",
+          "term": "Sei timida.",
+          "translation": "Tu és tímida.",
+          "attribution": "Tatoeba #2934976 by Guybrush88; translation #12043070 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2934976"
+        },
+        {
+          "id": "tatoeba-2962533",
+          "term": "Oh mio Dio!",
+          "translation": "Oh, meu Deus!",
+          "attribution": "Tatoeba #2962533 by Guybrush88; translation #1202018 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2962533"
+        },
+        {
+          "id": "tatoeba-3040350",
+          "term": "È un furto.",
+          "translation": "É um roubo.",
+          "attribution": "Tatoeba #3040350 by Guybrush88; translation #1797255 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3040350"
+        },
+        {
+          "id": "tatoeba-3116853",
+          "term": "È oro puro?",
+          "translation": "É ouro puro?",
+          "attribution": "Tatoeba #3116853 by Guybrush88; translation #4777626 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3116853"
+        },
+        {
+          "id": "tatoeba-3173885",
+          "term": "Fanno bene!",
+          "translation": "Eles fazem bem!",
+          "attribution": "Tatoeba #3173885 by Guybrush88; translation #3439785 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3173885"
+        },
+        {
+          "id": "tatoeba-3290811",
+          "term": "Ero malato.",
+          "translation": "Eu estava doente.",
+          "attribution": "Tatoeba #3290811 by Guybrush88; translation #944138 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3290811"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom scappò?\"",
+          "choices": [
+            "Tu és tímido.",
+            "O Tom escapou?",
+            "Tu és tímida."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei timido.",
+          "direction": "to-source",
+          "answers": [
+            "Tu és tímido."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu és tímida.",
+          "direction": "to-target",
+          "answers": [
+            "Sei timida."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Oh mio Dio!",
+          "answers": [
+            "Oh mio Dio!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È un furto.\"",
+          "choices": [
+            "Tu és tímido.",
+            "É um roubo.",
+            "O Tom escapou?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È oro puro?",
+          "direction": "to-source",
+          "answers": [
+            "É ouro puro?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eles fazem bem!",
+          "direction": "to-target",
+          "answers": [
+            "Fanno bene!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ero malato.",
+          "answers": [
+            "Ero malato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-19",
+      "title": "Phrases 19",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3371553",
+          "term": "È ingiusto.",
+          "translation": "Você é injusto.",
+          "attribution": "Tatoeba #3371553 by Guybrush88; translation #5516290 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3371553"
+        },
+        {
+          "id": "tatoeba-3781116",
+          "term": "Sono bello?",
+          "translation": "Estou bonito?",
+          "attribution": "Tatoeba #3781116 by valealb; translation #3487877 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3781116"
+        },
+        {
+          "id": "tatoeba-4278250",
+          "term": "È un fiume?",
+          "translation": "Isso é um rio?",
+          "attribution": "Tatoeba #4278250 by bailujia; translation #2179939 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4278250"
+        },
+        {
+          "id": "tatoeba-4360175",
+          "term": "Io partirò.",
+          "translation": "Vou embora.",
+          "attribution": "Tatoeba #4360175 by Guybrush88; translation #6993916 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4360175",
+          "alternatives": [
+            "Eu vou embora."
+          ]
+        },
+        {
+          "id": "tatoeba-4416164",
+          "term": "Quale vuoi?",
+          "translation": "Qual tu queres?",
+          "attribution": "Tatoeba #4416164 by Guybrush88; translation #7010110 by lucasmg123",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4416164"
+        },
+        {
+          "id": "tatoeba-4562067",
+          "term": "Lui è ateo.",
+          "translation": "É um ateu.",
+          "attribution": "Tatoeba #4562067 by Guybrush88; translation #6394895 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4562067"
+        },
+        {
+          "id": "tatoeba-4564395",
+          "term": "Amore, Jon.",
+          "translation": "Com amor, Jon.",
+          "attribution": "Tatoeba #4564395 by Guybrush88; translation #6938176 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564395"
+        },
+        {
+          "id": "tatoeba-4608717",
+          "term": "È rovinato.",
+          "translation": "Você está arruinado.",
+          "attribution": "Tatoeba #4608717 by Guybrush88; translation #12039610 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4608717"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È ingiusto.\"",
+          "choices": [
+            "Isso é um rio?",
+            "Estou bonito?",
+            "Você é injusto."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono bello?",
+          "direction": "to-source",
+          "answers": [
+            "Estou bonito?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Isso é um rio?",
+          "direction": "to-target",
+          "answers": [
+            "È un fiume?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io partirò.",
+          "answers": [
+            "Io partirò."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Quale vuoi?\"",
+          "choices": [
+            "Qual tu queres?",
+            "Você é injusto.",
+            "Estou bonito?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lui è ateo.",
+          "direction": "to-source",
+          "answers": [
+            "É um ateu."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Com amor, Jon.",
+          "direction": "to-target",
+          "answers": [
+            "Amore, Jon."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È rovinato.",
+          "answers": [
+            "È rovinato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-20",
+      "title": "Phrases 20",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5074098",
+          "term": "È metodico.",
+          "translation": "Você é metódico.",
+          "attribution": "Tatoeba #5074098 by Guybrush88; translation #12016378 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5074098"
+        },
+        {
+          "id": "tatoeba-5184126",
+          "term": "La aiuterò.",
+          "translation": "Eu vou ajudá-la.",
+          "attribution": "Tatoeba #5184126 by Guybrush88; translation #10189237 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5184126"
+        },
+        {
+          "id": "tatoeba-5285031",
+          "term": "Sei fedele.",
+          "translation": "Tu és fiel.",
+          "attribution": "Tatoeba #5285031 by Guybrush88; translation #12008731 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5285031"
+        },
+        {
+          "id": "tatoeba-5285068",
+          "term": "Sei famoso.",
+          "translation": "Tu és famoso.",
+          "attribution": "Tatoeba #5285068 by Guybrush88; translation #12008733 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5285068"
+        },
+        {
+          "id": "tatoeba-5285070",
+          "term": "Sei famosa.",
+          "translation": "Tu és famosa.",
+          "attribution": "Tatoeba #5285070 by Guybrush88; translation #12008734 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5285070"
+        },
+        {
+          "id": "tatoeba-5288304",
+          "term": "Sei maturo.",
+          "translation": "Tu és maduro.",
+          "attribution": "Tatoeba #5288304 by Guybrush88; translation #12037685 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5288304"
+        },
+        {
+          "id": "tatoeba-5288306",
+          "term": "Sei matura.",
+          "translation": "Tu és madura.",
+          "attribution": "Tatoeba #5288306 by Guybrush88; translation #12037686 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5288306"
+        },
+        {
+          "id": "tatoeba-5288320",
+          "term": "È metodica.",
+          "translation": "Você é metódica.",
+          "attribution": "Tatoeba #5288320 by Guybrush88; translation #12016379 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5288320"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È metodico.\"",
+          "choices": [
+            "Eu vou ajudá-la.",
+            "Tu és fiel.",
+            "Você é metódico."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "La aiuterò.",
+          "direction": "to-source",
+          "answers": [
+            "Eu vou ajudá-la."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu és fiel.",
+          "direction": "to-target",
+          "answers": [
+            "Sei fedele."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei famoso.",
+          "answers": [
+            "Sei famoso."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sei famosa.\"",
+          "choices": [
+            "Você é metódico.",
+            "Tu és famosa.",
+            "Eu vou ajudá-la."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei maturo.",
+          "direction": "to-source",
+          "answers": [
+            "Tu és maduro."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu és madura.",
+          "direction": "to-target",
+          "answers": [
+            "Sei matura."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È metodica.",
+          "answers": [
+            "È metodica."
+          ]
+        }
+      ]
+    }
+  ]
+}

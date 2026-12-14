@@ -1,0 +1,679 @@
+{
+  "id": "tatoeba-03",
+  "title": "Everyday sentences 3",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "Phrases 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5327002",
+          "term": "Sei perso.",
+          "translation": "Tu estás perdido.",
+          "attribution": "Tatoeba #5327002 by Guybrush88; translation #12030375 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5327002"
+        },
+        {
+          "id": "tatoeba-5327005",
+          "term": "Sei persa.",
+          "translation": "Tu estás perdida.",
+          "attribution": "Tatoeba #5327005 by Guybrush88; translation #12030376 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5327005"
+        },
+        {
+          "id": "tatoeba-5327118",
+          "term": "È sincero.",
+          "translation": "Você é sincero.",
+          "attribution": "Tatoeba #5327118 by Guybrush88; translation #5493805 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5327118"
+        },
+        {
+          "id": "tatoeba-5327121",
+          "term": "È sincera.",
+          "translation": "Você é sincera.",
+          "attribution": "Tatoeba #5327121 by Guybrush88; translation #12043078 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5327121"
+        },
+        {
+          "id": "tatoeba-5440638",
+          "term": "Non è Tom.",
+          "translation": "Aquele não é o Tom.",
+          "attribution": "Tatoeba #5440638 by Guybrush88; translation #2668845 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5440638"
+        },
+        {
+          "id": "tatoeba-5801460",
+          "term": "Non credo!",
+          "translation": "Eu não acredito!",
+          "attribution": "Tatoeba #5801460 by rebrafi; translation #5801449 by rebrafi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5801460"
+        },
+        {
+          "id": "tatoeba-6488408",
+          "term": "Mi odiano.",
+          "translation": "Eles me odeiam.",
+          "attribution": "Tatoeba #6488408 by Guybrush88; translation #6068565 by bill",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6488408"
+        },
+        {
+          "id": "tatoeba-6607537",
+          "term": "Non è tuo.",
+          "translation": "Não é seu.",
+          "attribution": "Tatoeba #6607537 by Guybrush88; translation #5913757 by bill",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6607537"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sei perso.\"",
+          "choices": [
+            "Tu estás perdida.",
+            "Tu estás perdido.",
+            "Você é sincero."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei persa.",
+          "direction": "to-source",
+          "answers": [
+            "Tu estás perdida."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Você é sincero.",
+          "direction": "to-target",
+          "answers": [
+            "È sincero."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È sincera.",
+          "answers": [
+            "È sincera."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non è Tom.\"",
+          "choices": [
+            "Tu estás perdida.",
+            "Aquele não é o Tom.",
+            "Tu estás perdido."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Non credo!",
+          "direction": "to-source",
+          "answers": [
+            "Eu não acredito!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eles me odeiam.",
+          "direction": "to-target",
+          "answers": [
+            "Mi odiano."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non è tuo.",
+          "answers": [
+            "Non è tuo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "Phrases 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-6607538",
+          "term": "Non è tua.",
+          "translation": "Não é seu.",
+          "attribution": "Tatoeba #6607538 by Guybrush88; translation #5913757 by bill",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6607538"
+        },
+        {
+          "id": "tatoeba-6827673",
+          "term": "Non leggo.",
+          "translation": "Não leio.",
+          "attribution": "Tatoeba #6827673 by Guybrush88; translation #7411816 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6827673",
+          "alternatives": [
+            "Eu não leio."
+          ]
+        },
+        {
+          "id": "tatoeba-8475779",
+          "term": "Lei nuota.",
+          "translation": "Ela está nadando.",
+          "attribution": "Tatoeba #8475779 by Luiaard; translation #5281250 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8475779"
+        },
+        {
+          "id": "tatoeba-8991450",
+          "term": "Tu lo ami?",
+          "translation": "Tu o amas?",
+          "attribution": "Tatoeba #8991450 by Guybrush88; translation #10779513 by lucasmg123",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8991450",
+          "alternatives": [
+            "Você o ama?"
+          ]
+        },
+        {
+          "id": "tatoeba-10124324",
+          "term": "È un toro.",
+          "translation": "É um touro.",
+          "attribution": "Tatoeba #10124324 by Guybrush88; translation #10127787 by lucasmg123",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10124324"
+        },
+        {
+          "id": "tatoeba-335153",
+          "term": "Io insegno.",
+          "translation": "Eu ensino.",
+          "attribution": "Tatoeba #335153 by axcutul; translation #411446 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335153"
+        },
+        {
+          "id": "tatoeba-350563",
+          "term": "Ti ricordi?",
+          "translation": "Você se lembra?",
+          "attribution": "Tatoeba #350563 by martin; translation #380526 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350563"
+        },
+        {
+          "id": "tatoeba-377217",
+          "term": "Ha un cane.",
+          "translation": "Ele tem um cachorro.",
+          "attribution": "Tatoeba #377217 by Pharamp; translation #654803 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/377217"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non è tua.\"",
+          "choices": [
+            "Não é seu.",
+            "Ela está nadando.",
+            "Não leio."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Non leggo.",
+          "direction": "to-source",
+          "answers": [
+            "Não leio.",
+            "Eu não leio."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ela está nadando.",
+          "direction": "to-target",
+          "answers": [
+            "Lei nuota."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Tu lo ami?",
+          "answers": [
+            "Tu lo ami?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È un toro.\"",
+          "choices": [
+            "Não é seu.",
+            "Não leio.",
+            "É um touro."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Io insegno.",
+          "direction": "to-source",
+          "answers": [
+            "Eu ensino."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Você se lembra?",
+          "direction": "to-target",
+          "answers": [
+            "Ti ricordi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha un cane.",
+          "answers": [
+            "Ha un cane."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "Phrases 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-377559",
+          "term": "Ho un'idea.",
+          "translation": "Tenho uma ideia.",
+          "attribution": "Tatoeba #377559 by Pharamp; translation #972206 by une_monica",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/377559"
+        },
+        {
+          "id": "tatoeba-379518",
+          "term": "Sei felice?",
+          "translation": "És feliz?",
+          "attribution": "Tatoeba #379518 by Pharamp; translation #1063308 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379518"
+        },
+        {
+          "id": "tatoeba-385057",
+          "term": "Lo conosci?",
+          "translation": "Você o conhece?",
+          "attribution": "Tatoeba #385057 by Pharamp; translation #882224 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/385057"
+        },
+        {
+          "id": "tatoeba-391149",
+          "term": "Dove abiti?",
+          "translation": "Onde mesmo você mora?",
+          "attribution": "Tatoeba #391149 by Pharamp; translation #4535078 by ianna",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/391149"
+        },
+        {
+          "id": "tatoeba-398765",
+          "term": "Ciao mondo!",
+          "translation": "Olá, mundo!",
+          "attribution": "Tatoeba #398765 by Pharamp; translation #404836 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/398765"
+        },
+        {
+          "id": "tatoeba-399877",
+          "term": "Dov'è nato?",
+          "translation": "Onde ele nasceu?",
+          "attribution": "Tatoeba #399877 by Pharamp; translation #405096 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/399877"
+        },
+        {
+          "id": "tatoeba-433047",
+          "term": "No, grazie.",
+          "translation": "Não, obrigado.",
+          "attribution": "Tatoeba #433047 by Pharamp; translation #405062 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/433047",
+          "alternatives": [
+            "Não, obrigada."
+          ]
+        },
+        {
+          "id": "tatoeba-439432",
+          "term": "Mi sentite?",
+          "translation": "Vocês me ouvem?",
+          "attribution": "Tatoeba #439432 by Pharamp; translation #3698883 by edson1267camaforte",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/439432"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho un'idea.\"",
+          "choices": [
+            "Você o conhece?",
+            "Tenho uma ideia.",
+            "És feliz?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei felice?",
+          "direction": "to-source",
+          "answers": [
+            "És feliz?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Você o conhece?",
+          "direction": "to-target",
+          "answers": [
+            "Lo conosci?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dove abiti?",
+          "answers": [
+            "Dove abiti?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ciao mondo!\"",
+          "choices": [
+            "És feliz?",
+            "Tenho uma ideia.",
+            "Olá, mundo!"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Dov'è nato?",
+          "direction": "to-source",
+          "answers": [
+            "Onde ele nasceu?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Não, obrigado.",
+          "direction": "to-target",
+          "answers": [
+            "No, grazie."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi sentite?",
+          "answers": [
+            "Mi sentite?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "Phrases 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-520780",
+          "term": "Sono pieno.",
+          "translation": "Estou cheio.",
+          "attribution": "Tatoeba #520780 by Pharamp; translation #520462 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/520780"
+        },
+        {
+          "id": "tatoeba-573152",
+          "term": "Dove siamo?",
+          "translation": "Onde estamos?",
+          "attribution": "Tatoeba #573152 by Shishir; translation #573148 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/573152"
+        },
+        {
+          "id": "tatoeba-610010",
+          "term": "È gratuito?",
+          "translation": "É de graça?",
+          "attribution": "Tatoeba #610010 by Guybrush88; translation #375215 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/610010"
+        },
+        {
+          "id": "tatoeba-634432",
+          "term": "Sono amici?",
+          "translation": "São amigos?",
+          "attribution": "Tatoeba #634432 by Guybrush88; translation #9728988 by marvinibahs2020",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/634432"
+        },
+        {
+          "id": "tatoeba-715604",
+          "term": "Dio esiste.",
+          "translation": "Deus existe.",
+          "attribution": "Tatoeba #715604 by Guybrush88; translation #576704 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/715604"
+        },
+        {
+          "id": "tatoeba-720431",
+          "term": "È in bagno.",
+          "translation": "Está no banheiro.",
+          "attribution": "Tatoeba #720431 by Heracleum; translation #2139443 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/720431"
+        },
+        {
+          "id": "tatoeba-730035",
+          "term": "Lavoro qui.",
+          "translation": "Eu trabalho aqui.",
+          "attribution": "Tatoeba #730035 by Guybrush88; translation #731527 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/730035"
+        },
+        {
+          "id": "tatoeba-827299",
+          "term": "Io ti odio.",
+          "translation": "Te odeio.",
+          "attribution": "Tatoeba #827299 by RaspaKrusto; translation #828928 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/827299",
+          "alternatives": [
+            "Eu te odeio."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sono pieno.\"",
+          "choices": [
+            "Estou cheio.",
+            "Onde estamos?",
+            "É de graça?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove siamo?",
+          "direction": "to-source",
+          "answers": [
+            "Onde estamos?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "É de graça?",
+          "direction": "to-target",
+          "answers": [
+            "È gratuito?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sono amici?",
+          "answers": [
+            "Sono amici?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Dio esiste.\"",
+          "choices": [
+            "Deus existe.",
+            "Onde estamos?",
+            "Estou cheio."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È in bagno.",
+          "direction": "to-source",
+          "answers": [
+            "Está no banheiro."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eu trabalho aqui.",
+          "direction": "to-target",
+          "answers": [
+            "Lavoro qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io ti odio.",
+          "answers": [
+            "Io ti odio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "Phrases 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-850850",
+          "term": "Sei malato?",
+          "translation": "Tu estás doente?",
+          "attribution": "Tatoeba #850850 by Guybrush88; translation #4590052 by isaacandrade",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/850850",
+          "alternatives": [
+            "Você está doente?"
+          ]
+        },
+        {
+          "id": "tatoeba-876818",
+          "term": "Ciao nonno.",
+          "translation": "Oi, vô.",
+          "attribution": "Tatoeba #876818 by Guybrush88; translation #1649391 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/876818"
+        },
+        {
+          "id": "tatoeba-997709",
+          "term": "È francese.",
+          "translation": "Ele é francês.",
+          "attribution": "Tatoeba #997709 by riccioberto; translation #997977 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/997709",
+          "alternatives": [
+            "Ela é francesa."
+          ]
+        },
+        {
+          "id": "tatoeba-1019756",
+          "term": "Sono grigi.",
+          "translation": "São cinza.",
+          "attribution": "Tatoeba #1019756 by Guybrush88; translation #1277235 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1019756"
+        },
+        {
+          "id": "tatoeba-1080178",
+          "term": "Caffè o tè?",
+          "translation": "Café ou chá?",
+          "attribution": "Tatoeba #1080178 by Guybrush88; translation #1201251 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1080178"
+        },
+        {
+          "id": "tatoeba-1158575",
+          "term": "Che volete?",
+          "translation": "Que deseja a senhora?",
+          "attribution": "Tatoeba #1158575 by Guybrush88; translation #7188882 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1158575"
+        },
+        {
+          "id": "tatoeba-1250480",
+          "term": "Mangio qui.",
+          "translation": "Eu como aqui.",
+          "attribution": "Tatoeba #1250480 by Guybrush88; translation #1201151 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1250480"
+        },
+        {
+          "id": "tatoeba-1255598",
+          "term": "È un poeta.",
+          "translation": "Ele é poeta.",
+          "attribution": "Tatoeba #1255598 by Guybrush88; translation #999866 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255598",
+          "alternatives": [
+            "Ele é um poeta."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sei malato?\"",
+          "choices": [
+            "Tu estás doente?",
+            "Ele é francês.",
+            "Oi, vô."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Ciao nonno.",
+          "direction": "to-source",
+          "answers": [
+            "Oi, vô."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ele é francês.",
+          "direction": "to-target",
+          "answers": [
+            "È francese."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sono grigi.",
+          "answers": [
+            "Sono grigi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Caffè o tè?\"",
+          "choices": [
+            "Oi, vô.",
+            "Café ou chá?",
+            "Tu estás doente?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Che volete?",
+          "direction": "to-source",
+          "answers": [
+            "Que deseja a senhora?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eu como aqui.",
+          "direction": "to-target",
+          "answers": [
+            "Mangio qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È un poeta.",
+          "answers": [
+            "È un poeta."
+          ]
+        }
+      ]
+    }
+  ]
+}

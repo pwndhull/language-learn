@@ -1,0 +1,20 @@
+{
+  "id": "it-hi",
+  "target": "it",
+  "source": "hi",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "description": "Learn Italian from Hindi with short, real sentences translated by people.",
+  "level": "A1",
+  "icon": "🇮🇹",
+  "units": [
+    "tatoeba-01"
+  ],
+  "credits": [
+    {
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org",
+      "license": "CC BY 2.0 FR"
+    }
+  ]
+}

@@ -7,5 +7,18 @@
   "description": "Start speaking Italian from zero: greetings, everyday phrases and the basics of grammar.",
   "level": "A1",
   "icon": "🇮🇹",
-  "units": ["01-greetings"]
+  "units": [
+    "01-greetings",
+    "tatoeba-01",
+    "tatoeba-02",
+    "tatoeba-03",
+    "tatoeba-04"
+  ],
+  "credits": [
+    {
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org",
+      "license": "CC BY 2.0 FR"
+    }
+  ]
 }

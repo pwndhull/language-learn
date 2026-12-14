@@ -1,0 +1,665 @@
+{
+  "id": "tatoeba-02",
+  "title": "Everyday sentences 2",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-6",
+      "title": "Phrases 6",
+      "vocabulary": [
+        {
+          "id": "tatoeba-379531",
+          "term": "È felice.",
+          "translation": "Ella es feliz.",
+          "attribution": "Tatoeba #379531 by Pharamp; translation #959903 by hundo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379531"
+        },
+        {
+          "id": "tatoeba-379692",
+          "term": "Hai fame?",
+          "translation": "¿Tienes hambre?",
+          "attribution": "Tatoeba #379692 by Pharamp; translation #380870 by ver",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379692"
+        },
+        {
+          "id": "tatoeba-380446",
+          "term": "Che vuoi?",
+          "translation": "¿Qué quieres?",
+          "attribution": "Tatoeba #380446 by Pharamp; translation #2802 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380446"
+        },
+        {
+          "id": "tatoeba-389489",
+          "term": "Mi senti?",
+          "translation": "¿Me oyes?",
+          "attribution": "Tatoeba #389489 by Pharamp; translation #541821 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/389489"
+        },
+        {
+          "id": "tatoeba-392313",
+          "term": "So tutto.",
+          "translation": "Lo sé todo.",
+          "attribution": "Tatoeba #392313 by Guybrush88; translation #507139 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/392313"
+        },
+        {
+          "id": "tatoeba-397488",
+          "term": "Di nulla.",
+          "translation": "De nada.",
+          "attribution": "Tatoeba #397488 by Pharamp; translation #332228 by Quabazaa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/397488"
+        },
+        {
+          "id": "tatoeba-399098",
+          "term": "Non fumo.",
+          "translation": "No fumo.",
+          "attribution": "Tatoeba #399098 by Pharamp; translation #858854 by manufrutos",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/399098"
+        },
+        {
+          "id": "tatoeba-411429",
+          "term": "Io corro.",
+          "translation": "Yo corro.",
+          "attribution": "Tatoeba #411429 by shoras; translation #11737327 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/411429"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È felice.\"",
+          "choices": [
+            "¿Tienes hambre?",
+            "Ella es feliz.",
+            "¿Qué quieres?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Hai fame?",
+          "direction": "to-source",
+          "answers": [
+            "¿Tienes hambre?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Qué quieres?",
+          "direction": "to-target",
+          "answers": [
+            "Che vuoi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi senti?",
+          "answers": [
+            "Mi senti?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"So tutto.\"",
+          "choices": [
+            "Lo sé todo.",
+            "¿Tienes hambre?",
+            "Ella es feliz."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Di nulla.",
+          "direction": "to-source",
+          "answers": [
+            "De nada."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "No fumo.",
+          "direction": "to-target",
+          "answers": [
+            "Non fumo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io corro.",
+          "answers": [
+            "Io corro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-7",
+      "title": "Phrases 7",
+      "vocabulary": [
+        {
+          "id": "tatoeba-426860",
+          "term": "A presto!",
+          "translation": "¡Hasta luego!",
+          "attribution": "Tatoeba #426860 by Pharamp; translation #427036 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/426860"
+        },
+        {
+          "id": "tatoeba-602015",
+          "term": "A domani.",
+          "translation": "Hasta mañana.",
+          "attribution": "Tatoeba #602015 by Guybrush88; translation #497587 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/602015"
+        },
+        {
+          "id": "tatoeba-772639",
+          "term": "Sono Lin.",
+          "translation": "Soy Lin.",
+          "attribution": "Tatoeba #772639 by Pharamp; translation #436386 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/772639"
+        },
+        {
+          "id": "tatoeba-869108",
+          "term": "È facile.",
+          "translation": "Esto es fácil.",
+          "attribution": "Tatoeba #869108 by xicotenga; translation #869118 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/869108"
+        },
+        {
+          "id": "tatoeba-978329",
+          "term": "Vive qui?",
+          "translation": "¿Él vive aquí?",
+          "attribution": "Tatoeba #978329 by riccioberto; translation #570232 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/978329"
+        },
+        {
+          "id": "tatoeba-987601",
+          "term": "Lo spero.",
+          "translation": "Espero que sí.",
+          "attribution": "Tatoeba #987601 by anais; translation #762110 by darinmex",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/987601"
+        },
+        {
+          "id": "tatoeba-992951",
+          "term": "Sa tutto.",
+          "translation": "Sabe todo.",
+          "attribution": "Tatoeba #992951 by Guybrush88; translation #3929917 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/992951"
+        },
+        {
+          "id": "tatoeba-1054019",
+          "term": "Non fuma.",
+          "translation": "No fuma.",
+          "attribution": "Tatoeba #1054019 by Guybrush88; translation #752244 by chinopinyin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1054019",
+          "alternatives": [
+            "Él no fuma.",
+            "Ella no fuma."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"A presto!\"",
+          "choices": [
+            "Hasta mañana.",
+            "¡Hasta luego!",
+            "Soy Lin."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "A domani.",
+          "direction": "to-source",
+          "answers": [
+            "Hasta mañana."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Soy Lin.",
+          "direction": "to-target",
+          "answers": [
+            "Sono Lin."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È facile.",
+          "answers": [
+            "È facile."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vive qui?\"",
+          "choices": [
+            "¿Él vive aquí?",
+            "¡Hasta luego!",
+            "Hasta mañana."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo spero.",
+          "direction": "to-source",
+          "answers": [
+            "Espero que sí."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sabe todo.",
+          "direction": "to-target",
+          "answers": [
+            "Sa tutto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non fuma.",
+          "answers": [
+            "Non fuma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-8",
+      "title": "Phrases 8",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1126968",
+          "term": "Ho perso.",
+          "translation": "He perdido.",
+          "attribution": "Tatoeba #1126968 by Guybrush88; translation #1130418 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1126968"
+        },
+        {
+          "id": "tatoeba-1231819",
+          "term": "No, papà!",
+          "translation": "¡No, papá!",
+          "attribution": "Tatoeba #1231819 by Guybrush88; translation #5048609 by don_ramon",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1231819"
+        },
+        {
+          "id": "tatoeba-1255412",
+          "term": "Lo aiuto.",
+          "translation": "Lo ayudo.",
+          "attribution": "Tatoeba #1255412 by Guybrush88; translation #1504419 by Virgilia",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255412"
+        },
+        {
+          "id": "tatoeba-1255429",
+          "term": "Mi piace.",
+          "translation": "Me gusta él.",
+          "attribution": "Tatoeba #1255429 by Guybrush88; translation #863722 by washisnein",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255429"
+        },
+        {
+          "id": "tatoeba-1255790",
+          "term": "Mi evita.",
+          "translation": "Él me evita.",
+          "attribution": "Tatoeba #1255790 by Guybrush88; translation #3272929 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255790"
+        },
+        {
+          "id": "tatoeba-1297525",
+          "term": "La aiuta.",
+          "translation": "La ayuda.",
+          "attribution": "Tatoeba #1297525 by Guybrush88; translation #1444433 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1297525"
+        },
+        {
+          "id": "tatoeba-1304883",
+          "term": "Firma lì.",
+          "translation": "Firma tu nombre allí.",
+          "attribution": "Tatoeba #1304883 by Kvantumo; translation #698992 by darinmex",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1304883"
+        },
+        {
+          "id": "tatoeba-1389088",
+          "term": "Mi sparò.",
+          "translation": "Él me disparó.",
+          "attribution": "Tatoeba #1389088 by Guybrush88; translation #726527 by Fanki",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389088"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho perso.\"",
+          "choices": [
+            "¡No, papá!",
+            "He perdido.",
+            "Lo ayudo."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "No, papà!",
+          "direction": "to-source",
+          "answers": [
+            "¡No, papá!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo ayudo.",
+          "direction": "to-target",
+          "answers": [
+            "Lo aiuto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi piace.",
+          "answers": [
+            "Mi piace."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi evita.\"",
+          "choices": [
+            "¡No, papá!",
+            "Él me evita.",
+            "He perdido."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "La aiuta.",
+          "direction": "to-source",
+          "answers": [
+            "La ayuda."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Firma tu nombre allí.",
+          "direction": "to-target",
+          "answers": [
+            "Firma lì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi sparò.",
+          "answers": [
+            "Mi sparò."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-9",
+      "title": "Phrases 9",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1488523",
+          "term": "Vivo qui.",
+          "translation": "Vivo aquí.",
+          "attribution": "Tatoeba #1488523 by Guybrush88; translation #455047 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1488523"
+        },
+        {
+          "id": "tatoeba-1488524",
+          "term": "Vivo qua.",
+          "translation": "Vivo aquí.",
+          "attribution": "Tatoeba #1488524 by Guybrush88; translation #455047 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1488524"
+        },
+        {
+          "id": "tatoeba-1505533",
+          "term": "Ci spero!",
+          "translation": "Lo espero.",
+          "attribution": "Tatoeba #1505533 by Guybrush88; translation #8368723 by arh",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1505533"
+        },
+        {
+          "id": "tatoeba-1577972",
+          "term": "Odio Tom.",
+          "translation": "Odio a Tom.",
+          "attribution": "Tatoeba #1577972 by Guybrush88; translation #1707894 by teskmon",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1577972"
+        },
+        {
+          "id": "tatoeba-1880396",
+          "term": "So dov'è.",
+          "translation": "Sé dónde está.",
+          "attribution": "Tatoeba #1880396 by Guybrush88; translation #2123036 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1880396"
+        },
+        {
+          "id": "tatoeba-1946458",
+          "term": "Ho caldo.",
+          "translation": "Tengo calor.",
+          "attribution": "Tatoeba #1946458 by Guybrush88; translation #436376 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1946458"
+        },
+        {
+          "id": "tatoeba-1980104",
+          "term": "Sono gay.",
+          "translation": "Soy gay.",
+          "attribution": "Tatoeba #1980104 by Guybrush88; translation #526220 by Andranik",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1980104"
+        },
+        {
+          "id": "tatoeba-2190266",
+          "term": "È pronto.",
+          "translation": "Está listo.",
+          "attribution": "Tatoeba #2190266 by Guybrush88; translation #2187373 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190266"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vivo qui.\"",
+          "choices": [
+            "Lo espero.",
+            "Vivo aquí.",
+            "Vivo aquí."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Vivo qua.",
+          "direction": "to-source",
+          "answers": [
+            "Vivo aquí."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo espero.",
+          "direction": "to-target",
+          "answers": [
+            "Ci spero!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Odio Tom.",
+          "answers": [
+            "Odio Tom."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"So dov'è.\"",
+          "choices": [
+            "Vivo aquí.",
+            "Sé dónde está.",
+            "Vivo aquí."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ho caldo.",
+          "direction": "to-source",
+          "answers": [
+            "Tengo calor."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Soy gay.",
+          "direction": "to-target",
+          "answers": [
+            "Sono gay."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È pronto.",
+          "answers": [
+            "È pronto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-10",
+      "title": "Phrases 10",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2193932",
+          "term": "È enorme.",
+          "translation": "Eso es enorme.",
+          "attribution": "Tatoeba #2193932 by Guybrush88; translation #721488 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193932"
+        },
+        {
+          "id": "tatoeba-2551192",
+          "term": "Ci conti.",
+          "translation": "Cuente con eso.",
+          "attribution": "Tatoeba #2551192 by Guybrush88; translation #4940625 by Francisco_M",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2551192"
+        },
+        {
+          "id": "tatoeba-2696809",
+          "term": "Fa caldo.",
+          "translation": "Hace calor.",
+          "attribution": "Tatoeba #2696809 by Guybrush88; translation #456142 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2696809"
+        },
+        {
+          "id": "tatoeba-2728526",
+          "term": "Io lo so.",
+          "translation": "Yo lo sé.",
+          "attribution": "Tatoeba #2728526 by Guybrush88; translation #1672856 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2728526"
+        },
+        {
+          "id": "tatoeba-2773832",
+          "term": "Ci siamo!",
+          "translation": "Henos aquí.",
+          "attribution": "Tatoeba #2773832 by Guybrush88; translation #6858016 by arh",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2773832",
+          "alternatives": [
+            "Aquí estamos.",
+            "Estamos aquí."
+          ]
+        },
+        {
+          "id": "tatoeba-3276304",
+          "term": "È venuto?",
+          "translation": "¿Ha venido?",
+          "attribution": "Tatoeba #3276304 by Guybrush88; translation #1753489 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3276304"
+        },
+        {
+          "id": "tatoeba-3696587",
+          "term": "È malese?",
+          "translation": "¿Es él malayo?",
+          "attribution": "Tatoeba #3696587 by Guybrush88; translation #3118307 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3696587"
+        },
+        {
+          "id": "tatoeba-3833478",
+          "term": "Ha paura.",
+          "translation": "Tiene miedo.",
+          "attribution": "Tatoeba #3833478 by Guybrush88; translation #4410090 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3833478"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È enorme.\"",
+          "choices": [
+            "Eso es enorme.",
+            "Hace calor.",
+            "Cuente con eso."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Ci conti.",
+          "direction": "to-source",
+          "answers": [
+            "Cuente con eso."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Hace calor.",
+          "direction": "to-target",
+          "answers": [
+            "Fa caldo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io lo so.",
+          "answers": [
+            "Io lo so."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ci siamo!\"",
+          "choices": [
+            "Cuente con eso.",
+            "Eso es enorme.",
+            "Henos aquí."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È venuto?",
+          "direction": "to-source",
+          "answers": [
+            "¿Ha venido?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Es él malayo?",
+          "direction": "to-target",
+          "answers": [
+            "È malese?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha paura.",
+          "answers": [
+            "Ha paura."
+          ]
+        }
+      ]
+    }
+  ]
+}

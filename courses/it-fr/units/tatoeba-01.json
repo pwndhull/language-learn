@@ -1,0 +1,679 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1003624",
+          "term": "E tu?",
+          "translation": "Et toi ?",
+          "attribution": "Tatoeba #1003624 by Guybrush88; translation #524693 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003624"
+        },
+        {
+          "id": "tatoeba-4923939",
+          "term": "A te.",
+          "translation": "À toi.",
+          "attribution": "Tatoeba #4923939 by Guybrush88; translation #4923937 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923939"
+        },
+        {
+          "id": "tatoeba-5449716",
+          "term": "È là?",
+          "translation": "Est-il là ?",
+          "attribution": "Tatoeba #5449716 by Guybrush88; translation #1159091 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5449716"
+        },
+        {
+          "id": "tatoeba-5777171",
+          "term": "E io?",
+          "translation": "Et moi ?",
+          "attribution": "Tatoeba #5777171 by dnnywld; translation #13089397 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5777171"
+        },
+        {
+          "id": "tatoeba-398747",
+          "term": "E ora?",
+          "translation": "Et maintenant ?",
+          "attribution": "Tatoeba #398747 by Pharamp; translation #397571 by qdii",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/398747"
+        },
+        {
+          "id": "tatoeba-861999",
+          "term": "È tuo?",
+          "translation": "Est-ce à toi ?",
+          "attribution": "Tatoeba #861999 by Guybrush88; translation #506829 by SUZIE",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/861999"
+        },
+        {
+          "id": "tatoeba-1003625",
+          "term": "E voi?",
+          "translation": "Et vous ?",
+          "attribution": "Tatoeba #1003625 by Guybrush88; translation #8973 by Archibald",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003625"
+        },
+        {
+          "id": "tatoeba-1003626",
+          "term": "E lei?",
+          "translation": "Et vous ?",
+          "attribution": "Tatoeba #1003626 by Guybrush88; translation #8973 by Archibald",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003626"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E tu?\"",
+          "choices": [
+            "À toi.",
+            "Est-il là ?",
+            "Et toi ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "A te.",
+          "direction": "to-source",
+          "answers": [
+            "À toi."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Est-il là ?",
+          "direction": "to-target",
+          "answers": [
+            "È là?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E io?",
+          "answers": [
+            "E io?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E ora?\"",
+          "choices": [
+            "Et toi ?",
+            "À toi.",
+            "Et maintenant ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È tuo?",
+          "direction": "to-source",
+          "answers": [
+            "Est-ce à toi ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Et vous ?",
+          "direction": "to-target",
+          "answers": [
+            "E voi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E lei?",
+          "answers": [
+            "E lei?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1068341",
+          "term": "Chi è?",
+          "translation": "Qui est-ce ?",
+          "attribution": "Tatoeba #1068341 by Guybrush88; translation #347336 by sysko",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1068341",
+          "alternatives": [
+            "Qui est-elle ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1213575",
+          "term": "È qui?",
+          "translation": "C'est ici ?",
+          "attribution": "Tatoeba #1213575 by Guybrush88; translation #1235985 by sascha",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1213575"
+        },
+        {
+          "id": "tatoeba-1213577",
+          "term": "È qua?",
+          "translation": "C'est ici ?",
+          "attribution": "Tatoeba #1213577 by Guybrush88; translation #1235985 by sascha",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1213577"
+        },
+        {
+          "id": "tatoeba-1260026",
+          "term": "È lei?",
+          "translation": "Est-ce vous ?",
+          "attribution": "Tatoeba #1260026 by Guybrush88; translation #2080656 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1260026",
+          "alternatives": [
+            "Est-ce que c'est vous ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1299278",
+          "term": "Oh no!",
+          "translation": "Oh non !",
+          "attribution": "Tatoeba #1299278 by Guybrush88; translation #1299284 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1299278"
+        },
+        {
+          "id": "tatoeba-1725514",
+          "term": "È suo?",
+          "translation": "Est-ce le vôtre ?",
+          "attribution": "Tatoeba #1725514 by Guybrush88; translation #2109448 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1725514"
+        },
+        {
+          "id": "tatoeba-1725515",
+          "term": "È sua?",
+          "translation": "Est-ce le vôtre ?",
+          "attribution": "Tatoeba #1725515 by Guybrush88; translation #2109448 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1725515"
+        },
+        {
+          "id": "tatoeba-2193831",
+          "term": "È Tom.",
+          "translation": "C'est Tom.",
+          "attribution": "Tatoeba #2193831 by Guybrush88; translation #6463420 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193831"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Chi è?\"",
+          "choices": [
+            "Qui est-ce ?",
+            "C'est ici ?",
+            "C'est ici ?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È qui?",
+          "direction": "to-source",
+          "answers": [
+            "C'est ici ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est ici ?",
+          "direction": "to-target",
+          "answers": [
+            "È qua?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È lei?",
+          "answers": [
+            "È lei?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Oh no!\"",
+          "choices": [
+            "Qui est-ce ?",
+            "C'est ici ?",
+            "Oh non !"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È suo?",
+          "direction": "to-source",
+          "answers": [
+            "Est-ce le vôtre ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Est-ce le vôtre ?",
+          "direction": "to-target",
+          "answers": [
+            "È sua?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È Tom.",
+          "answers": [
+            "È Tom."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "Phrases 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3493264",
+          "term": "È lui?",
+          "translation": "C'est lui ?",
+          "attribution": "Tatoeba #3493264 by Guybrush88; translation #3714941 by maydoo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3493264"
+        },
+        {
+          "id": "tatoeba-4591552",
+          "term": "Ma no.",
+          "translation": "Mais non.",
+          "attribution": "Tatoeba #4591552 by Guybrush88; translation #4320360 by gillux",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4591552"
+        },
+        {
+          "id": "tatoeba-4923951",
+          "term": "A noi.",
+          "translation": "À nous.",
+          "attribution": "Tatoeba #4923951 by Guybrush88; translation #4923944 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923951"
+        },
+        {
+          "id": "tatoeba-4923952",
+          "term": "A lei.",
+          "translation": "À elle.",
+          "attribution": "Tatoeba #4923952 by Guybrush88; translation #4923950 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923952",
+          "alternatives": [
+            "À vous."
+          ]
+        },
+        {
+          "id": "tatoeba-4923953",
+          "term": "A voi.",
+          "translation": "À vous.",
+          "attribution": "Tatoeba #4923953 by Guybrush88; translation #4923940 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923953"
+        },
+        {
+          "id": "tatoeba-4923956",
+          "term": "A lui.",
+          "translation": "À lui.",
+          "attribution": "Tatoeba #4923956 by Guybrush88; translation #4923946 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4923956"
+        },
+        {
+          "id": "tatoeba-8542642",
+          "term": "Lo fa.",
+          "translation": "Il le fait.",
+          "attribution": "Tatoeba #8542642 by Guybrush88; translation #10660848 by Rovo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8542642",
+          "alternatives": [
+            "Elle le fait."
+          ]
+        },
+        {
+          "id": "tatoeba-9734851",
+          "term": "Lo ho!",
+          "translation": "Je l'ai !",
+          "attribution": "Tatoeba #9734851 by Guybrush88; translation #4594037 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9734851"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È lui?\"",
+          "choices": [
+            "À nous.",
+            "C'est lui ?",
+            "Mais non."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ma no.",
+          "direction": "to-source",
+          "answers": [
+            "Mais non."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "À nous.",
+          "direction": "to-target",
+          "answers": [
+            "A noi."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "A lei.",
+          "answers": [
+            "A lei."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"A voi.\"",
+          "choices": [
+            "Mais non.",
+            "C'est lui ?",
+            "À vous."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "A lui.",
+          "direction": "to-source",
+          "answers": [
+            "À lui."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Il le fait.",
+          "direction": "to-target",
+          "answers": [
+            "Lo fa."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo ho!",
+          "answers": [
+            "Lo ho!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "Phrases 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-9734852",
+          "term": "La ho!",
+          "translation": "Je l'ai !",
+          "attribution": "Tatoeba #9734852 by Guybrush88; translation #4594037 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9734852"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "Je t'aime.",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #2075910 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389",
+          "alternatives": [
+            "Je t'aime !"
+          ]
+        },
+        {
+          "id": "tatoeba-373871",
+          "term": "È vero?",
+          "translation": "C'est vrai ?",
+          "attribution": "Tatoeba #373871 by Pharamp; translation #181681 by gillux",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373871"
+        },
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "Je ne sais pas.",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #3100 by Sprachprofi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606"
+        },
+        {
+          "id": "tatoeba-380194",
+          "term": "Vi amo.",
+          "translation": "Je vous aime.",
+          "attribution": "Tatoeba #380194 by Pharamp; translation #7563 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380194"
+        },
+        {
+          "id": "tatoeba-428083",
+          "term": "Mi ami?",
+          "translation": "M'aimes-tu ?",
+          "attribution": "Tatoeba #428083 by Pharamp; translation #10405 by hirymnak",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/428083"
+        },
+        {
+          "id": "tatoeba-776976",
+          "term": "La amo.",
+          "translation": "Je l'aime.",
+          "attribution": "Tatoeba #776976 by remod; translation #1189908 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/776976"
+        },
+        {
+          "id": "tatoeba-868706",
+          "term": "Ce n'è.",
+          "translation": "Il y en a.",
+          "attribution": "Tatoeba #868706 by Guybrush88; translation #868704 by Micsmithel",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/868706"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La ho!\"",
+          "choices": [
+            "Je t'aime.",
+            "C'est vrai ?",
+            "Je l'ai !"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ti amo.",
+          "direction": "to-source",
+          "answers": [
+            "Je t'aime.",
+            "Je t'aime !"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est vrai ?",
+          "direction": "to-target",
+          "answers": [
+            "È vero?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non so.",
+          "answers": [
+            "Non so."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vi amo.\"",
+          "choices": [
+            "Je l'ai !",
+            "Je vous aime.",
+            "Je t'aime."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi ami?",
+          "direction": "to-source",
+          "answers": [
+            "M'aimes-tu ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Je l'aime.",
+          "direction": "to-target",
+          "answers": [
+            "La amo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ce n'è.",
+          "answers": [
+            "Ce n'è."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "Phrases 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-948517",
+          "term": "È così.",
+          "translation": "C'est ainsi.",
+          "attribution": "Tatoeba #948517 by Guybrush88; translation #181303 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/948517",
+          "alternatives": [
+            "C'est comme ça."
+          ]
+        },
+        {
+          "id": "tatoeba-1097984",
+          "term": "È cosa?",
+          "translation": "Vous êtes quoi ?",
+          "attribution": "Tatoeba #1097984 by Guybrush88; translation #556461 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1097984"
+        },
+        {
+          "id": "tatoeba-1260025",
+          "term": "Sei tu?",
+          "translation": "Est-ce toi ?",
+          "attribution": "Tatoeba #1260025 by Guybrush88; translation #1260019 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1260025",
+          "alternatives": [
+            "Est-ce que c'est toi ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1548284",
+          "term": "Ci sto.",
+          "translation": "J'en suis.",
+          "attribution": "Tatoeba #1548284 by Guybrush88; translation #835982 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1548284"
+        },
+        {
+          "id": "tatoeba-1627786",
+          "term": "È alto.",
+          "translation": "Il est grand.",
+          "attribution": "Tatoeba #1627786 by Guybrush88; translation #1627779 by rmdas",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1627786"
+        },
+        {
+          "id": "tatoeba-2190375",
+          "term": "È cibo.",
+          "translation": "C'est de la nourriture.",
+          "attribution": "Tatoeba #2190375 by Guybrush88; translation #2190328 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190375"
+        },
+        {
+          "id": "tatoeba-2401355",
+          "term": "È duro.",
+          "translation": "C'est dur.",
+          "attribution": "Tatoeba #2401355 by Guybrush88; translation #6380953 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2401355"
+        },
+        {
+          "id": "tatoeba-2401356",
+          "term": "È dura.",
+          "translation": "C'est difficile.",
+          "attribution": "Tatoeba #2401356 by Guybrush88; translation #869099 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2401356"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È così.\"",
+          "choices": [
+            "Est-ce toi ?",
+            "C'est ainsi.",
+            "Vous êtes quoi ?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È cosa?",
+          "direction": "to-source",
+          "answers": [
+            "Vous êtes quoi ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Est-ce toi ?",
+          "direction": "to-target",
+          "answers": [
+            "Sei tu?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci sto.",
+          "answers": [
+            "Ci sto."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È alto.\"",
+          "choices": [
+            "Vous êtes quoi ?",
+            "Il est grand.",
+            "C'est ainsi."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È cibo.",
+          "direction": "to-source",
+          "answers": [
+            "C'est de la nourriture."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est dur.",
+          "direction": "to-target",
+          "answers": [
+            "È duro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È dura.",
+          "answers": [
+            "È dura."
+          ]
+        }
+      ]
+    }
+  ]
+}

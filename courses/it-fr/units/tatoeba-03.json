@@ -1,0 +1,681 @@
+{
+  "id": "tatoeba-03",
+  "title": "Everyday sentences 3",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "Phrases 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1341858",
+          "term": "È magia.",
+          "translation": "C'est de la magie.",
+          "attribution": "Tatoeba #1341858 by Guybrush88; translation #6076356 by Whidou",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1341858"
+        },
+        {
+          "id": "tatoeba-1472383",
+          "term": "È russa.",
+          "translation": "Elle est russe.",
+          "attribution": "Tatoeba #1472383 by Guybrush88; translation #1472386 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1472383"
+        },
+        {
+          "id": "tatoeba-1618963",
+          "term": "Mi vedi?",
+          "translation": "Me vois-tu ?",
+          "attribution": "Tatoeba #1618963 by Guybrush88; translation #1936907 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1618963"
+        },
+        {
+          "id": "tatoeba-1664171",
+          "term": "Fa male?",
+          "translation": "Cela fait-il mal ?",
+          "attribution": "Tatoeba #1664171 by Guybrush88; translation #1664159 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1664171",
+          "alternatives": [
+            "Est-ce que ça fait mal ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1936946",
+          "term": "Mi vede?",
+          "translation": "Me vois-tu ?",
+          "attribution": "Tatoeba #1936946 by Guybrush88; translation #1936907 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1936946",
+          "alternatives": [
+            "Me voyez-vous ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1966430",
+          "term": "Dove va?",
+          "translation": "Où allez-vous ?",
+          "attribution": "Tatoeba #1966430 by alexmarcelo; translation #1131227 by FiRez",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1966430",
+          "alternatives": [
+            "Où est-ce qu'elle va ?"
+          ]
+        },
+        {
+          "id": "tatoeba-1989047",
+          "term": "Sam, no!",
+          "translation": "Sam, non !",
+          "attribution": "Tatoeba #1989047 by Guybrush88; translation #1989146 by Julien_PDC",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1989047"
+        },
+        {
+          "id": "tatoeba-2009178",
+          "term": "Cosa sa?",
+          "translation": "Que savez-vous ?",
+          "attribution": "Tatoeba #2009178 by Guybrush88; translation #1996469 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2009178"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È magia.\"",
+          "choices": [
+            "Me vois-tu ?",
+            "Elle est russe.",
+            "C'est de la magie."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È russa.",
+          "direction": "to-source",
+          "answers": [
+            "Elle est russe."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Me vois-tu ?",
+          "direction": "to-target",
+          "answers": [
+            "Mi vedi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Fa male?",
+          "answers": [
+            "Fa male?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi vede?\"",
+          "choices": [
+            "Me vois-tu ?",
+            "Elle est russe.",
+            "C'est de la magie."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove va?",
+          "direction": "to-source",
+          "answers": [
+            "Où allez-vous ?",
+            "Où est-ce qu'elle va ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sam, non !",
+          "direction": "to-target",
+          "answers": [
+            "Sam, no!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Cosa sa?",
+          "answers": [
+            "Cosa sa?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "Phrases 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2074691",
+          "term": "Lo sono!",
+          "translation": "Je le suis !",
+          "attribution": "Tatoeba #2074691 by Guybrush88; translation #1153664 by Wittydev",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2074691"
+        },
+        {
+          "id": "tatoeba-2124309",
+          "term": "Pure io.",
+          "translation": "Moi aussi.",
+          "attribution": "Tatoeba #2124309 by Guybrush88; translation #433586 by jerom",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2124309"
+        },
+        {
+          "id": "tatoeba-2137204",
+          "term": "Va bene.",
+          "translation": "C'est bien.",
+          "attribution": "Tatoeba #2137204 by hitori37; translation #12408 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2137204"
+        },
+        {
+          "id": "tatoeba-2189528",
+          "term": "Pago io.",
+          "translation": "Je paie.",
+          "attribution": "Tatoeba #2189528 by hitori37; translation #1846413 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2189528"
+        },
+        {
+          "id": "tatoeba-2190394",
+          "term": "È verde.",
+          "translation": "C'est vert.",
+          "attribution": "Tatoeba #2190394 by Guybrush88; translation #2190313 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190394"
+        },
+        {
+          "id": "tatoeba-2190395",
+          "term": "È morto.",
+          "translation": "C'est mort.",
+          "attribution": "Tatoeba #2190395 by Guybrush88; translation #2190345 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190395",
+          "alternatives": [
+            "Il est mort."
+          ]
+        },
+        {
+          "id": "tatoeba-2477657",
+          "term": "È scuro.",
+          "translation": "C'est sombre.",
+          "attribution": "Tatoeba #2477657 by Guybrush88; translation #2310759 by Wakano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2477657"
+        },
+        {
+          "id": "tatoeba-2477659",
+          "term": "È scura.",
+          "translation": "C'est sombre.",
+          "attribution": "Tatoeba #2477659 by Guybrush88; translation #2310759 by Wakano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2477659"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo sono!\"",
+          "choices": [
+            "C'est bien.",
+            "Je le suis !",
+            "Moi aussi."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Pure io.",
+          "direction": "to-source",
+          "answers": [
+            "Moi aussi."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est bien.",
+          "direction": "to-target",
+          "answers": [
+            "Va bene."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Pago io.",
+          "answers": [
+            "Pago io."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È verde.\"",
+          "choices": [
+            "Je le suis !",
+            "Moi aussi.",
+            "C'est vert."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È morto.",
+          "direction": "to-source",
+          "answers": [
+            "C'est mort.",
+            "Il est mort."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est sombre.",
+          "direction": "to-target",
+          "answers": [
+            "È scuro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È scura.",
+          "answers": [
+            "È scura."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "Phrases 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2502588",
+          "term": "È bella?",
+          "translation": "Est-elle belle ?",
+          "attribution": "Tatoeba #2502588 by Guybrush88; translation #2508102 by Micsmithel",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2502588"
+        },
+        {
+          "id": "tatoeba-2527263",
+          "term": "È buona.",
+          "translation": "Vous êtes bonne.",
+          "attribution": "Tatoeba #2527263 by Guybrush88; translation #1121173 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2527263"
+        },
+        {
+          "id": "tatoeba-2555006",
+          "term": "Ci sarò.",
+          "translation": "J'y serai.",
+          "attribution": "Tatoeba #2555006 by Guybrush88; translation #3587695 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2555006"
+        },
+        {
+          "id": "tatoeba-2555792",
+          "term": "Lo vuoi?",
+          "translation": "Le veux-tu ?",
+          "attribution": "Tatoeba #2555792 by Guybrush88; translation #2946296 by Wakano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2555792"
+        },
+        {
+          "id": "tatoeba-2595379",
+          "term": "È Tokyo.",
+          "translation": "C'est Tokyo.",
+          "attribution": "Tatoeba #2595379 by Guybrush88; translation #644857 by Quonpi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2595379"
+        },
+        {
+          "id": "tatoeba-2681785",
+          "term": "È ovvio.",
+          "translation": "Cela coule de source.",
+          "attribution": "Tatoeba #2681785 by Guybrush88; translation #2681788 by Micsmithel",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2681785"
+        },
+        {
+          "id": "tatoeba-2706631",
+          "term": "Si alzi.",
+          "translation": "Levez-vous.",
+          "attribution": "Tatoeba #2706631 by Guybrush88; translation #4418197 by sicerabibax",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2706631"
+        },
+        {
+          "id": "tatoeba-2831557",
+          "term": "È ricco.",
+          "translation": "Il est riche.",
+          "attribution": "Tatoeba #2831557 by Guybrush88; translation #1791449 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2831557"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È bella?\"",
+          "choices": [
+            "Est-elle belle ?",
+            "J'y serai.",
+            "Vous êtes bonne."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È buona.",
+          "direction": "to-source",
+          "answers": [
+            "Vous êtes bonne."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "J'y serai.",
+          "direction": "to-target",
+          "answers": [
+            "Ci sarò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo vuoi?",
+          "answers": [
+            "Lo vuoi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È Tokyo.\"",
+          "choices": [
+            "Vous êtes bonne.",
+            "Est-elle belle ?",
+            "C'est Tokyo."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È ovvio.",
+          "direction": "to-source",
+          "answers": [
+            "Cela coule de source."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Levez-vous.",
+          "direction": "to-target",
+          "answers": [
+            "Si alzi."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È ricco.",
+          "answers": [
+            "È ricco."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "Phrases 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3117560",
+          "term": "È fiera.",
+          "translation": "Elle est fière.",
+          "attribution": "Tatoeba #3117560 by Guybrush88; translation #3117559 by Aiji",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3117560"
+        },
+        {
+          "id": "tatoeba-3251747",
+          "term": "Ha sete?",
+          "translation": "Avez-vous soif ?",
+          "attribution": "Tatoeba #3251747 by Guybrush88; translation #459655 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3251747"
+        },
+        {
+          "id": "tatoeba-3282381",
+          "term": "È buono.",
+          "translation": "Vous êtes bon.",
+          "attribution": "Tatoeba #3282381 by Guybrush88; translation #1121171 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3282381"
+        },
+        {
+          "id": "tatoeba-3407134",
+          "term": "Ci sarà?",
+          "translation": "Y serez-vous ?",
+          "attribution": "Tatoeba #3407134 by Guybrush88; translation #11234035 by Rovo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3407134"
+        },
+        {
+          "id": "tatoeba-3833302",
+          "term": "Ha fame.",
+          "translation": "Il a faim.",
+          "attribution": "Tatoeba #3833302 by Guybrush88; translation #2070909 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3833302",
+          "alternatives": [
+            "Elle a faim.",
+            "Vous avez faim."
+          ]
+        },
+        {
+          "id": "tatoeba-3943980",
+          "term": "Si rasò.",
+          "translation": "Il se rasa.",
+          "attribution": "Tatoeba #3943980 by Guybrush88; translation #2348043 by Rovo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3943980"
+        },
+        {
+          "id": "tatoeba-4202970",
+          "term": "Lo farà.",
+          "translation": "Il va le faire.",
+          "attribution": "Tatoeba #4202970 by Guybrush88; translation #4069639 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4202970",
+          "alternatives": [
+            "Elle va le faire."
+          ]
+        },
+        {
+          "id": "tatoeba-4416304",
+          "term": "È serio.",
+          "translation": "C'est sérieux.",
+          "attribution": "Tatoeba #4416304 by Guybrush88; translation #2284701 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4416304"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È fiera.\"",
+          "choices": [
+            "Elle est fière.",
+            "Vous êtes bon.",
+            "Avez-vous soif ?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Ha sete?",
+          "direction": "to-source",
+          "answers": [
+            "Avez-vous soif ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Vous êtes bon.",
+          "direction": "to-target",
+          "answers": [
+            "È buono."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci sarà?",
+          "answers": [
+            "Ci sarà?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ha fame.\"",
+          "choices": [
+            "Il a faim.",
+            "Elle est fière.",
+            "Avez-vous soif ?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Si rasò.",
+          "direction": "to-source",
+          "answers": [
+            "Il se rasa."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Il va le faire.",
+          "direction": "to-target",
+          "answers": [
+            "Lo farà."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È serio.",
+          "answers": [
+            "È serio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "Phrases 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4429157",
+          "term": "Se vuoi.",
+          "translation": "Si tu veux.",
+          "attribution": "Tatoeba #4429157 by Guybrush88; translation #621385 by qdii",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4429157"
+        },
+        {
+          "id": "tatoeba-4475439",
+          "term": "Chi, io?",
+          "translation": "Qui, moi ?",
+          "attribution": "Tatoeba #4475439 by Guybrush88; translation #4475366 by sicerabibax",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4475439"
+        },
+        {
+          "id": "tatoeba-4511768",
+          "term": "Lo nega?",
+          "translation": "Le nie-t-il ?",
+          "attribution": "Tatoeba #4511768 by Guybrush88; translation #4599027 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4511768",
+          "alternatives": [
+            "Le nie-t-elle ?"
+          ]
+        },
+        {
+          "id": "tatoeba-4522681",
+          "term": "Si levi!",
+          "translation": "Levez-vous !",
+          "attribution": "Tatoeba #4522681 by Guybrush88; translation #1158446 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4522681"
+        },
+        {
+          "id": "tatoeba-4564607",
+          "term": "Da dove?",
+          "translation": "D'où ?",
+          "attribution": "Tatoeba #4564607 by Guybrush88; translation #4578451 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564607"
+        },
+        {
+          "id": "tatoeba-4564684",
+          "term": "Mi dica!",
+          "translation": "Dites-moi !",
+          "attribution": "Tatoeba #4564684 by Guybrush88; translation #1927908 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564684"
+        },
+        {
+          "id": "tatoeba-4564790",
+          "term": "Non qui.",
+          "translation": "Pas ici.",
+          "attribution": "Tatoeba #4564790 by Guybrush88; translation #4579491 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564790"
+        },
+        {
+          "id": "tatoeba-4582926",
+          "term": "Di cosa?",
+          "translation": "De quoi ?",
+          "attribution": "Tatoeba #4582926 by Guybrush88; translation #952623 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4582926"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Se vuoi.\"",
+          "choices": [
+            "Qui, moi ?",
+            "Si tu veux.",
+            "Le nie-t-il ?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Chi, io?",
+          "direction": "to-source",
+          "answers": [
+            "Qui, moi ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Le nie-t-il ?",
+          "direction": "to-target",
+          "answers": [
+            "Lo nega?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Si levi!",
+          "answers": [
+            "Si levi!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Da dove?\"",
+          "choices": [
+            "D'où ?",
+            "Si tu veux.",
+            "Qui, moi ?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi dica!",
+          "direction": "to-source",
+          "answers": [
+            "Dites-moi !"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Pas ici.",
+          "direction": "to-target",
+          "answers": [
+            "Non qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Di cosa?",
+          "answers": [
+            "Di cosa?"
+          ]
+        }
+      ]
+    }
+  ]
+}
