@@ -1,0 +1,11 @@
+{
+  "id": "it-en",
+  "target": "it",
+  "source": "en",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "description": "Start speaking Italian from zero: greetings, everyday phrases and the basics of grammar.",
+  "level": "A1",
+  "icon": "🇮🇹",
+  "units": ["01-greetings"]
+}

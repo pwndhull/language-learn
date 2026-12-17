@@ -1,0 +1,40 @@
+{
+  "id": "01-greetings",
+  "title": "Greetings",
+  "description": "Say hello and goodbye, and introduce yourself.",
+  "lessons": [
+    {
+      "id": "hello-goodbye",
+      "title": "Hello and goodbye",
+      "intro": "Italians use \"ciao\" with friends and family for both hello and goodbye. With strangers, use \"buongiorno\" during the day and \"buonasera\" from late afternoon.",
+      "vocabulary": [
+        { "id": "ciao", "term": "ciao", "translation": "hi", "alternatives": ["hello", "bye"], "notes": "Informal. Means both hello and goodbye." },
+        { "id": "buongiorno", "term": "buongiorno", "translation": "good morning", "alternatives": ["good day", "hello"], "notes": "Formal greeting, used until mid-afternoon." },
+        { "id": "buonasera", "term": "buonasera", "translation": "good evening", "notes": "Formal greeting from late afternoon." },
+        { "id": "arrivederci", "term": "arrivederci", "translation": "goodbye" },
+        { "id": "a-presto", "term": "a presto", "translation": "see you soon" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which word means \"goodbye\"?", "choices": ["buongiorno", "arrivederci", "buonasera"], "answer": 1 },
+        { "type": "translate", "prompt": "good evening", "direction": "to-target", "answers": ["buonasera"] },
+        { "type": "translate", "prompt": "a presto", "direction": "to-source", "answers": ["see you soon"] },
+        { "type": "listen", "text": "ciao", "answers": ["ciao"] }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": "Introducing yourself",
+      "vocabulary": [
+        { "id": "mi-chiamo", "term": "mi chiamo", "translation": "my name is", "notes": "Literally \"I call myself\"." },
+        { "id": "come-ti-chiami", "term": "come ti chiami?", "translation": "what is your name?", "alternatives": ["what's your name?"], "notes": "Informal." },
+        { "id": "piacere", "term": "piacere", "translation": "nice to meet you", "alternatives": ["pleased to meet you"] },
+        { "id": "grazie", "term": "grazie", "translation": "thank you", "alternatives": ["thanks"] }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you say \"nice to meet you\"?", "choices": ["piacere", "grazie", "ciao"], "answer": 0 },
+        { "type": "translate", "prompt": "my name is Luca", "direction": "to-target", "answers": ["mi chiamo Luca"] },
+        { "type": "translate", "prompt": "come ti chiami?", "direction": "to-source", "answers": ["what is your name?", "what's your name?"] }
+      ]
+    }
+  ]
+}

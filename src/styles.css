@@ -1,0 +1,39 @@
+:root {
+  --bg: #fbfaf7;
+  --fg: #1d2421;
+  --muted: #5d6762;
+  --accent: #1f6f5c;
+  --card: #ffffff;
+  --border: #e3e0d8;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--fg);
+  background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151a18; --fg: #e9ece9; --muted: #a3aca7; --accent: #5cc4a6; --card: #1e2522; --border: #2e3833; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); }
+main { max-width: 56rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); }
+.brand { font-family: Georgia, serif; font-size: 1.35rem; text-decoration: none; color: var(--fg); }
+.brand span { color: var(--accent); }
+.site-footer { text-align: center; color: var(--muted); font-size: 0.875rem; padding: 2rem 1rem; }
+.hero h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); margin-bottom: 0.25rem; }
+.hero p { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; }
+.course-grid { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.course-card { display: flex; flex-direction: column; gap: 0.25rem; text-decoration: none; color: var(--fg); height: 100%; }
+.course-card:hover, .course-card:focus-visible { border-color: var(--accent); }
+.course-card .icon { font-size: 2rem; }
+.back { display: inline-block; margin-bottom: 1rem; text-decoration: none; }
+.units { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.units h2 { margin: 0 0 0.25rem; font-size: 1.2rem; }
+.lessons { padding-left: 1.25rem; }
+.intro { background: var(--card); border-left: 4px solid var(--accent); padding: 0.75rem 1rem; border-radius: 4px; }
+.vocab { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; }
+.vocab th, .vocab td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.coming-soon { color: var(--muted); }
