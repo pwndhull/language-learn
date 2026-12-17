@@ -1,7 +1,7 @@
 {
   "id": "01-greetings",
   "title": "Greetings",
-  "description": "Say hello and goodbye, and introduce yourself.",
+  "description": "Say hello and goodbye, introduce yourself and ask how someone is.",
   "lessons": [
     {
       "id": "hello-goodbye",
@@ -12,28 +12,67 @@
         { "id": "buongiorno", "term": "buongiorno", "translation": "good morning", "alternatives": ["good day", "hello"], "notes": "Formal greeting, used until mid-afternoon." },
         { "id": "buonasera", "term": "buonasera", "translation": "good evening", "notes": "Formal greeting from late afternoon." },
         { "id": "arrivederci", "term": "arrivederci", "translation": "goodbye" },
-        { "id": "a-presto", "term": "a presto", "translation": "see you soon" }
+        { "id": "a-presto", "term": "a presto", "translation": "see you soon" },
+        { "id": "u01-buonanotte", "term": "buonanotte", "translation": "good night", "alternatives": ["goodnight"], "notes": "Said when going to bed or leaving late at night, not as a greeting." },
+        { "id": "u01-salve", "term": "salve", "translation": "hello", "alternatives": ["hi"], "notes": "Neutral greeting, a safe choice when you are not sure whether to be formal." }
       ],
       "exercises": [
         { "type": "multiple-choice", "prompt": "Which word means \"goodbye\"?", "choices": ["buongiorno", "arrivederci", "buonasera"], "answer": 1 },
         { "type": "translate", "prompt": "good evening", "direction": "to-target", "answers": ["buonasera"] },
         { "type": "translate", "prompt": "a presto", "direction": "to-source", "answers": ["see you soon"] },
-        { "type": "listen", "text": "ciao", "answers": ["ciao"] }
+        { "type": "listen", "text": "ciao", "answers": ["ciao"] },
+        { "type": "multiple-choice", "prompt": "You walk into a shop at 10 in the morning. What do you say?", "choices": ["buonanotte", "buongiorno", "buonasera", "a presto"], "answer": 1 },
+        { "type": "translate", "prompt": "buonanotte", "direction": "to-source", "answers": ["good night", "goodnight"] },
+        { "type": "translate", "prompt": "goodbye", "direction": "to-target", "answers": ["arrivederci", "ciao"] },
+        { "type": "listen", "text": "Buonasera, a presto!", "answers": ["Buonasera, a presto!"] }
       ]
     },
     {
       "id": "introductions",
       "title": "Introducing yourself",
+      "intro": "To give your name, say \"mi chiamo\" and then your name. Ask a friend \"come ti chiami?\", but ask a stranger or an older person \"come si chiama?\", which is the polite form.",
       "vocabulary": [
         { "id": "mi-chiamo", "term": "mi chiamo", "translation": "my name is", "notes": "Literally \"I call myself\"." },
         { "id": "come-ti-chiami", "term": "come ti chiami?", "translation": "what is your name?", "alternatives": ["what's your name?"], "notes": "Informal." },
         { "id": "piacere", "term": "piacere", "translation": "nice to meet you", "alternatives": ["pleased to meet you"] },
-        { "id": "grazie", "term": "grazie", "translation": "thank you", "alternatives": ["thanks"] }
+        { "id": "grazie", "term": "grazie", "translation": "thank you", "alternatives": ["thanks"] },
+        { "id": "u01-come-si-chiama", "term": "come si chiama?", "translation": "what is your name?", "alternatives": ["what's your name?"], "notes": "Formal (Lei form). Use it with adults you do not know." },
+        { "id": "u01-prego", "term": "prego", "translation": "you're welcome", "alternatives": ["you are welcome", "go ahead"], "notes": "The usual reply to grazie. Also used to invite someone in or to let them go first." }
       ],
       "exercises": [
         { "type": "multiple-choice", "prompt": "How do you say \"nice to meet you\"?", "choices": ["piacere", "grazie", "ciao"], "answer": 0 },
         { "type": "translate", "prompt": "my name is Luca", "direction": "to-target", "answers": ["mi chiamo Luca"] },
-        { "type": "translate", "prompt": "come ti chiami?", "direction": "to-source", "answers": ["what is your name?", "what's your name?"] }
+        { "type": "translate", "prompt": "come ti chiami?", "direction": "to-source", "answers": ["what is your name?", "what's your name?"] },
+        { "type": "multiple-choice", "prompt": "You meet your new manager. How do you ask their name politely?", "choices": ["come ti chiami?", "come si chiama?", "mi chiamo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Someone says \"grazie\" to you. What do you answer?", "choices": ["prego", "piacere", "buonasera"], "answer": 0 },
+        { "type": "translate", "prompt": "Piacere, mi chiamo Giulia.", "direction": "to-source", "answers": ["nice to meet you, my name is Giulia", "nice to meet you, my name's Giulia", "nice to meet you, I'm Giulia", "nice to meet you, I am Giulia", "pleased to meet you, my name is Giulia", "pleased to meet you, my name's Giulia", "pleased to meet you, I'm Giulia", "pleased to meet you, I am Giulia"] },
+        { "type": "translate", "prompt": "you're welcome", "direction": "to-target", "answers": ["prego"] },
+        { "type": "listen", "text": "Mi chiamo Marco, piacere.", "answers": ["Mi chiamo Marco, piacere."] }
+      ]
+    },
+    {
+      "id": "how-are-you",
+      "title": "How are you?",
+      "intro": "Ask a friend \"come stai?\" and a stranger or an older person \"come sta?\". To return the question, say \"e tu?\" to a friend and \"e Lei?\" to be polite. In the same way, \"scusa\" is informal and \"scusi\" is formal.",
+      "vocabulary": [
+        { "id": "u01-come-stai", "term": "come stai?", "translation": "how are you?", "notes": "Informal, to a friend or family member." },
+        { "id": "u01-come-sta", "term": "come sta?", "translation": "how are you?", "notes": "Formal (Lei form), to a stranger or someone older." },
+        { "id": "u01-bene", "term": "bene", "translation": "well", "alternatives": ["fine", "good"], "notes": "Adverb. Bene, grazie = fine, thanks. Sto bene = I'm fine." },
+        { "id": "u01-male", "term": "male", "translation": "badly", "alternatives": ["bad", "not well"], "notes": "Adverb. Non c'è male = not bad." },
+        { "id": "u01-cosi-cosi", "term": "così così", "translation": "so-so", "alternatives": ["so so"], "notes": "Neither good nor bad." },
+        { "id": "u01-e-tu", "term": "e tu?", "translation": "and you?", "alternatives": ["what about you?"], "notes": "Informal. Formal: e Lei?" },
+        { "id": "u01-scusa", "term": "scusa", "translation": "sorry", "alternatives": ["excuse me"], "notes": "Informal. Formal: scusi. Use it to apologise or to get someone's attention." },
+        { "id": "u01-per-favore", "term": "per favore", "translation": "please", "notes": "Goes at the end or the start of a request: un caffè, per favore." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you ask a stranger \"how are you?\" politely?", "choices": ["come stai?", "come sta?", "come ti chiami?"], "answer": 1 },
+        { "type": "translate", "prompt": "How are you? (to a friend)", "direction": "to-target", "answers": ["come stai?", "tu come stai?"] },
+        { "type": "translate", "prompt": "Bene, grazie. E tu?", "direction": "to-source", "answers": ["fine, thanks. And you?", "fine, thank you. And you?", "well, thanks. And you?", "well, thank you. And you?", "good, thanks. And you?", "good, thank you. And you?", "I'm fine, thanks. And you?", "I'm fine, thank you. And you?", "I am fine, thanks. And you?", "I am fine, thank you. And you?", "fine, thanks. What about you?", "fine, thank you. What about you?"] },
+        { "type": "multiple-choice", "prompt": "What does \"male\" mean in \"Sto male\"?", "choices": ["well", "so-so", "badly", "please"], "answer": 2 },
+        { "type": "listen", "text": "Scusi, come sta?", "answers": ["Scusi, come sta?"] },
+        { "type": "translate", "prompt": "please", "direction": "to-target", "answers": ["per favore", "per piacere", "per cortesia"] },
+        { "type": "translate", "prompt": "Scusa, come stai?", "direction": "to-source", "answers": ["sorry, how are you?", "excuse me, how are you?"] },
+        { "type": "translate", "prompt": "So-so, and you? (formal)", "direction": "to-target", "answers": ["così così, e Lei?"] }
       ]
     }
   ]

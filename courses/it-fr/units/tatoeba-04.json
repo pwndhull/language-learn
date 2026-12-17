@@ -1,11 +1,11 @@
 {
   "id": "tatoeba-04",
-  "title": "Everyday sentences 4",
-  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "title": "Phrases du quotidien 4",
+  "description": "Des phrases courtes et authentiques, traduites par les contributeurs de Tatoeba.",
   "lessons": [
     {
       "id": "phrases-16",
-      "title": "Phrases 16",
+      "title": "Expressions 16",
       "vocabulary": [
         {
           "id": "tatoeba-4585606",
@@ -135,7 +135,7 @@
     },
     {
       "id": "phrases-17",
-      "title": "Phrases 17",
+      "title": "Expressions 17",
       "vocabulary": [
         {
           "id": "tatoeba-4619147",
@@ -271,7 +271,7 @@
     },
     {
       "id": "phrases-18",
-      "title": "Phrases 18",
+      "title": "Expressions 18",
       "vocabulary": [
         {
           "id": "tatoeba-5686457",
@@ -401,7 +401,7 @@
     },
     {
       "id": "phrases-19",
-      "title": "Phrases 19",
+      "title": "Expressions 19",
       "vocabulary": [
         {
           "id": "tatoeba-10012861",
@@ -531,7 +531,7 @@
     },
     {
       "id": "phrases-20",
-      "title": "Phrases 20",
+      "title": "Expressions 20",
       "vocabulary": [
         {
           "id": "tatoeba-4515",

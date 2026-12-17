@@ -1,11 +1,11 @@
 {
   "id": "tatoeba-03",
-  "title": "Everyday sentences 3",
-  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "title": "Sätze für jeden Tag 3",
+  "description": "Kurze, echte Sätze mit Übersetzungen von Tatoeba-Mitwirkenden.",
   "lessons": [
     {
       "id": "phrases-11",
-      "title": "Phrases 11",
+      "title": "Redewendungen 11",
       "vocabulary": [
         {
           "id": "tatoeba-1255615",
@@ -145,7 +145,7 @@
     },
     {
       "id": "phrases-12",
-      "title": "Phrases 12",
+      "title": "Redewendungen 12",
       "vocabulary": [
         {
           "id": "tatoeba-1426846",
@@ -275,7 +275,7 @@
     },
     {
       "id": "phrases-13",
-      "title": "Phrases 13",
+      "title": "Redewendungen 13",
       "vocabulary": [
         {
           "id": "tatoeba-1980104",
@@ -416,7 +416,7 @@
     },
     {
       "id": "phrases-14",
-      "title": "Phrases 14",
+      "title": "Redewendungen 14",
       "vocabulary": [
         {
           "id": "tatoeba-2193932",
@@ -557,7 +557,7 @@
     },
     {
       "id": "phrases-15",
-      "title": "Phrases 15",
+      "title": "Redewendungen 15",
       "vocabulary": [
         {
           "id": "tatoeba-2731143",

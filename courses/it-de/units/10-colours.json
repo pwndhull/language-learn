@@ -1,0 +1,81 @@
+{
+  "id": "10-colours",
+  "title": "Farben und Beschreibungen",
+  "description": "Benenne Farben, passe Adjektive an Nomen an und beschreibe Dinge aus dem Alltag.",
+  "lessons": [
+    {
+      "id": "colours",
+      "title": "Farben",
+      "intro": "Im Italienischen stehen Farben meist nach dem Nomen: una macchina rossa (ein rotes Auto). Die meisten Farben passen ihre Endung an das Nomen an, aber blu, rosa und viola ändern sich nie: le borse blu (die blauen Taschen).",
+      "vocabulary": [
+        { "id": "u10-rosso", "term": "rosso", "translation": "rot", "notes": "Adjektiv: rosso, rossa, rossi, rosse." },
+        { "id": "u10-blu", "term": "blu", "translation": "blau", "alternatives": ["dunkelblau"], "notes": "Unveränderlich: ändert sich nie. Hellblau heißt azzurro." },
+        { "id": "u10-verde", "term": "verde", "translation": "grün", "notes": "Endet auf -e: verde (Singular), verdi (Plural)." },
+        { "id": "u10-giallo", "term": "giallo", "translation": "gelb", "notes": "giallo, gialla, gialli, gialle." },
+        { "id": "u10-bianco", "term": "bianco", "translation": "weiß", "notes": "Plural: bianchi, bianche." },
+        { "id": "u10-nero", "term": "nero", "translation": "schwarz", "notes": "nero, nera, neri, nere." },
+        { "id": "u10-rosa", "term": "rosa", "translation": "rosa", "alternatives": ["pink"], "notes": "Unveränderlich. Auch das Nomen la rosa (die Rose)." },
+        { "id": "u10-viola", "term": "viola", "translation": "lila", "alternatives": ["violett"], "notes": "Unveränderlich." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Welches Wort bedeutet „gelb“?", "choices": ["verde", "giallo", "rosso", "bianco"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Was ist richtig für „die blauen Taschen“?", "choices": ["le borse blu", "le borse blue", "le borse blui"], "answer": 0 },
+        { "type": "translate", "prompt": "ein rotes Auto", "direction": "to-target", "answers": ["una macchina rossa", "un'auto rossa", "un'automobile rossa"] },
+        { "type": "translate", "prompt": "il gatto nero", "direction": "to-source", "answers": ["die schwarze Katze", "der schwarze Kater"] },
+        { "type": "translate", "prompt": "der Weißwein", "direction": "to-target", "answers": ["il vino bianco"] },
+        { "type": "translate", "prompt": "Ho due camicie rosa.", "direction": "to-source", "answers": ["ich habe zwei rosa Hemden", "ich habe 2 rosa Hemden", "ich habe zwei rosa Blusen", "ich habe 2 rosa Blusen", "ich habe zwei pinke Hemden", "ich habe 2 pinke Hemden"] },
+        { "type": "listen", "text": "La casa è gialla.", "answers": ["la casa è gialla"] },
+        { "type": "listen", "text": "Il mare è blu.", "answers": ["il mare è blu"] }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "Adjektive anpassen",
+      "intro": "Adjektive richten sich in Geschlecht und Zahl nach dem Nomen, anders als im Deutschen auch nach sein (la casa è gialla, le case sono gialle). Adjektive auf -o haben vier Formen: -o (maskulin Singular), -a (feminin Singular), -i (maskulin Plural) und -e (feminin Plural). Adjektive auf -e haben nur zwei: -e im Singular und -i im Plural.",
+      "vocabulary": [
+        { "id": "u10-il-libro", "term": "il libro", "translation": "das Buch", "notes": "Maskulin. Plural: i libri." },
+        { "id": "u10-la-penna", "term": "la penna", "translation": "der Stift", "alternatives": ["der Kugelschreiber", "der Füller"], "notes": "Feminin. Plural: le penne." },
+        { "id": "u10-la-mela", "term": "la mela", "translation": "der Apfel", "notes": "Feminin. Plural: le mele." },
+        { "id": "u10-gli-occhi", "term": "gli occhi", "translation": "die Augen", "notes": "Maskulin Plural. Singular: l'occhio." },
+        { "id": "u10-le-scarpe", "term": "le scarpe", "translation": "die Schuhe", "notes": "Feminin Plural. Singular: la scarpa." },
+        { "id": "u10-la-macchina", "term": "la macchina", "translation": "das Auto", "alternatives": ["der Wagen"], "notes": "Feminin. Auch l'auto." },
+        { "id": "u10-i-capelli", "term": "i capelli", "translation": "die Haare", "alternatives": ["Haare", "das Haar"], "notes": "Maskulin Plural, wie „die Haare“. Ho i capelli neri = Ich habe schwarze Haare." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wähle die richtige Endung: „le scarpe ner_“ (die schwarzen Schuhe)", "choices": ["nero", "nera", "neri", "nere"], "answer": 3 },
+        { "type": "multiple-choice", "prompt": "Wähle die richtige Endung: „i libri ross_“ (die roten Bücher)", "choices": ["rosso", "rossi", "rosse", "rossa"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Wie sagt man „grüne Augen“?", "choices": ["occhi verdi", "occhi verde", "occhi verda"], "answer": 0 },
+        { "type": "translate", "prompt": "die gelben Stifte", "direction": "to-target", "answers": ["le penne gialle"] },
+        { "type": "translate", "prompt": "Ich habe schwarze Haare.", "direction": "to-target", "answers": ["ho i capelli neri", "io ho i capelli neri"] },
+        { "type": "translate", "prompt": "Le mele sono verdi.", "direction": "to-source", "answers": ["die Äpfel sind grün"] },
+        { "type": "listen", "text": "Lei ha gli occhi verdi.", "answers": ["lei ha gli occhi verdi"] },
+        { "type": "listen", "text": "I libri sono bianchi.", "answers": ["i libri sono bianchi"] }
+      ]
+    },
+    {
+      "id": "describing-things",
+      "title": "Dinge beschreiben",
+      "intro": "Die meisten Adjektive stehen nach dem Nomen, aber einige sehr häufige wie bello, buono, grande und piccolo können auch davor stehen: una bella giornata (ein schöner Tag). Für „sehr“ setzt man molto vor das Adjektiv: molto freddo (sehr kalt).",
+      "vocabulary": [
+        { "id": "u10-grande", "term": "grande", "translation": "groß", "alternatives": ["gross"], "notes": "Endet auf -e: grande, grandi." },
+        { "id": "u10-piccolo", "term": "piccolo", "translation": "klein", "alternatives": ["kleine", "kleiner"], "notes": "piccolo, piccola, piccoli, piccole." },
+        { "id": "u10-nuovo", "term": "nuovo", "translation": "neu", "notes": "nuovo, nuova, nuovi, nuove." },
+        { "id": "u10-vecchio", "term": "vecchio", "translation": "alt", "notes": "Für Dinge und Menschen. Plural: vecchi, vecchie." },
+        { "id": "u10-bello", "term": "bello", "translation": "schön", "alternatives": ["hübsch", "gut aussehend"], "notes": "Vor einem Nomen ändert es sich wie der Artikel: un bel libro." },
+        { "id": "u10-buono", "term": "buono", "translation": "gut", "alternatives": ["lecker"], "notes": "Vor maskulinen Nomen oft buon: buon viaggio (gute Reise)." },
+        { "id": "u10-caldo", "term": "caldo", "translation": "heiß", "alternatives": ["warm"], "notes": "Fa caldo = es ist heiß (Wetter)." },
+        { "id": "u10-freddo", "term": "freddo", "translation": "kalt", "notes": "Fa freddo = es ist kalt (Wetter)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Was ist das Gegenteil von „nuovo“?", "choices": ["vecchio", "piccolo", "caldo", "bello"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Ergänze: „Le case sono ___.“ (Die Häuser sind klein.)", "choices": ["piccoli", "piccole", "piccola"], "answer": 1 },
+        { "type": "translate", "prompt": "ein großes Haus", "direction": "to-target", "answers": ["una casa grande", "una grande casa"] },
+        { "type": "translate", "prompt": "Der Kaffee ist heiß.", "direction": "to-target", "answers": ["il caffè è caldo"] },
+        { "type": "translate", "prompt": "Fa freddo oggi.", "direction": "to-source", "answers": ["es ist kalt heute", "heute ist es kalt", "es ist heute kalt"] },
+        { "type": "translate", "prompt": "Questa pizza è molto buona.", "direction": "to-source", "answers": ["diese Pizza ist sehr gut", "diese Pizza ist sehr lecker", "diese Pizza ist wirklich gut", "diese Pizza ist wirklich lecker"] },
+        { "type": "listen", "text": "Che bella giornata!", "answers": ["che bella giornata"] },
+        { "type": "listen", "text": "Il mio telefono è nuovo.", "answers": ["il mio telefono è nuovo"] }
+      ]
+    }
+  ]
+}

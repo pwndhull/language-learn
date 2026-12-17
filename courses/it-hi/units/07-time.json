@@ -1,0 +1,156 @@
+{
+  "id": "07-time",
+  "title": "दिन और समय",
+  "description": "सप्ताह के दिन, महीने और ऋतुएँ, आज और कल, और समय बताना।",
+  "lessons": [
+    {
+      "id": "days-of-the-week",
+      "title": "सप्ताह के दिन",
+      "intro": "इतालवी में दिनों के नाम छोटे अक्षर (lowercase) से लिखे जाते हैं। ज़्यादातर दिन -dì पर ख़त्म होते हैं और उनका ज़ोर आख़िरी अक्षर पर होता है: lunedì, martedì। हिंदी की तरह ज़्यादातर दिनों के नाम ग्रहों पर हैं। \"सोमवार को\" कहने के लिए बस दिन का नाम बोलें (lunedì); il lunedì का मतलब है हर सोमवार।",
+      "vocabulary": [
+        { "id": "u07-lunedi", "term": "lunedì", "translation": "सोमवार", "notes": "पुल्लिंग। चाँद (luna) के नाम पर, जैसे सोमवार सोम (चंद्रमा) के नाम पर है।" },
+        { "id": "u07-martedi", "term": "martedì", "translation": "मंगलवार", "notes": "पुल्लिंग। मंगल ग्रह (Marte) के नाम पर।" },
+        { "id": "u07-mercoledi", "term": "mercoledì", "translation": "बुधवार", "notes": "पुल्लिंग। बुध ग्रह (Mercurio) के नाम पर।" },
+        { "id": "u07-giovedi", "term": "giovedì", "translation": "गुरुवार", "alternatives": ["बृहस्पतिवार", "वीरवार"], "notes": "पुल्लिंग। बृहस्पति ग्रह (Giove) के नाम पर।" },
+        { "id": "u07-venerdi", "term": "venerdì", "translation": "शुक्रवार", "notes": "पुल्लिंग। शुक्र ग्रह (Venere) के नाम पर।" },
+        { "id": "u07-sabato", "term": "sabato", "translation": "शनिवार", "notes": "पुल्लिंग, कोई accent नहीं। ज़ोर पहले अक्षर पर: SA-ba-to।" },
+        { "id": "u07-domenica", "term": "domenica", "translation": "रविवार", "alternatives": ["इतवार"], "notes": "अकेला स्त्रीलिंग दिन: la domenica।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"बुधवार\" कौन-सा दिन है?", "choices": ["martedì", "mercoledì", "giovedì", "venerdì"], "answer": 1 },
+        { "type": "translate", "prompt": "sabato e domenica", "direction": "to-source", "answers": ["शनिवार और रविवार", "शनिवार और इतवार"] },
+        { "type": "translate", "prompt": "शुक्रवार को", "direction": "to-target", "answers": ["venerdì"] },
+        { "type": "listen", "text": "Lunedì, martedì, mercoledì.", "answers": ["lunedì martedì mercoledì"] },
+        { "type": "multiple-choice", "prompt": "\"il lunedì\" का क्या मतलब है?", "choices": ["हर सोमवार को", "पिछले सोमवार", "अगले सोमवार"], "answer": 0 },
+        { "type": "translate", "prompt": "गुरुवार", "direction": "to-target", "answers": ["giovedì"] },
+        { "type": "translate", "prompt": "la domenica", "direction": "to-source", "answers": ["हर रविवार को", "हर रविवार", "रविवार को", "रविवारों को", "हर इतवार को", "हर इतवार", "इतवार को"] },
+        { "type": "listen", "text": "Ci vediamo sabato.", "answers": ["ci vediamo sabato"] }
+      ]
+    },
+    {
+      "id": "today-and-tomorrow",
+      "title": "आज, आने वाला कल, बीता हुआ कल",
+      "intro": "oggi का मतलब है आज, domani का मतलब आने वाला कल और ieri का मतलब बीता हुआ कल। हिंदी में दोनों के लिए \"कल\" है, पर इतालवी में ये दो अलग शब्द हैं। आज कौन-सा दिन है, यह पूछने के लिए कहें \"che giorno è oggi?\" और जवाब में \"oggi è\" के बाद दिन का नाम बोलें।",
+      "vocabulary": [
+        { "id": "u07-oggi", "term": "oggi", "translation": "आज", "notes": "क्रियाविशेषण।" },
+        { "id": "u07-domani", "term": "domani", "translation": "कल (आने वाला)", "alternatives": ["कल", "आने वाला कल"], "notes": "Dopodomani = परसों (आने वाला)।" },
+        { "id": "u07-ieri", "term": "ieri", "translation": "कल (बीता हुआ)", "alternatives": ["कल", "बीता हुआ कल"], "notes": "L'altro ieri = परसों (बीता हुआ)।" },
+        { "id": "u07-il-giorno", "term": "il giorno", "translation": "दिन", "alternatives": ["दिवस"], "notes": "पुल्लिंग। बहुवचन: i giorni।" },
+        { "id": "u07-che-giorno-e-oggi", "term": "che giorno è oggi?", "translation": "आज कौन-सा दिन है?", "alternatives": ["आज क्या दिन है?", "कौन-सा दिन है?"] },
+        { "id": "u07-la-settimana", "term": "la settimana", "translation": "सप्ताह", "alternatives": ["हफ़्ता"], "notes": "स्त्रीलिंग। La settimana prossima = अगला सप्ताह।" },
+        { "id": "u07-il-fine-settimana", "term": "il fine settimana", "translation": "सप्ताहांत", "alternatives": ["वीकेंड", "हफ़्ते का आख़िर"], "notes": "पुल्लिंग। Il weekend भी आम है।" },
+        { "id": "u07-a-domani", "term": "a domani", "translation": "कल मिलते हैं", "notes": "शब्दशः \"कल तक\"।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"बीता हुआ कल\" इतालवी में कैसे कहते हैं?", "choices": ["oggi", "domani", "ieri"], "answer": 2 },
+        { "type": "translate", "prompt": "आज सोमवार है", "direction": "to-target", "answers": ["oggi è lunedì"] },
+        { "type": "translate", "prompt": "domani è sabato", "direction": "to-source", "answers": ["कल शनिवार है", "कल शनिवार होगा"] },
+        { "type": "listen", "text": "Che giorno è oggi?", "answers": ["che giorno è oggi"] },
+        { "type": "multiple-choice", "prompt": "\"il fine settimana\" का क्या मतलब है?", "choices": ["सप्ताहांत", "दिन का अंत", "अगला सप्ताह"], "answer": 0 },
+        { "type": "translate", "prompt": "कल मिलते हैं", "direction": "to-target", "answers": ["a domani", "ci vediamo domani"] },
+        { "type": "translate", "prompt": "ieri era domenica", "direction": "to-source", "answers": ["कल रविवार था", "कल इतवार था"] },
+        { "type": "listen", "text": "A domani!", "answers": ["a domani"] }
+      ]
+    },
+    {
+      "id": "months-january-to-june",
+      "title": "महीने: जनवरी से जून",
+      "intro": "इतालवी में महीने पुल्लिंग होते हैं और छोटे अक्षर से लिखे जाते हैं। किसी महीने \"में\" कहने के लिए a या in लगाएँ: a gennaio, in febbraio।",
+      "vocabulary": [
+        { "id": "u07-gennaio", "term": "gennaio", "translation": "जनवरी", "notes": "पुल्लिंग, छोटे अक्षर से।" },
+        { "id": "u07-febbraio", "term": "febbraio", "translation": "फ़रवरी", "notes": "दो b।" },
+        { "id": "u07-marzo", "term": "marzo", "translation": "मार्च" },
+        { "id": "u07-aprile", "term": "aprile", "translation": "अप्रैल" },
+        { "id": "u07-maggio", "term": "maggio", "translation": "मई" },
+        { "id": "u07-giugno", "term": "giugno", "translation": "जून", "notes": "luglio (जुलाई) से न मिलाएँ।" },
+        { "id": "u07-il-mese", "term": "il mese", "translation": "महीना", "alternatives": ["माह", "मास"], "notes": "पुल्लिंग। बहुवचन: i mesi।" },
+        { "id": "u07-che-mese-e", "term": "che mese è?", "translation": "कौन-सा महीना है?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"अप्रैल\" कौन-सा महीना है?", "choices": ["maggio", "aprile", "marzo", "giugno"], "answer": 1 },
+        { "type": "translate", "prompt": "जनवरी में", "direction": "to-target", "answers": ["a gennaio", "in gennaio"] },
+        { "type": "translate", "prompt": "marzo e aprile", "direction": "to-source", "answers": ["मार्च और अप्रैल"] },
+        { "type": "listen", "text": "Gennaio, febbraio, marzo.", "answers": ["gennaio febbraio marzo"] },
+        { "type": "multiple-choice", "prompt": "\"giugno\" का क्या मतलब है?", "choices": ["जुलाई", "जून", "जनवरी"], "answer": 1 },
+        { "type": "translate", "prompt": "मई", "direction": "to-target", "answers": ["maggio"] },
+        { "type": "translate", "prompt": "il mio compleanno è a febbraio", "direction": "to-source", "answers": ["मेरा जन्मदिन फ़रवरी में है", "मेरा जन्मदिन फरवरी में है", "मेरा जन्मदिन फ़रवरी में आता है"] },
+        { "type": "listen", "text": "Che mese è?", "answers": ["che mese è"] }
+      ]
+    },
+    {
+      "id": "months-july-to-december",
+      "title": "महीने: जुलाई से दिसंबर",
+      "intro": "Settembre, ottobre, novembre और dicembre अंग्रेज़ी महीनों (और हिंदी के सितंबर, अक्टूबर, नवंबर, दिसंबर) जैसे लगते हैं, इसलिए इन्हें याद रखना आसान है। तारीख़ के लिए il के बाद संख्या और महीना बोलें: il tre luglio (तीन जुलाई)। सिर्फ़ महीने की पहली तारीख़ अलग है: il primo agosto।",
+      "vocabulary": [
+        { "id": "u07-luglio", "term": "luglio", "translation": "जुलाई" },
+        { "id": "u07-agosto", "term": "agosto", "translation": "अगस्त", "notes": "छुट्टियों का महीना। Ferragosto, 15 अगस्त, सार्वजनिक छुट्टी है।" },
+        { "id": "u07-settembre", "term": "settembre", "translation": "सितंबर", "alternatives": ["सितम्बर"] },
+        { "id": "u07-ottobre", "term": "ottobre", "translation": "अक्टूबर", "alternatives": ["अक्तूबर"] },
+        { "id": "u07-novembre", "term": "novembre", "translation": "नवंबर", "alternatives": ["नवम्बर"] },
+        { "id": "u07-dicembre", "term": "dicembre", "translation": "दिसंबर", "alternatives": ["दिसम्बर"] },
+        { "id": "u07-il-compleanno", "term": "il compleanno", "translation": "जन्मदिन", "alternatives": ["बर्थडे"], "notes": "पुल्लिंग। Buon compleanno! = जन्मदिन मुबारक!" },
+        { "id": "u07-l-anno", "term": "l'anno", "translation": "साल", "alternatives": ["वर्ष", "बरस"], "notes": "पुल्लिंग (स्वर से पहले l')। बहुवचन: gli anni।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"अगस्त\" कौन-सा महीना है?", "choices": ["agosto", "aprile", "ottobre"], "answer": 0 },
+        { "type": "translate", "prompt": "दिसंबर में", "direction": "to-target", "answers": ["a dicembre", "in dicembre"] },
+        { "type": "translate", "prompt": "il primo luglio", "direction": "to-source", "answers": ["पहली जुलाई", "एक जुलाई", "1 जुलाई", "जुलाई की पहली तारीख़", "जुलाई की पहली तारीख", "1 जुलाई को", "पहली जुलाई को"] },
+        { "type": "listen", "text": "Il mio compleanno è a settembre.", "answers": ["il mio compleanno è a settembre"] },
+        { "type": "multiple-choice", "prompt": "\"l'anno\" का क्या मतलब है?", "choices": ["साल", "महीना", "दिन", "सप्ताह"], "answer": 0 },
+        { "type": "translate", "prompt": "मेरा जन्मदिन अक्टूबर में है", "direction": "to-target", "answers": ["il mio compleanno è a ottobre", "il mio compleanno è ad ottobre", "il mio compleanno è in ottobre"] },
+        { "type": "translate", "prompt": "novembre e dicembre", "direction": "to-source", "answers": ["नवंबर और दिसंबर", "नवम्बर और दिसम्बर"] },
+        { "type": "listen", "text": "Il quindici agosto.", "answers": ["il quindici agosto", "il 15 agosto"] }
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "ऋतुएँ और मौसम",
+      "intro": "चार ऋतुएँ हैं la primavera, l'estate, l'autunno और l'inverno, और सब छोटे अक्षर से लिखी जाती हैं। किसी ऋतु \"में\" कहने के लिए in लगाएँ: in estate, in inverno। आप d'estate और d'inverno भी सुनेंगे।",
+      "vocabulary": [
+        { "id": "u07-la-primavera", "term": "la primavera", "translation": "वसंत", "alternatives": ["बसंत", "वसंत ऋतु"], "notes": "स्त्रीलिंग।" },
+        { "id": "u07-l-estate", "term": "l'estate", "translation": "गर्मी", "alternatives": ["गर्मियाँ", "गर्मी का मौसम", "ग्रीष्म ऋतु"], "notes": "स्त्रीलिंग, भले ही यह -e पर ख़त्म होता है।" },
+        { "id": "u07-l-autunno", "term": "l'autunno", "translation": "पतझड़", "alternatives": ["पतझड़ का मौसम", "शरद ऋतु"], "notes": "पुल्लिंग।" },
+        { "id": "u07-l-inverno", "term": "l'inverno", "translation": "सर्दी", "alternatives": ["सर्दियाँ", "जाड़ा", "सर्दी का मौसम", "शीत ऋतु"], "notes": "पुल्लिंग।" },
+        { "id": "u07-la-stagione", "term": "la stagione", "translation": "ऋतु", "alternatives": ["मौसम"], "notes": "स्त्रीलिंग। बहुवचन: le stagioni।" },
+        { "id": "u07-fa-caldo", "term": "fa caldo", "translation": "गर्मी है", "alternatives": ["गर्मी हो रही है", "गर्मी पड़ रही है"], "notes": "मौसम के लिए fare का इस्तेमाल होता है: शब्दशः \"गर्मी बनाता है\"।" },
+        { "id": "u07-fa-freddo", "term": "fa freddo", "translation": "ठंड है", "alternatives": ["ठंड हो रही है", "ठंड पड़ रही है", "सर्दी है"] },
+        { "id": "u07-che-tempo-fa", "term": "che tempo fa?", "translation": "मौसम कैसा है?", "alternatives": ["कैसा मौसम है?"] }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "किस शब्द का मतलब \"सर्दी का मौसम\" है?", "choices": ["l'estate", "l'inverno", "l'autunno", "la primavera"], "answer": 1 },
+        { "type": "translate", "prompt": "गर्मियों में", "direction": "to-target", "answers": ["in estate", "d'estate"] },
+        { "type": "translate", "prompt": "in inverno fa freddo", "direction": "to-source", "answers": ["सर्दियों में ठंड होती है", "सर्दी में ठंड होती है", "सर्दियों में ठंड पड़ती है", "सर्दी में ठंड पड़ती है", "सर्दियों में ठंड है", "सर्दी में ठंड है", "जाड़े में ठंड होती है", "जाड़ों में ठंड पड़ती है"] },
+        { "type": "listen", "text": "La primavera è la mia stagione preferita.", "answers": ["la primavera è la mia stagione preferita"] },
+        { "type": "multiple-choice", "prompt": "\"fa caldo\" का क्या मतलब है?", "choices": ["गर्मी है", "ठंड है", "बारिश हो रही है"], "answer": 0 },
+        { "type": "translate", "prompt": "ठंड है", "direction": "to-target", "answers": ["fa freddo"] },
+        { "type": "translate", "prompt": "che tempo fa oggi?", "direction": "to-source", "answers": ["आज मौसम कैसा है?", "आज कैसा मौसम है?"] },
+        { "type": "listen", "text": "D'estate fa molto caldo.", "answers": ["d'estate fa molto caldo"] }
+      ]
+    },
+    {
+      "id": "telling-the-time",
+      "title": "समय बताना",
+      "intro": "समय पूछने के लिए कहें \"che ore sono?\"। जवाब में sono le के बाद घंटा बोलें (sono le due, sono le tre), लेकिन एक बजे, दोपहर बारह बजे और आधी रात के लिए è लगाएँ: è l'una, è mezzogiorno, è mezzanotte। सवा के लिए घंटे के बाद e un quarto और साढ़े के लिए e mezza जोड़ें। इतालवी में डेढ़ और ढाई के लिए अलग शब्द नहीं हैं: l'una e mezza, le due e mezza।",
+      "vocabulary": [
+        { "id": "u07-che-ore-sono", "term": "che ore sono?", "translation": "कितने बजे हैं?", "alternatives": ["क्या समय हुआ है?", "क्या टाइम हुआ है?", "समय क्या है?"], "notes": "यह भी चलता है: che ora è?" },
+        { "id": "u07-sono-le-due", "term": "sono le due", "translation": "दो बजे हैं", "alternatives": ["दो बज गए हैं", "2 बजे हैं"], "notes": "बहुवचन, क्योंकि ore (घंटे) बहुवचन है: sono le tre, sono le quattro।" },
+        { "id": "u07-e-l-una", "term": "è l'una", "translation": "एक बजा है", "alternatives": ["एक बज गया है", "1 बजा है"], "notes": "एकवचन: सिर्फ़ एक घंटा।" },
+        { "id": "u07-mezzogiorno", "term": "mezzogiorno", "translation": "दोपहर के बारह बजे", "alternatives": ["दोपहर", "दोपहर 12 बजे", "मध्याह्न"], "notes": "पुल्लिंग। È mezzogiorno = दोपहर के बारह बजे हैं।" },
+        { "id": "u07-mezzanotte", "term": "mezzanotte", "translation": "आधी रात", "notes": "स्त्रीलिंग। È mezzanotte = आधी रात हो गई है।" },
+        { "id": "u07-e-mezza", "term": "e mezza", "translation": "साढ़े", "notes": "Sono le due e mezza = ढाई बजे हैं (शब्दशः \"दो और आधा\")। E mezzo भी सही है।" },
+        { "id": "u07-e-un-quarto", "term": "e un quarto", "translation": "सवा", "alternatives": ["पंद्रह मिनट ऊपर"], "notes": "Sono le tre e un quarto = सवा तीन बजे हैं। Meno un quarto = पौने।" },
+        { "id": "u07-a-che-ora", "term": "a che ora?", "translation": "किस समय?", "alternatives": ["कितने बजे?", "किस वक़्त?"], "notes": "जवाब alle से दें: alle otto = आठ बजे। एक बजे: all'una।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"कितने बजे हैं?\" कैसे पूछते हैं?", "choices": ["che ore sono?", "che giorno è?", "quanto costa?"], "answer": 0 },
+        { "type": "translate", "prompt": "दो बजे हैं", "direction": "to-target", "answers": ["sono le due", "sono le 2"] },
+        { "type": "translate", "prompt": "è l'una", "direction": "to-source", "answers": ["एक बजा है", "एक बज गया है", "1 बजा है", "1 बज गया है"] },
+        { "type": "listen", "text": "Sono le tre e mezza.", "answers": ["sono le tre e mezza", "sono le 3 e mezza"] },
+        { "type": "multiple-choice", "prompt": "1:00 बजे के लिए कौन-सा सही है?", "choices": ["sono le una", "è l'una", "è la una"], "answer": 1 },
+        { "type": "translate", "prompt": "दोपहर के बारह बजे हैं", "direction": "to-target", "answers": ["è mezzogiorno"] },
+        { "type": "translate", "prompt": "sono le otto e un quarto", "direction": "to-source", "answers": ["सवा आठ बजे हैं", "सवा आठ बज गए हैं", "आठ बजकर पंद्रह मिनट हुए हैं", "आठ बजकर पंद्रह मिनट", "सवा 8 बजे हैं", "8:15 हुए हैं"] },
+        { "type": "listen", "text": "È mezzanotte.", "answers": ["è mezzanotte"] }
+      ]
+    }
+  ]
+}

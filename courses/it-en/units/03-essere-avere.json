@@ -1,0 +1,107 @@
+{
+  "id": "03-essere-avere",
+  "title": "To be and to have",
+  "description": "Subject pronouns, the verbs essere and avere, and how to say \"there is\" and \"there are\".",
+  "lessons": [
+    {
+      "id": "subject-pronouns",
+      "title": "I, you, he, she...",
+      "intro": "Italian often leaves out the subject pronoun, because the verb ending already shows who is meant: sono alone means \"I am\". Use tu with friends and Lei, often written with a capital L, to be polite with strangers. Lei takes the same verb form as lei (she).",
+      "vocabulary": [
+        { "id": "u03-io", "term": "io", "translation": "I", "notes": "Pronoun. Not capitalised in Italian unless it starts a sentence." },
+        { "id": "u03-tu", "term": "tu", "translation": "you", "notes": "Pronoun, informal singular: friends, family, children." },
+        { "id": "u03-lui", "term": "lui", "translation": "he", "notes": "Pronoun." },
+        { "id": "u03-lei", "term": "lei", "translation": "she", "notes": "Pronoun. With a capital L, Lei is the formal \"you\"." },
+        { "id": "u03-lei-formal", "term": "Lei", "translation": "you", "notes": "Pronoun, formal singular. Uses the same verb form as lei (she): Lei è, Lei ha." },
+        { "id": "u03-noi", "term": "noi", "translation": "we", "notes": "Pronoun." },
+        { "id": "u03-voi", "term": "voi", "translation": "you", "alternatives": ["you all", "you guys"], "notes": "Pronoun, plural: talking to two or more people." },
+        { "id": "u03-loro", "term": "loro", "translation": "they", "notes": "Pronoun, for people of any gender." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which pronoun means \"we\"?", "choices": ["voi", "noi", "loro", "lui"], "answer": 1 },
+        { "type": "translate", "prompt": "they", "direction": "to-target", "answers": ["loro"] },
+        { "type": "translate", "prompt": "lui", "direction": "to-source", "answers": ["he"] },
+        { "type": "multiple-choice", "prompt": "You are talking to a shop assistant you don't know. Which \"you\" do you use?", "choices": ["tu", "Lei", "voi"], "answer": 1 },
+        { "type": "listen", "text": "io, tu, lui, lei", "answers": ["io, tu, lui, lei"] },
+        { "type": "translate", "prompt": "noi", "direction": "to-source", "answers": ["we"] },
+        { "type": "multiple-choice", "prompt": "Which pronoun do you use to speak to two friends at once?", "choices": ["tu", "voi", "loro"], "answer": 1 },
+        { "type": "listen", "text": "noi, voi, loro", "answers": ["noi, voi, loro"] }
+      ]
+    },
+    {
+      "id": "essere",
+      "title": "Essere: to be",
+      "intro": "Essere (to be) is irregular: sono, sei, è, siamo, siete, sono. Watch the accent: è means \"is\", while e without an accent means \"and\". Sono means both \"I am\" and \"they are\".",
+      "vocabulary": [
+        { "id": "u03-io-sono", "term": "io sono", "translation": "I am", "alternatives": ["I'm"], "notes": "Verb essere. Often just: sono." },
+        { "id": "u03-tu-sei", "term": "tu sei", "translation": "you are", "alternatives": ["you're"], "notes": "Verb essere, informal singular." },
+        { "id": "u03-lui-e", "term": "lui è", "translation": "he is", "alternatives": ["he's"], "notes": "Verb essere. Also lei è = she is, Lei è = you are (formal). Always with the accent." },
+        { "id": "u03-noi-siamo", "term": "noi siamo", "translation": "we are", "alternatives": ["we're"], "notes": "Verb essere." },
+        { "id": "u03-voi-siete", "term": "voi siete", "translation": "you are", "alternatives": ["you're", "you all are"], "notes": "Verb essere, plural you." },
+        { "id": "u03-loro-sono", "term": "loro sono", "translation": "they are", "alternatives": ["they're"], "notes": "Verb essere. Same form as io sono." },
+        { "id": "u03-italiano", "term": "italiano", "translation": "Italian", "notes": "Adjective: italiano, italiana, italiani, italiane. No capital letter in Italian." },
+        { "id": "u03-stanco", "term": "stanco", "translation": "tired", "notes": "Adjective: stanco, stanca, stanchi, stanche." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Fill the gap: Noi ___ italiani. (We are Italian.)", "choices": ["siete", "siamo", "sono", "sei"], "answer": 1 },
+        { "type": "translate", "prompt": "I am tired.", "direction": "to-target", "answers": ["sono stanco", "sono stanca", "io sono stanco", "io sono stanca"] },
+        { "type": "translate", "prompt": "Lei è italiana.", "direction": "to-source", "answers": ["she is Italian", "she's Italian", "you are Italian", "you're Italian"] },
+        { "type": "listen", "text": "Siete stanchi?", "answers": ["Siete stanchi?"] },
+        { "type": "translate", "prompt": "We are Italian.", "direction": "to-target", "answers": ["siamo italiani", "noi siamo italiani", "siamo italiane", "noi siamo italiane"] },
+        { "type": "multiple-choice", "prompt": "What does \"e\" (without an accent) mean?", "choices": ["is", "and", "you are"], "answer": 1 },
+        { "type": "translate", "prompt": "Tu sei stanco?", "direction": "to-source", "answers": ["are you tired?", "you are tired?", "you're tired?"] },
+        { "type": "listen", "text": "Luca e Sara sono italiani.", "answers": ["Luca e Sara sono italiani."] }
+      ]
+    },
+    {
+      "id": "avere",
+      "title": "Avere: to have",
+      "intro": "Avere (to have) is irregular too: ho, hai, ha, abbiamo, avete, hanno. The h is never pronounced; it only tells ho (I have) apart from o (or), and ha (has) apart from a (to, at). Italian uses avere where English uses \"to be\" for age, hunger and thirst: ho fame means \"I'm hungry\".",
+      "vocabulary": [
+        { "id": "u03-io-ho", "term": "io ho", "translation": "I have", "alternatives": ["I've got", "I have got"], "notes": "Verb avere. The h is silent. Often just: ho." },
+        { "id": "u03-tu-hai", "term": "tu hai", "translation": "you have", "alternatives": ["you've got", "you have got"], "notes": "Verb avere, informal singular." },
+        { "id": "u03-lui-ha", "term": "lui ha", "translation": "he has", "alternatives": ["he's got", "he has got"], "notes": "Verb avere. Also lei ha = she has, Lei ha = you have (formal)." },
+        { "id": "u03-noi-abbiamo", "term": "noi abbiamo", "translation": "we have", "alternatives": ["we've got", "we have got"], "notes": "Verb avere. Double b." },
+        { "id": "u03-voi-avete", "term": "voi avete", "translation": "you have", "alternatives": ["you've got", "you all have"], "notes": "Verb avere, plural you." },
+        { "id": "u03-loro-hanno", "term": "loro hanno", "translation": "they have", "alternatives": ["they've got", "they have got"], "notes": "Verb avere. Double n." },
+        { "id": "u03-avere-fame", "term": "avere fame", "translation": "to be hungry", "notes": "Literally \"to have hunger\": ho fame = I'm hungry." },
+        { "id": "u03-avere-sete", "term": "avere sete", "translation": "to be thirsty", "notes": "Literally \"to have thirst\": ho sete = I'm thirsty." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Fill the gap: Loro ___ fame. (They are hungry.)", "choices": ["hanno", "avete", "abbiamo", "ha"], "answer": 0 },
+        { "type": "translate", "prompt": "I'm hungry.", "direction": "to-target", "answers": ["ho fame", "io ho fame"] },
+        { "type": "translate", "prompt": "Hai sete?", "direction": "to-source", "answers": ["are you thirsty?", "you are thirsty?", "you're thirsty?"] },
+        { "type": "listen", "text": "Abbiamo fame.", "answers": ["Abbiamo fame."] },
+        { "type": "translate", "prompt": "They are thirsty.", "direction": "to-target", "answers": ["hanno sete", "loro hanno sete"] },
+        { "type": "multiple-choice", "prompt": "How do you say \"you have\" to a group of people?", "choices": ["hai", "avete", "hanno"], "answer": 1 },
+        { "type": "translate", "prompt": "Marco ha vent'anni.", "direction": "to-source", "answers": ["Marco is twenty years old", "Marco is twenty", "Marco's twenty", "Marco's twenty years old", "Marco is 20 years old", "Marco is 20"] },
+        { "type": "listen", "text": "Ho sete, e tu?", "answers": ["Ho sete, e tu?"] }
+      ]
+    },
+    {
+      "id": "ce-ci-sono",
+      "title": "There is, there are",
+      "intro": "Use c'è (there is) for one thing and ci sono (there are) for more than one: c'è un bar, ci sono due bar. To ask where something is, say dov'è, short for dove è.",
+      "vocabulary": [
+        { "id": "u03-c-e", "term": "c'è", "translation": "there is", "alternatives": ["there's", "is there"], "notes": "Short for ci è. Used with one thing." },
+        { "id": "u03-ci-sono", "term": "ci sono", "translation": "there are", "alternatives": ["are there"], "notes": "Used with more than one thing." },
+        { "id": "u03-non-c-e", "term": "non c'è", "translation": "there isn't", "alternatives": ["there is not", "there is no", "there's no"], "notes": "Put non before the verb to make it negative: non ci sono = there aren't." },
+        { "id": "u03-qui", "term": "qui", "translation": "here", "notes": "Adverb. Qua also means here." },
+        { "id": "u03-dove", "term": "dove", "translation": "where", "notes": "Question word. dove + è becomes dov'è." },
+        { "id": "u03-dov-e-il-bagno", "term": "Dov'è il bagno?", "translation": "Where is the bathroom?", "alternatives": ["Where's the bathroom?", "Where is the toilet?", "Where's the toilet?", "Where is the restroom?"], "notes": "il bagno = bathroom, toilet." },
+        { "id": "u03-un-bar", "term": "un bar", "translation": "a café", "alternatives": ["a cafe", "a bar", "a coffee bar"], "notes": "Noun, masculine. An Italian bar is mostly a café. Plural: i bar (no change)." },
+        { "id": "u03-una-farmacia", "term": "una farmacia", "translation": "a pharmacy", "alternatives": ["a chemist", "a chemist's", "a drugstore"], "notes": "Noun, feminine: la farmacia, le farmacie." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Fill the gap: ___ due bar qui. (There are two cafés here.)", "choices": ["C'è", "Ci sono", "Dov'è"], "answer": 1 },
+        { "type": "translate", "prompt": "There is a pharmacy here.", "direction": "to-target", "answers": ["c'è una farmacia qui", "qui c'è una farmacia"] },
+        { "type": "translate", "prompt": "Ci sono tre bar.", "direction": "to-source", "answers": ["there are three bars", "there are three cafés", "there are three cafes", "there are 3 bars", "there are 3 cafés", "there are 3 cafes"] },
+        { "type": "listen", "text": "Dov'è il bagno?", "answers": ["Dov'è il bagno?", "Dove è il bagno?"] },
+        { "type": "translate", "prompt": "Where is the bathroom?", "direction": "to-target", "answers": ["dov'è il bagno?", "dove è il bagno?"] },
+        { "type": "multiple-choice", "prompt": "What does \"non c'è\" mean?", "choices": ["there is", "there isn't", "where is"], "answer": 1 },
+        { "type": "translate", "prompt": "C'è un bar qui?", "direction": "to-source", "answers": ["is there a café here?", "is there a cafe here?", "is there a bar here?"] },
+        { "type": "listen", "text": "Qui non c'è una farmacia.", "answers": ["Qui non c'è una farmacia."] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "11-travel",
+  "title": "Reisen und die Stadt",
+  "description": "Finde Orte in der Stadt, kaufe Zugfahrkarten und checke im Hotel ein.",
+  "lessons": [
+    {
+      "id": "places-in-town",
+      "title": "Orte in der Stadt",
+      "intro": "Lerne jeden Ort zusammen mit seinem Artikel, denn der Artikel zeigt das Geschlecht, und das stimmt oft nicht mit dem Deutschen überein: il museo ist maskulin, la banca feminin, la stazione (der Bahnhof) ebenfalls feminin. Vor einem Vokal werden il und la beide zu l': l'albergo.",
+      "vocabulary": [
+        { "id": "u11-la-stazione", "term": "la stazione", "translation": "der Bahnhof", "alternatives": ["die Station"], "notes": "Feminin, obwohl es auf -e endet." },
+        { "id": "u11-l-albergo", "term": "l'albergo", "translation": "das Hotel", "notes": "Maskulin. Plural: gli alberghi. Auch l'hotel ist üblich." },
+        { "id": "u11-il-museo", "term": "il museo", "translation": "das Museum", "notes": "Maskulin. Plural: i musei." },
+        { "id": "u11-la-farmacia", "term": "la farmacia", "translation": "die Apotheke", "alternatives": ["Apotheke"], "notes": "Betonung auf -ci-: far-ma-CI-a. Achte auf das grüne Kreuz." },
+        { "id": "u11-il-supermercato", "term": "il supermercato", "translation": "der Supermarkt", "notes": "Maskulin." },
+        { "id": "u11-la-banca", "term": "la banca", "translation": "die Bank", "notes": "Feminin. Plural: le banche." },
+        { "id": "u11-la-spiaggia", "term": "la spiaggia", "translation": "der Strand", "notes": "Feminin. Plural: le spiagge." },
+        { "id": "u11-il-centro", "term": "il centro", "translation": "die Innenstadt", "alternatives": ["das Zentrum", "das Stadtzentrum", "die Stadtmitte"], "notes": "In centro = in der Innenstadt oder in die Innenstadt." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wo kauft man Medikamente?", "choices": ["la banca", "la farmacia", "la spiaggia", "il museo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Welcher Artikel passt zu „albergo“?", "choices": ["il", "la", "l'", "le"], "answer": 2 },
+        { "type": "translate", "prompt": "Wo ist das Hotel?", "direction": "to-target", "answers": ["dov'è l'albergo?", "dove è l'albergo?", "dov'è l'hotel?", "dove è l'hotel?"] },
+        { "type": "translate", "prompt": "Gibt es hier in der Nähe einen Supermarkt?", "direction": "to-target", "answers": ["c'è un supermercato qui vicino?", "c'è un supermercato qua vicino?", "c'è un supermercato vicino?"] },
+        { "type": "translate", "prompt": "La banca è chiusa.", "direction": "to-source", "answers": ["die Bank ist geschlossen", "die Bank ist zu"] },
+        { "type": "translate", "prompt": "Il museo è in centro.", "direction": "to-source", "answers": ["das Museum ist in der Innenstadt", "das Museum ist im Zentrum", "das Museum ist im Stadtzentrum", "das Museum ist in der Stadtmitte"] },
+        { "type": "listen", "text": "La spiaggia è vicino all'albergo.", "answers": ["la spiaggia è vicino all'albergo"] },
+        { "type": "listen", "text": "La stazione è lontana.", "answers": ["la stazione è lontana"] }
+      ]
+    },
+    {
+      "id": "tickets-and-trains",
+      "title": "Fahrkarten und Züge",
+      "intro": "Am Bahnhof verlangst du „un biglietto“ und sagst „solo andata“ (einfache Fahrt) oder „andata e ritorno“ (hin und zurück). Für Uhrzeiten nimmt man alle und die Stunde: il treno parte alle otto (der Zug fährt um acht ab), aber all'una für ein Uhr. Papierfahrkarten für Regionalzüge muss man vor dem Einsteigen am Automaten entwerten.",
+      "vocabulary": [
+        { "id": "u11-un-biglietto", "term": "un biglietto", "translation": "eine Fahrkarte", "alternatives": ["ein Ticket", "ein Fahrschein", "eine Karte"], "notes": "Maskulin. Plural: i biglietti." },
+        { "id": "u11-andata-e-ritorno", "term": "andata e ritorno", "translation": "hin und zurück", "alternatives": ["Rückfahrkarte", "Hin- und Rückfahrt"], "notes": "Wörtlich: Hinweg und Rückkehr." },
+        { "id": "u11-solo-andata", "term": "solo andata", "translation": "einfache Fahrt", "alternatives": ["nur hin", "einfach"] },
+        { "id": "u11-il-binario", "term": "il binario", "translation": "das Gleis", "alternatives": ["der Bahnsteig"], "notes": "Dal binario 3 = von Gleis 3." },
+        { "id": "u11-il-treno", "term": "il treno", "translation": "der Zug", "notes": "Maskulin. Plural: i treni." },
+        { "id": "u11-il-treno-parte-alle-otto", "term": "il treno parte alle otto", "translation": "der Zug fährt um acht ab", "alternatives": ["der Zug fährt um acht", "der Zug fährt um 8 ab", "der Zug fährt um acht Uhr ab"], "notes": "Von partire (abfahren)." },
+        { "id": "u11-arriva", "term": "arriva", "translation": "kommt an", "alternatives": ["er kommt an", "sie kommt an", "es kommt an"], "notes": "Von arrivare. Il treno arriva alle dieci." },
+        { "id": "u11-in-ritardo", "term": "in ritardo", "translation": "verspätet", "alternatives": ["zu spät", "mit Verspätung"], "notes": "Il treno è in ritardo = der Zug hat Verspätung." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Du willst eine Rückfahrkarte. Was sagst du?", "choices": ["solo andata", "andata e ritorno", "in ritardo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Was bedeutet „il binario“?", "choices": ["die Fahrkarte", "das Gleis", "der Zug", "der Bahnhof"], "answer": 1 },
+        { "type": "translate", "prompt": "Eine Fahrkarte nach Florenz, bitte.", "direction": "to-target", "answers": ["un biglietto per Firenze, per favore", "un biglietto per Firenze, per piacere"] },
+        { "type": "translate", "prompt": "Der Zug fährt um neun ab.", "direction": "to-target", "answers": ["il treno parte alle nove", "il treno parte alle 9"] },
+        { "type": "translate", "prompt": "Da quale binario parte il treno?", "direction": "to-source", "answers": ["von welchem Gleis fährt der Zug ab?", "von welchem Gleis fährt der Zug?", "auf welchem Gleis fährt der Zug ab?", "von welchem Bahnsteig fährt der Zug ab?"] },
+        { "type": "translate", "prompt": "Il treno è in ritardo.", "direction": "to-source", "answers": ["der Zug hat Verspätung", "der Zug ist verspätet", "der Zug ist zu spät", "der Zug kommt zu spät"] },
+        { "type": "listen", "text": "Due biglietti, andata e ritorno.", "answers": ["due biglietti, andata e ritorno"] },
+        { "type": "listen", "text": "Il treno arriva al binario tre.", "answers": ["il treno arriva al binario tre", "il treno arriva al binario 3"] }
+      ]
+    },
+    {
+      "id": "at-the-hotel",
+      "title": "Im Hotel",
+      "intro": "Bei der Ankunft sagst du „Buongiorno, ho una prenotazione“ und nennst deinen Namen mit „a nome di“ (auf den Namen). Eine „camera doppia“ ist ein Zimmer für zwei Personen, oft mit zwei Betten; für ein Doppelbett fragst du nach einer „camera matrimoniale“.",
+      "vocabulary": [
+        { "id": "u11-una-camera-singola", "term": "una camera singola", "translation": "ein Einzelzimmer", "notes": "La camera = das Zimmer. Auch einfach: una singola." },
+        { "id": "u11-una-camera-doppia", "term": "una camera doppia", "translation": "ein Doppelzimmer", "alternatives": ["ein Zweibettzimmer", "ein Zimmer für zwei"], "notes": "Oft mit zwei Einzelbetten." },
+        { "id": "u11-una-camera-matrimoniale", "term": "una camera matrimoniale", "translation": "ein Zimmer mit Doppelbett", "alternatives": ["ein Doppelzimmer"], "notes": "Matrimoniale = für ein Paar, mit einem großen Bett." },
+        { "id": "u11-ho-una-prenotazione", "term": "ho una prenotazione", "translation": "ich habe eine Reservierung", "alternatives": ["ich habe reserviert", "ich habe eine Buchung"], "notes": "La prenotazione = die Reservierung." },
+        { "id": "u11-a-nome-di", "term": "a nome di", "translation": "auf den Namen", "alternatives": ["unter dem Namen"] },
+        { "id": "u11-per-due-notti", "term": "per due notti", "translation": "für zwei Nächte", "notes": "La notte, le notti." },
+        { "id": "u11-la-chiave", "term": "la chiave", "translation": "der Schlüssel", "notes": "Feminin. Plural: le chiavi." },
+        { "id": "u11-la-colazione-e-inclusa", "term": "la colazione è inclusa?", "translation": "ist das Frühstück inbegriffen?", "alternatives": ["ist Frühstück inklusive?", "ist das Frühstück inklusive?", "ist Frühstück inbegriffen?"], "notes": "La colazione = das Frühstück." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wie sagt man „ich habe eine Reservierung“?", "choices": ["ho una prenotazione", "ho una camera", "ho una chiave"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Eine „camera matrimoniale“ hat ...", "choices": ["zwei Einzelbetten", "ein Doppelbett", "kein Bett"], "answer": 1 },
+        { "type": "translate", "prompt": "Ein Einzelzimmer für zwei Nächte, bitte.", "direction": "to-target", "answers": ["una camera singola per due notti, per favore", "una camera singola per due notti, per piacere", "una singola per due notti, per favore", "una singola per due notti, per piacere"] },
+        { "type": "translate", "prompt": "Ist das Frühstück inbegriffen?", "direction": "to-target", "answers": ["la colazione è inclusa?", "è inclusa la colazione?"] },
+        { "type": "translate", "prompt": "Ho una prenotazione a nome di Rossi.", "direction": "to-source", "answers": ["ich habe eine Reservierung auf den Namen Rossi", "ich habe eine Reservierung unter dem Namen Rossi", "ich habe eine Reservierung für Rossi", "ich habe auf den Namen Rossi reserviert", "ich habe unter dem Namen Rossi reserviert", "ich habe eine Buchung auf den Namen Rossi", "ich habe eine Buchung unter dem Namen Rossi"] },
+        { "type": "translate", "prompt": "Dov'è la chiave?", "direction": "to-source", "answers": ["wo ist der Schlüssel?"] },
+        { "type": "listen", "text": "Vorrei una camera doppia.", "answers": ["vorrei una camera doppia"] },
+        { "type": "listen", "text": "La colazione è inclusa.", "answers": ["la colazione è inclusa"] }
+      ]
+    }
+  ]
+}

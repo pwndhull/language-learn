@@ -1,0 +1,80 @@
+{
+  "id": "09-questions",
+  "title": "सवाल और रास्ता",
+  "description": "कौन, क्या, कहाँ, कब, कैसे और क्यों पूछें, और शहर में अपना रास्ता ढूँढें।",
+  "lessons": [
+    {
+      "id": "question-words",
+      "title": "प्रश्नवाचक शब्द",
+      "intro": "प्रश्नवाचक शब्द आमतौर पर सवाल की शुरुआत में आते हैं: Dove abiti? (तुम कहाँ रहते हो?)। बोलचाल में हाँ/ना वाले सवाल का क्रम अक्सर सामान्य वाक्य जैसा ही होता है; बस अंत में आवाज़ ऊपर जाती है, बिल्कुल हिंदी की तरह। Perché का मतलब \"क्यों\" भी है और \"क्योंकि\" भी।",
+      "vocabulary": [
+        { "id": "u09-chi", "term": "chi", "translation": "कौन", "alternatives": ["किसे", "किसको"], "notes": "प्रश्नवाचक शब्द। Chi è? = कौन है?" },
+        { "id": "u09-che-cosa", "term": "che cosa", "translation": "क्या", "notes": "रोज़ की बोलचाल में अक्सर छोटा करके cosa या che।" },
+        { "id": "u09-dove", "term": "dove", "translation": "कहाँ", "notes": "è से पहले यह dov'è (कहाँ है) बन जाता है।" },
+        { "id": "u09-quando", "term": "quando", "translation": "कब", "notes": "प्रश्नवाचक शब्द भी और योजक (जब) भी।" },
+        { "id": "u09-come", "term": "come", "translation": "कैसे", "alternatives": ["जैसे", "की तरह"], "notes": "Come stai? = तुम कैसे हो? इसका मतलब \"जैसे\" या \"की तरह\" भी होता है।" },
+        { "id": "u09-perche", "term": "perché", "translation": "क्यों", "alternatives": ["क्योंकि"], "notes": "इसका मतलब क्यों भी है और क्योंकि भी। é के साथ लिखा जाता है।" },
+        { "id": "u09-quanto", "term": "quanto", "translation": "कितना", "alternatives": ["कितने", "कितनी"], "notes": "संज्ञा के साथ बदलता है, हिंदी की तरह: quanto, quanta, quanti, quante।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "किस शब्द का मतलब \"कब\" है?", "choices": ["dove", "quando", "chi", "come"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"Perché\" का मतलब \"क्यों\" है, और...", "choices": ["क्योंकि", "कहाँ", "कितना"], "answer": 0 },
+        { "type": "translate", "prompt": "मार्को कहाँ है?", "direction": "to-target", "answers": ["dov'è Marco?", "dove è Marco?", "Marco dov'è?"] },
+        { "type": "translate", "prompt": "Chi è?", "direction": "to-source", "answers": ["कौन है?", "यह कौन है?", "वह कौन है?", "वो कौन है?", "ये कौन है?"] },
+        { "type": "translate", "prompt": "तुम कैसे हो?", "direction": "to-target", "answers": ["come stai?", "come sta?", "tu come stai?", "lei come sta?"] },
+        { "type": "translate", "prompt": "Perché studi l'italiano?", "direction": "to-source", "answers": ["तुम इतालवी क्यों पढ़ते हो?", "तुम इतालवी क्यों पढ़ती हो?", "तुम इतालवी क्यों सीख रहे हो?", "तुम इतालवी क्यों सीख रही हो?", "तुम इतालवी क्यों सीखते हो?", "तुम इतालवी क्यों सीखती हो?", "तुम इतालवी क्यों पढ़ रहे हो?", "तुम इतालवी क्यों पढ़ रही हो?"] },
+        { "type": "listen", "text": "Che cosa fai?", "answers": ["che cosa fai?"] },
+        { "type": "listen", "text": "Quando parte il treno?", "answers": ["quando parte il treno?"] }
+      ]
+    },
+    {
+      "id": "asking-the-way",
+      "title": "रास्ता पूछना",
+      "intro": "किसी अजनबी का ध्यान विनम्रता से खींचने के लिए \"scusi\" कहें; दोस्तों से \"scusa\" कहें। \"Dov'è\" \"dove è\" (कहाँ है) का छोटा रूप है। \"Sempre dritto\" का मतलब है सीधे आगे; आप \"sempre diritto\" भी सुन सकते हैं।",
+      "vocabulary": [
+        { "id": "u09-scusi", "term": "scusi", "translation": "माफ़ कीजिए", "alternatives": ["सुनिए", "क्षमा कीजिए", "माफ़ करें"], "notes": "औपचारिक। अनौपचारिक: scusa।" },
+        { "id": "u09-dov-e", "term": "dov'è...?", "translation": "...कहाँ है?", "alternatives": ["कहाँ है?"], "notes": "dove è का छोटा रूप। बहुवचन: dove sono...?" },
+        { "id": "u09-a-destra", "term": "a destra", "translation": "दाईं ओर", "alternatives": ["दाएँ", "दाहिनी तरफ़", "दाईं तरफ़"] },
+        { "id": "u09-a-sinistra", "term": "a sinistra", "translation": "बाईं ओर", "alternatives": ["बाएँ", "बाईं तरफ़"] },
+        { "id": "u09-sempre-dritto", "term": "sempre dritto", "translation": "सीधे आगे", "alternatives": ["सीधे", "बिल्कुल सीधे"], "notes": "यह भी: sempre diritto।" },
+        { "id": "u09-vicino", "term": "vicino", "translation": "पास", "alternatives": ["नज़दीक", "पास में"], "notes": "Vicino a = के पास: vicino alla stazione।" },
+        { "id": "u09-lontano", "term": "lontano", "translation": "दूर", "alternatives": ["बहुत दूर"], "notes": "È lontano? = क्या दूर है?" },
+        { "id": "u09-giri-a-destra", "term": "giri a destra", "translation": "दाएँ मुड़िए", "notes": "girare (मुड़ना) का विनम्र रूप। दोस्त से: gira a destra (दाएँ मुड़ो)।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"बाईं ओर\" कैसे कहते हैं?", "choices": ["a destra", "a sinistra", "sempre dritto", "lontano"], "answer": 1 },
+        { "type": "translate", "prompt": "माफ़ कीजिए, स्टेशन कहाँ है?", "direction": "to-target", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?", "scusa, dov'è la stazione?", "scusa, dove è la stazione?", "mi scusi, dov'è la stazione?", "mi scusi, dove è la stazione?"] },
+        { "type": "translate", "prompt": "È lontano?", "direction": "to-source", "answers": ["क्या दूर है?", "क्या यह दूर है?", "क्या वह दूर है?", "दूर है?", "क्या बहुत दूर है?"] },
+        { "type": "translate", "prompt": "Sempre dritto, poi a destra.", "direction": "to-source", "answers": ["सीधे आगे, फिर दाएँ", "सीधे आगे, फिर दाईं ओर", "सीधे आगे, फिर दाईं तरफ़", "सीधे, फिर दाएँ", "सीधे जाइए, फिर दाएँ", "सीधे जाओ, फिर दाएँ", "सीधे आगे जाइए, फिर दाईं ओर"] },
+        { "type": "multiple-choice", "prompt": "\"vicino\" का क्या मतलब है?", "choices": ["दूर", "पास", "बाएँ"], "answer": 1 },
+        { "type": "translate", "prompt": "यह स्टेशन के पास है।", "direction": "to-target", "answers": ["è vicino alla stazione"] },
+        { "type": "listen", "text": "Scusi, dov'è la stazione?", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?"] },
+        { "type": "listen", "text": "Giri a sinistra.", "answers": ["giri a sinistra"] }
+      ]
+    },
+    {
+      "id": "useful-questions",
+      "title": "काम के सवाल",
+      "intro": "\"C'è\" का मतलब है \"(एक) है\" और \"ci sono\" का मतलब \"(कई) हैं\"; इन्हें ऊपर जाती आवाज़ में बोलें तो ये सवाल बन जाते हैं: C'è un bar? (क्या यहाँ कोई कैफ़े है?)। \"A che ora?\" से पूछते हैं कि कुछ किस समय होता है।",
+      "vocabulary": [
+        { "id": "u09-c-e", "term": "c'è", "translation": "है", "alternatives": ["वहाँ है", "क्या है?"], "notes": "ci è का छोटा रूप। एक चीज़ के लिए। बहुवचन: ci sono।" },
+        { "id": "u09-ci-sono", "term": "ci sono", "translation": "हैं", "alternatives": ["क्या हैं?"], "notes": "कई चीज़ों के लिए।" },
+        { "id": "u09-a-che-ora", "term": "a che ora?", "translation": "किस समय?", "alternatives": ["कितने बजे?"] },
+        { "id": "u09-quanto-costa", "term": "quanto costa?", "translation": "यह कितने का है?", "alternatives": ["कितने का है?", "इसकी क्या कीमत है?", "कितना दाम है?"], "notes": "एक से ज़्यादा चीज़ों के लिए: quanto costano?" },
+        { "id": "u09-quanti-anni-hai", "term": "quanti anni hai?", "translation": "तुम्हारी उम्र क्या है?", "notes": "शब्दशः: तुम्हारे पास कितने साल हैं? औपचारिक: quanti anni ha?" },
+        { "id": "u09-dove-sono-i-bagni", "term": "dove sono i bagni?", "translation": "शौचालय कहाँ हैं?", "alternatives": ["बाथरूम कहाँ है?", "टॉयलेट कहाँ है?", "शौचालय कहाँ है?"] },
+        { "id": "u09-che-cosa-vuol-dire", "term": "che cosa vuol dire?", "translation": "इसका क्या मतलब है?", "alternatives": ["इसका मतलब क्या है?", "उसका क्या मतलब है?"], "notes": "यह भी: cosa vuol dire?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"क्या यहाँ पास में कोई दवा की दुकान है?\" कैसे पूछते हैं?", "choices": ["C'è una farmacia qui vicino?", "Ci sono una farmacia qui vicino?", "Dov'è una farmacia lontano?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "\"ci sono\" का क्या मतलब है?", "choices": ["(एक) है", "(कई) हैं", "कहाँ हैं"], "answer": 1 },
+        { "type": "translate", "prompt": "संग्रहालय किस समय खुलता है?", "direction": "to-target", "answers": ["a che ora apre il museo?", "il museo a che ora apre?"] },
+        { "type": "translate", "prompt": "Quanti anni hai?", "direction": "to-source", "answers": ["तुम्हारी उम्र क्या है?", "तुम्हारी उम्र कितनी है?", "तुम कितने साल के हो?", "तुम कितने साल की हो?", "आपकी उम्र क्या है?", "आपकी उम्र कितनी है?"] },
+        { "type": "translate", "prompt": "Ci sono due bagni.", "direction": "to-source", "answers": ["दो शौचालय हैं", "2 शौचालय हैं", "दो बाथरूम हैं", "2 बाथरूम हैं", "दो टॉयलेट हैं", "2 टॉयलेट हैं", "यहाँ दो बाथरूम हैं", "यहाँ दो शौचालय हैं"] },
+        { "type": "translate", "prompt": "टिकट कितने का है?", "direction": "to-target", "answers": ["quanto costa il biglietto?", "il biglietto quanto costa?"] },
+        { "type": "listen", "text": "Quanto costa?", "answers": ["quanto costa?"] },
+        { "type": "listen", "text": "Che cosa vuol dire?", "answers": ["che cosa vuol dire?"] }
+      ]
+    }
+  ]
+}

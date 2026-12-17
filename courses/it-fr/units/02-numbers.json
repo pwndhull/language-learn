@@ -1,0 +1,122 @@
+{
+  "id": "02-numbers",
+  "title": "Les nombres",
+  "description": "Compter de 0 à 20, faire des calculs simples et dire ton âge.",
+  "lessons": [
+    {
+      "id": "zero-to-five",
+      "title": "Les nombres de 0 à 5",
+      "intro": "En italien, les nombres ne changent pas selon le genre du nom : due caffè, due pizze. La seule exception est uno, qui devient un ou una devant un nom, comme l'article « un / une » : un caffè, una pizza.",
+      "vocabulary": [
+        { "id": "u02-zero", "term": "zero", "translation": "zéro", "alternatives": ["0"] },
+        { "id": "u02-uno", "term": "uno", "translation": "un", "alternatives": ["1", "une"], "notes": "Devient un ou una devant un nom : un caffè, una pizza." },
+        { "id": "u02-due", "term": "due", "translation": "deux", "alternatives": ["2"] },
+        { "id": "u02-tre", "term": "tre", "translation": "trois", "alternatives": ["3"], "notes": "Pas d'accent quand il est seul, mais il en prend un à la fin des nombres plus longs : ventitré (23)." },
+        { "id": "u02-quattro", "term": "quattro", "translation": "quatre", "alternatives": ["4"], "notes": "Prononce bien le double t : quat-tro." },
+        { "id": "u02-cinque", "term": "cinque", "translation": "cinq", "alternatives": ["5"], "notes": "ci se prononce « tchi » : TCHINE-koué." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel nombre est « tre » ?", "choices": ["2", "3", "4"], "answer": 1 },
+        { "type": "translate", "prompt": "cinq", "direction": "to-target", "answers": ["cinque"] },
+        { "type": "translate", "prompt": "quattro", "direction": "to-source", "answers": ["quatre", "4"] },
+        { "type": "listen", "text": "due", "answers": ["due", "2"] },
+        { "type": "multiple-choice", "prompt": "Comment dit-on « un café » ?", "choices": ["uno caffè", "un caffè", "una caffè"], "answer": 1 },
+        { "type": "translate", "prompt": "deux pizzas", "direction": "to-target", "answers": ["due pizze"] },
+        { "type": "listen", "text": "zero, uno, due, tre, quattro, cinque", "answers": ["zero, uno, due, tre, quattro, cinque", "0, 1, 2, 3, 4, 5"] }
+      ]
+    },
+    {
+      "id": "six-to-ten",
+      "title": "Les nombres de 6 à 10",
+      "intro": "Sei veut dire six, mais c'est aussi « tu es » (tu sei) ; le contexte permet de comprendre. Pour demander « combien ? », utilise quanti? avec les noms masculins et quante? avec les noms féminins.",
+      "vocabulary": [
+        { "id": "u02-sei", "term": "sei", "translation": "six", "alternatives": ["6"], "notes": "Veut aussi dire « tu es » (tu sei)." },
+        { "id": "u02-sette", "term": "sette", "translation": "sept", "alternatives": ["7"] },
+        { "id": "u02-otto", "term": "otto", "translation": "huit", "alternatives": ["8"] },
+        { "id": "u02-nove", "term": "nove", "translation": "neuf", "alternatives": ["9"] },
+        { "id": "u02-dieci", "term": "dieci", "translation": "dix", "alternatives": ["10"] },
+        { "id": "u02-quanti", "term": "quanti?", "translation": "combien ?", "alternatives": ["combien de ?"], "notes": "Mot interrogatif. quanti avec les noms masculins, quante avec les noms féminins : quanti caffè? quante pizze?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel mot veut dire « huit » ?", "choices": ["otto", "sette", "nove", "sei"], "answer": 0 },
+        { "type": "translate", "prompt": "dix", "direction": "to-target", "answers": ["dieci"] },
+        { "type": "translate", "prompt": "sette", "direction": "to-source", "answers": ["sept", "7"] },
+        { "type": "listen", "text": "nove", "answers": ["nove", "9"] },
+        { "type": "multiple-choice", "prompt": "Comment demandes-tu « combien de pizzas ? »", "choices": ["quanti pizze?", "quante pizze?", "quanto pizze?"], "answer": 1 },
+        { "type": "translate", "prompt": "Quanti caffè?", "direction": "to-source", "answers": ["combien de cafés ?", "combien de cafés"] },
+        { "type": "translate", "prompt": "six cafés", "direction": "to-target", "answers": ["sei caffè"] },
+        { "type": "listen", "text": "sei, sette, otto, nove, dieci", "answers": ["sei, sette, otto, nove, dieci", "6, 7, 8, 9, 10"] }
+      ]
+    },
+    {
+      "id": "eleven-to-fifteen",
+      "title": "Les nombres de 11 à 15",
+      "intro": "De 11 à 16, les nombres finissent en -dici, qui vient de dieci (dix), un peu comme -ze en français (onze, douze). Pour les calculs simples, dis più pour « plus » et fa pour « égale » : dieci più due fa dodici.",
+      "vocabulary": [
+        { "id": "u02-undici", "term": "undici", "translation": "onze", "alternatives": ["11"] },
+        { "id": "u02-dodici", "term": "dodici", "translation": "douze", "alternatives": ["12"] },
+        { "id": "u02-tredici", "term": "tredici", "translation": "treize", "alternatives": ["13"] },
+        { "id": "u02-quattordici", "term": "quattordici", "translation": "quatorze", "alternatives": ["14"] },
+        { "id": "u02-quindici", "term": "quindici", "translation": "quinze", "alternatives": ["15"] },
+        { "id": "u02-piu", "term": "più", "translation": "plus", "notes": "Toujours avec un accent. Dans les calculs : tre più due fa cinque (3 + 2 = 5)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel nombre est « quattordici » ?", "choices": ["12", "14", "15", "13"], "answer": 1 },
+        { "type": "translate", "prompt": "onze", "direction": "to-target", "answers": ["undici"] },
+        { "type": "translate", "prompt": "quindici", "direction": "to-source", "answers": ["quinze", "15"] },
+        { "type": "listen", "text": "tredici", "answers": ["tredici", "13"] },
+        { "type": "multiple-choice", "prompt": "Combien font dix plus deux ? (dieci più due fa ...)", "choices": ["dodici", "undici", "tredici"], "answer": 0 },
+        { "type": "translate", "prompt": "Dieci più cinque fa quindici.", "direction": "to-source", "answers": ["dix plus cinq font quinze", "dix plus cinq égale quinze", "dix plus cinq égalent quinze", "dix plus cinq fait quinze", "dix plus cinq, ça fait quinze", "10 plus 5 font 15", "10 plus 5 égale 15", "10 plus 5 fait 15"] },
+        { "type": "translate", "prompt": "douze", "direction": "to-target", "answers": ["dodici"] },
+        { "type": "listen", "text": "undici, dodici, tredici, quattordici, quindici", "answers": ["undici, dodici, tredici, quattordici, quindici", "11, 12, 13, 14, 15"] }
+      ]
+    },
+    {
+      "id": "sixteen-to-twenty",
+      "title": "Les nombres de 16 à 20",
+      "intro": "Sedici (16) finit encore en -dici, mais à partir de 17 l'ordre s'inverse : d'abord dieci, puis l'unité, comme en français (dix-sept). Donc diciassette = 10 + 7, diciotto = 10 + 8 et diciannove = 10 + 9. Pour « moins », dis meno.",
+      "vocabulary": [
+        { "id": "u02-sedici", "term": "sedici", "translation": "seize", "alternatives": ["16"] },
+        { "id": "u02-diciassette", "term": "diciassette", "translation": "dix-sept", "alternatives": ["17", "dix sept"], "notes": "dieci + sette, avec un double s." },
+        { "id": "u02-diciotto", "term": "diciotto", "translation": "dix-huit", "alternatives": ["18", "dix huit"], "notes": "dieci + otto." },
+        { "id": "u02-diciannove", "term": "diciannove", "translation": "dix-neuf", "alternatives": ["19", "dix neuf"], "notes": "dieci + nove, avec un double n." },
+        { "id": "u02-venti", "term": "venti", "translation": "vingt", "alternatives": ["20"], "notes": "Perd souvent son i final devant une voyelle : vent'anni (vingt ans)." },
+        { "id": "u02-meno", "term": "meno", "translation": "moins", "notes": "Dans les calculs : venti meno tre fa diciassette (20 - 3 = 17)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel mot veut dire 18 ?", "choices": ["diciassette", "diciotto", "diciannove", "sedici"], "answer": 1 },
+        { "type": "translate", "prompt": "vingt", "direction": "to-target", "answers": ["venti"] },
+        { "type": "translate", "prompt": "diciassette", "direction": "to-source", "answers": ["dix-sept", "dix sept", "17"] },
+        { "type": "listen", "text": "diciannove", "answers": ["diciannove", "19"] },
+        { "type": "multiple-choice", "prompt": "Combien font vingt moins quatre ?", "choices": ["quattordici", "sedici", "diciotto"], "answer": 1 },
+        { "type": "translate", "prompt": "Vingt moins un égale dix-neuf.", "direction": "to-target", "answers": ["venti meno uno fa diciannove", "venti meno uno è diciannove", "venti meno uno è uguale a diciannove"] },
+        { "type": "translate", "prompt": "sedici", "direction": "to-source", "answers": ["seize", "16"] },
+        { "type": "listen", "text": "sedici, diciassette, diciotto, diciannove, venti", "answers": ["sedici, diciassette, diciotto, diciannove, venti", "16, 17, 18, 19, 20"] }
+      ]
+    },
+    {
+      "id": "how-old-are-you",
+      "title": "Quel âge as-tu ?",
+      "intro": "Comme en français, l'italien utilise « avoir » pour l'âge : « Ho vent'anni » = « J'ai vingt ans ». Demande à un ami « Quanti anni hai? » et à un inconnu « Quanti anni ha? ».",
+      "vocabulary": [
+        { "id": "u02-quanti-anni-hai", "term": "Quanti anni hai?", "translation": "Quel âge as-tu ?", "alternatives": ["Tu as quel âge ?", "Quel âge tu as ?"], "notes": "Familier. Mot à mot « combien d'années as-tu ? »" },
+        { "id": "u02-quanti-anni-ha", "term": "Quanti anni ha?", "translation": "Quel âge avez-vous ?", "alternatives": ["Quel âge a-t-il ?", "Quel âge a-t-elle ?", "Vous avez quel âge ?"], "notes": "Vouvoiement (Lei). Veut aussi dire « quel âge a-t-il / a-t-elle ? »" },
+        { "id": "u02-ho-dieci-anni", "term": "Ho dieci anni.", "translation": "J'ai dix ans.", "notes": "ho = j'ai, du verbe avere." },
+        { "id": "u02-ho-vent-anni", "term": "Ho vent'anni.", "translation": "J'ai vingt ans.", "notes": "venti perd son i final devant anni. Ho venti anni est aussi correct." },
+        { "id": "u02-ha-sette-anni", "term": "Ha sette anni.", "translation": "Il a sept ans.", "alternatives": ["Elle a sept ans.", "Vous avez sept ans."], "notes": "ha = il / elle a, ou vous avez (vouvoiement)." },
+        { "id": "u02-anno", "term": "l'anno", "translation": "l'année", "alternatives": ["l'an", "année", "an"], "notes": "Nom masculin : l'anno, gli anni." },
+        { "id": "u02-buon-compleanno", "term": "Buon compleanno!", "translation": "Joyeux anniversaire !", "alternatives": ["Bon anniversaire !"], "notes": "il compleanno = l'anniversaire. Les Italiens disent aussi Tanti auguri! (meilleurs vœux)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment demandes-tu son âge à un ami ?", "choices": ["Quanti anni hai?", "Quanti anni ha?", "Come stai?"], "answer": 0 },
+        { "type": "translate", "prompt": "J'ai dix-huit ans.", "direction": "to-target", "answers": ["ho diciotto anni", "io ho diciotto anni"] },
+        { "type": "translate", "prompt": "Ho quindici anni.", "direction": "to-source", "answers": ["j'ai quinze ans", "j'ai 15 ans"] },
+        { "type": "listen", "text": "Quanti anni hai?", "answers": ["Quanti anni hai?"] },
+        { "type": "multiple-choice", "prompt": "Quelle phrase veut dire « J'ai vingt ans » ?", "choices": ["Ha vent'anni.", "Ho vent'anni.", "Ho dieci anni."], "answer": 1 },
+        { "type": "translate", "prompt": "Quanti anni ha?", "direction": "to-source", "answers": ["quel âge avez-vous ?", "vous avez quel âge ?", "quel âge a-t-il ?", "quel âge a-t-elle ?", "il a quel âge ?", "elle a quel âge ?"] },
+        { "type": "translate", "prompt": "Joyeux anniversaire !", "direction": "to-target", "answers": ["buon compleanno", "tanti auguri", "auguri"] },
+        { "type": "listen", "text": "Ho vent'anni.", "answers": ["Ho vent'anni.", "Ho venti anni."] }
+      ]
+    }
+  ]
+}

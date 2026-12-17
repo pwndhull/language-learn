@@ -1,0 +1,82 @@
+{
+  "id": "11-travel",
+  "title": "यात्रा और शहर",
+  "description": "शहर में जगहें ढूँढें, ट्रेन के टिकट ख़रीदें और होटल में चेक-इन करें।",
+  "lessons": [
+    {
+      "id": "places-in-town",
+      "title": "शहर की जगहें",
+      "intro": "हर जगह का नाम उसके article (il, la...) के साथ सीखें, क्योंकि article से लिंग पता चलता है: il museo पुल्लिंग है, la banca स्त्रीलिंग। हिंदी में article नहीं होते, इसलिए इस पर ख़ास ध्यान दें। स्वर से पहले il और la दोनों l' बन जाते हैं: l'albergo।",
+      "vocabulary": [
+        { "id": "u11-la-stazione", "term": "la stazione", "translation": "स्टेशन", "alternatives": ["रेलवे स्टेशन", "रेल स्टेशन"], "notes": "स्त्रीलिंग, भले ही यह -e पर ख़त्म होता है।" },
+        { "id": "u11-l-albergo", "term": "l'albergo", "translation": "होटल", "notes": "पुल्लिंग। बहुवचन: gli alberghi। L'hotel भी आम है।" },
+        { "id": "u11-il-museo", "term": "il museo", "translation": "संग्रहालय", "alternatives": ["म्यूज़ियम"], "notes": "पुल्लिंग। बहुवचन: i musei।" },
+        { "id": "u11-la-farmacia", "term": "la farmacia", "translation": "दवा की दुकान", "alternatives": ["दवाख़ाना", "फ़ार्मेसी", "केमिस्ट की दुकान"], "notes": "ज़ोर -ci- पर: far-ma-CI-a। हरे क्रॉस का निशान ढूँढें।" },
+        { "id": "u11-il-supermercato", "term": "il supermercato", "translation": "सुपरमार्केट", "notes": "पुल्लिंग।" },
+        { "id": "u11-la-banca", "term": "la banca", "translation": "बैंक", "notes": "स्त्रीलिंग। बहुवचन: le banche।" },
+        { "id": "u11-la-spiaggia", "term": "la spiaggia", "translation": "समुद्र तट", "alternatives": ["बीच", "तट"], "notes": "स्त्रीलिंग। बहुवचन: le spiagge।" },
+        { "id": "u11-il-centro", "term": "il centro", "translation": "शहर का केंद्र", "alternatives": ["शहर का बीच", "केंद्र", "सेंटर", "शहर का मुख्य हिस्सा"], "notes": "In centro = शहर के केंद्र में या केंद्र की ओर।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "दवाइयाँ कहाँ ख़रीदते हैं?", "choices": ["la banca", "la farmacia", "la spiaggia", "il museo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"albergo\" के साथ कौन-सा article आता है?", "choices": ["il", "la", "l'", "le"], "answer": 2 },
+        { "type": "translate", "prompt": "होटल कहाँ है?", "direction": "to-target", "answers": ["dov'è l'albergo?", "dove è l'albergo?", "dov'è l'hotel?", "dove è l'hotel?"] },
+        { "type": "translate", "prompt": "क्या यहाँ पास में कोई सुपरमार्केट है?", "direction": "to-target", "answers": ["c'è un supermercato qui vicino?", "c'è un supermercato qua vicino?", "c'è un supermercato vicino?"] },
+        { "type": "translate", "prompt": "La banca è chiusa.", "direction": "to-source", "answers": ["बैंक बंद है"] },
+        { "type": "translate", "prompt": "Il museo è in centro.", "direction": "to-source", "answers": ["संग्रहालय शहर के केंद्र में है", "संग्रहालय केंद्र में है", "संग्रहालय शहर के बीच में है", "म्यूज़ियम शहर के केंद्र में है", "म्यूज़ियम सेंटर में है", "संग्रहालय सेंटर में है"] },
+        { "type": "listen", "text": "La spiaggia è vicino all'albergo.", "answers": ["la spiaggia è vicino all'albergo"] },
+        { "type": "listen", "text": "La stazione è lontana.", "answers": ["la stazione è lontana"] }
+      ]
+    },
+    {
+      "id": "tickets-and-trains",
+      "title": "टिकट और ट्रेनें",
+      "intro": "स्टेशन पर \"un biglietto\" माँगें और कहें \"solo andata\" (सिर्फ़ जाने का) या \"andata e ritorno\" (आने-जाने का)। समय के लिए alle और घंटा बोलें: il treno parte alle otto (ट्रेन आठ बजे छूटती है), लेकिन एक बजे के लिए all'una। क्षेत्रीय ट्रेनों के काग़ज़ वाले टिकट चढ़ने से पहले मशीन में validate (मुहर लगवाना) करने ज़रूरी हैं।",
+      "vocabulary": [
+        { "id": "u11-un-biglietto", "term": "un biglietto", "translation": "एक टिकट", "notes": "पुल्लिंग। बहुवचन: i biglietti।" },
+        { "id": "u11-andata-e-ritorno", "term": "andata e ritorno", "translation": "आने-जाने का टिकट", "alternatives": ["आने-जाने का", "रिटर्न टिकट", "राउंड ट्रिप"], "notes": "शब्दशः: जाना और लौटना।" },
+        { "id": "u11-solo-andata", "term": "solo andata", "translation": "सिर्फ़ जाने का", "alternatives": ["सिर्फ़ जाने का टिकट", "एक तरफ़ा", "एक तरफ़ का टिकट", "वन-वे"] },
+        { "id": "u11-il-binario", "term": "il binario", "translation": "प्लेटफ़ॉर्म", "alternatives": ["पटरी"], "notes": "Dal binario 3 = प्लेटफ़ॉर्म 3 से।" },
+        { "id": "u11-il-treno", "term": "il treno", "translation": "ट्रेन", "alternatives": ["रेलगाड़ी"], "notes": "पुल्लिंग। बहुवचन: i treni।" },
+        { "id": "u11-il-treno-parte-alle-otto", "term": "il treno parte alle otto", "translation": "ट्रेन आठ बजे छूटती है", "alternatives": ["ट्रेन आठ बजे जाती है", "ट्रेन आठ बजे निकलती है", "ट्रेन 8 बजे छूटती है", "ट्रेन आठ बजे चलती है"], "notes": "partire (रवाना होना) से।" },
+        { "id": "u11-arriva", "term": "arriva", "translation": "पहुँचता है", "alternatives": ["पहुँचती है", "वह पहुँचता है", "वह पहुँचती है", "आता है", "आती है"], "notes": "arrivare से। Il treno arriva alle dieci = ट्रेन दस बजे पहुँचती है।" },
+        { "id": "u11-in-ritardo", "term": "in ritardo", "translation": "देर से", "alternatives": ["लेट"], "notes": "Il treno è in ritardo = ट्रेन लेट है।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "आपको आने-जाने का टिकट चाहिए। आप क्या कहेंगे?", "choices": ["solo andata", "andata e ritorno", "in ritardo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"il binario\" का क्या मतलब है?", "choices": ["टिकट", "प्लेटफ़ॉर्म", "ट्रेन", "स्टेशन"], "answer": 1 },
+        { "type": "translate", "prompt": "फ़्लोरेंस का एक टिकट, कृपया।", "direction": "to-target", "answers": ["un biglietto per Firenze, per favore", "un biglietto per Firenze, per piacere"] },
+        { "type": "translate", "prompt": "ट्रेन नौ बजे छूटती है।", "direction": "to-target", "answers": ["il treno parte alle nove", "il treno parte alle 9"] },
+        { "type": "translate", "prompt": "Da quale binario parte il treno?", "direction": "to-source", "answers": ["ट्रेन किस प्लेटफ़ॉर्म से छूटती है?", "ट्रेन किस प्लेटफ़ॉर्म से जाती है?", "ट्रेन किस प्लेटफ़ॉर्म से निकलती है?", "ट्रेन किस प्लेटफ़ॉर्म से चलती है?", "किस प्लेटफ़ॉर्म से ट्रेन छूटती है?", "किस प्लेटफ़ॉर्म से ट्रेन जाती है?"] },
+        { "type": "translate", "prompt": "Il treno è in ritardo.", "direction": "to-source", "answers": ["ट्रेन लेट है", "ट्रेन देर से है", "ट्रेन देरी से चल रही है", "ट्रेन लेट चल रही है"] },
+        { "type": "listen", "text": "Due biglietti, andata e ritorno.", "answers": ["due biglietti, andata e ritorno"] },
+        { "type": "listen", "text": "Il treno arriva al binario tre.", "answers": ["il treno arriva al binario tre", "il treno arriva al binario 3"] }
+      ]
+    },
+    {
+      "id": "at-the-hotel",
+      "title": "होटल में",
+      "intro": "पहुँचने पर कहें \"Buongiorno, ho una prenotazione\" और \"a nome di\" (... के नाम पर) के साथ अपना नाम बताएँ। \"camera doppia\" दो लोगों का कमरा है, अक्सर दो पलंग वाला; एक बड़े डबल बेड के लिए \"camera matrimoniale\" माँगें।",
+      "vocabulary": [
+        { "id": "u11-una-camera-singola", "term": "una camera singola", "translation": "एक सिंगल कमरा", "notes": "La camera = कमरा। सिर्फ़ una singola भी कहते हैं।" },
+        { "id": "u11-una-camera-doppia", "term": "una camera doppia", "translation": "दो लोगों का कमरा", "alternatives": ["एक डबल कमरा", "दो पलंग वाला कमरा"], "notes": "अक्सर दो सिंगल पलंग।" },
+        { "id": "u11-una-camera-matrimoniale", "term": "una camera matrimoniale", "translation": "डबल बेड वाला कमरा", "alternatives": ["एक डबल कमरा"], "notes": "Matrimoniale = जोड़े के लिए, एक बड़े पलंग वाला।" },
+        { "id": "u11-ho-una-prenotazione", "term": "ho una prenotazione", "translation": "मेरी बुकिंग है", "alternatives": ["मेरा आरक्षण है", "मेरे पास बुकिंग है", "मेरे नाम पर बुकिंग है"], "notes": "La prenotazione = बुकिंग, आरक्षण।" },
+        { "id": "u11-a-nome-di", "term": "a nome di", "translation": "के नाम पर", "alternatives": ["के नाम से"] },
+        { "id": "u11-per-due-notti", "term": "per due notti", "translation": "दो रातों के लिए", "notes": "La notte, le notti।" },
+        { "id": "u11-la-chiave", "term": "la chiave", "translation": "चाबी", "notes": "स्त्रीलिंग। बहुवचन: le chiavi।" },
+        { "id": "u11-la-colazione-e-inclusa", "term": "la colazione è inclusa?", "translation": "क्या नाश्ता शामिल है?", "notes": "La colazione = नाश्ता।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"मेरी बुकिंग है\" कैसे कहते हैं?", "choices": ["ho una prenotazione", "ho una camera", "ho una chiave"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "\"camera matrimoniale\" में होता है...", "choices": ["दो सिंगल पलंग", "एक डबल बेड", "कोई पलंग नहीं"], "answer": 1 },
+        { "type": "translate", "prompt": "दो रातों के लिए एक सिंगल कमरा, कृपया।", "direction": "to-target", "answers": ["una camera singola per due notti, per favore", "una camera singola per due notti, per piacere", "una singola per due notti, per favore", "una singola per due notti, per piacere"] },
+        { "type": "translate", "prompt": "क्या नाश्ता शामिल है?", "direction": "to-target", "answers": ["la colazione è inclusa?", "è inclusa la colazione?"] },
+        { "type": "translate", "prompt": "Ho una prenotazione a nome di Rossi.", "direction": "to-source", "answers": ["मेरी रॉसी के नाम पर बुकिंग है", "रॉसी के नाम पर मेरी बुकिंग है", "मेरी Rossi के नाम पर बुकिंग है", "Rossi के नाम पर मेरी बुकिंग है", "रॉसी के नाम से मेरी बुकिंग है", "मेरा रॉसी के नाम पर आरक्षण है", "रॉसी के नाम पर मेरा आरक्षण है", "मेरे पास रॉसी के नाम पर बुकिंग है"] },
+        { "type": "translate", "prompt": "Dov'è la chiave?", "direction": "to-source", "answers": ["चाबी कहाँ है?"] },
+        { "type": "listen", "text": "Vorrei una camera doppia.", "answers": ["vorrei una camera doppia"] },
+        { "type": "listen", "text": "La colazione è inclusa.", "answers": ["la colazione è inclusa"] }
+      ]
+    }
+  ]
+}

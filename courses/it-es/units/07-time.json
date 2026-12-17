@@ -1,0 +1,156 @@
+{
+  "id": "07-time",
+  "title": "Los días y la hora",
+  "description": "Los días de la semana, los meses y las estaciones, hoy y mañana, y cómo decir la hora.",
+  "lessons": [
+    {
+      "id": "days-of-the-week",
+      "title": "Los días de la semana",
+      "intro": "Como en español, los días de la semana se escriben con minúscula en italiano. Casi todos terminan en -dì y llevan el acento en la última sílaba: lunedì, martedì. Para decir \"el lunes\" (este lunes) basta con el día, sin artículo: lunedì. En cambio, il lunedì significa \"los lunes\", todos los lunes.",
+      "vocabulary": [
+        { "id": "u07-lunedi", "term": "lunedì", "translation": "lunes", "notes": "Masculino. Viene de la luna (luna)." },
+        { "id": "u07-martedi", "term": "martedì", "translation": "martes", "notes": "Masculino. Viene de Marte (Marte)." },
+        { "id": "u07-mercoledi", "term": "mercoledì", "translation": "miércoles", "notes": "Masculino. Viene de Mercurio (Mercurio)." },
+        { "id": "u07-giovedi", "term": "giovedì", "translation": "jueves", "notes": "Masculino. Viene de Júpiter (Giove)." },
+        { "id": "u07-venerdi", "term": "venerdì", "translation": "viernes", "notes": "Masculino. Viene de Venus (Venere)." },
+        { "id": "u07-sabato", "term": "sabato", "translation": "sábado", "notes": "Masculino, sin tilde. Acento en la primera sílaba: SA-ba-to, como en español." },
+        { "id": "u07-domenica", "term": "domenica", "translation": "domingo", "notes": "El único día femenino: la domenica." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es \"miércoles\"?", "choices": ["martedì", "mercoledì", "giovedì", "venerdì"], "answer": 1 },
+        { "type": "translate", "prompt": "sabato e domenica", "direction": "to-source", "answers": ["sábado y domingo"] },
+        { "type": "translate", "prompt": "el viernes", "direction": "to-target", "answers": ["venerdì"] },
+        { "type": "listen", "text": "Lunedì, martedì, mercoledì.", "answers": ["lunedì martedì mercoledì"] },
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"il lunedì\"?", "choices": ["los lunes", "el lunes pasado", "el próximo lunes"], "answer": 0 },
+        { "type": "translate", "prompt": "jueves", "direction": "to-target", "answers": ["giovedì"] },
+        { "type": "translate", "prompt": "la domenica", "direction": "to-source", "answers": ["los domingos", "todos los domingos", "cada domingo"] },
+        { "type": "listen", "text": "Ci vediamo sabato.", "answers": ["ci vediamo sabato"] }
+      ]
+    },
+    {
+      "id": "today-and-tomorrow",
+      "title": "Hoy, mañana, ayer",
+      "intro": "Oggi significa hoy, domani mañana e ieri ayer. Para preguntar qué día es, di \"che giorno è oggi?\" y responde con \"oggi è\" más el día.",
+      "vocabulary": [
+        { "id": "u07-oggi", "term": "oggi", "translation": "hoy", "notes": "Adverbio." },
+        { "id": "u07-domani", "term": "domani", "translation": "mañana", "notes": "Dopodomani = pasado mañana. Ojo: la mañana (parte del día) es la mattina." },
+        { "id": "u07-ieri", "term": "ieri", "translation": "ayer", "notes": "L'altro ieri = anteayer." },
+        { "id": "u07-il-giorno", "term": "il giorno", "translation": "el día", "alternatives": ["día"], "notes": "Masculino. Plural: i giorni." },
+        { "id": "u07-che-giorno-e-oggi", "term": "che giorno è oggi?", "translation": "¿qué día es hoy?", "alternatives": ["¿qué día es?", "¿a qué día estamos?"] },
+        { "id": "u07-la-settimana", "term": "la settimana", "translation": "la semana", "alternatives": ["semana"], "notes": "Femenino. La settimana prossima = la semana que viene." },
+        { "id": "u07-il-fine-settimana", "term": "il fine settimana", "translation": "el fin de semana", "alternatives": ["fin de semana"], "notes": "Masculino. También se usa mucho il weekend." },
+        { "id": "u07-a-domani", "term": "a domani", "translation": "hasta mañana", "alternatives": ["nos vemos mañana"], "notes": "Igual que en español: literalmente \"hasta mañana\"." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cómo se dice \"ayer\"?", "choices": ["oggi", "domani", "ieri"], "answer": 2 },
+        { "type": "translate", "prompt": "hoy es lunes", "direction": "to-target", "answers": ["oggi è lunedì"] },
+        { "type": "translate", "prompt": "domani è sabato", "direction": "to-source", "answers": ["mañana es sábado"] },
+        { "type": "listen", "text": "Che giorno è oggi?", "answers": ["che giorno è oggi"] },
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"il fine settimana\"?", "choices": ["el fin de semana", "el final del día", "la semana que viene"], "answer": 0 },
+        { "type": "translate", "prompt": "hasta mañana", "direction": "to-target", "answers": ["a domani", "ci vediamo domani"] },
+        { "type": "translate", "prompt": "ieri era domenica", "direction": "to-source", "answers": ["ayer era domingo", "ayer fue domingo"] },
+        { "type": "listen", "text": "A domani!", "answers": ["a domani"] }
+      ]
+    },
+    {
+      "id": "months-january-to-june",
+      "title": "Los meses: de enero a junio",
+      "intro": "Los meses son masculinos y, como en español, se escriben con minúscula. Para decir \"en\" un mes, usa a o in: a gennaio, in febbraio.",
+      "vocabulary": [
+        { "id": "u07-gennaio", "term": "gennaio", "translation": "enero", "notes": "Masculino, en minúscula." },
+        { "id": "u07-febbraio", "term": "febbraio", "translation": "febrero", "notes": "Con doble b." },
+        { "id": "u07-marzo", "term": "marzo", "translation": "marzo" },
+        { "id": "u07-aprile", "term": "aprile", "translation": "abril" },
+        { "id": "u07-maggio", "term": "maggio", "translation": "mayo" },
+        { "id": "u07-giugno", "term": "giugno", "translation": "junio", "notes": "No lo confundas con luglio (julio)." },
+        { "id": "u07-il-mese", "term": "il mese", "translation": "el mes", "alternatives": ["mes"], "notes": "Masculino. Plural: i mesi." },
+        { "id": "u07-che-mese-e", "term": "che mese è?", "translation": "¿qué mes es?", "alternatives": ["¿en qué mes estamos?"] }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es \"abril\"?", "choices": ["maggio", "aprile", "marzo", "giugno"], "answer": 1 },
+        { "type": "translate", "prompt": "en enero", "direction": "to-target", "answers": ["a gennaio", "in gennaio"] },
+        { "type": "translate", "prompt": "marzo e aprile", "direction": "to-source", "answers": ["marzo y abril"] },
+        { "type": "listen", "text": "Gennaio, febbraio, marzo.", "answers": ["gennaio febbraio marzo"] },
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"giugno\"?", "choices": ["julio", "junio", "enero"], "answer": 1 },
+        { "type": "translate", "prompt": "mayo", "direction": "to-target", "answers": ["maggio"] },
+        { "type": "translate", "prompt": "il mio compleanno è a febbraio", "direction": "to-source", "answers": ["mi cumpleaños es en febrero", "cumplo años en febrero"] },
+        { "type": "listen", "text": "Che mese è?", "answers": ["che mese è"] }
+      ]
+    },
+    {
+      "id": "months-july-to-december",
+      "title": "Los meses: de julio a diciembre",
+      "intro": "Settembre, ottobre, novembre y dicembre se parecen mucho a los meses en español, así que son fáciles de recordar. Para las fechas, di il más el número y el mes: il tre luglio (el tres de julio). Solo el día uno es distinto: il primo agosto (el primero de agosto).",
+      "vocabulary": [
+        { "id": "u07-luglio", "term": "luglio", "translation": "julio" },
+        { "id": "u07-agosto", "term": "agosto", "translation": "agosto", "notes": "Mes de vacaciones. Ferragosto, el 15 de agosto, es festivo." },
+        { "id": "u07-settembre", "term": "settembre", "translation": "septiembre", "alternatives": ["setiembre"] },
+        { "id": "u07-ottobre", "term": "ottobre", "translation": "octubre" },
+        { "id": "u07-novembre", "term": "novembre", "translation": "noviembre" },
+        { "id": "u07-dicembre", "term": "dicembre", "translation": "diciembre" },
+        { "id": "u07-il-compleanno", "term": "il compleanno", "translation": "el cumpleaños", "alternatives": ["cumpleaños"], "notes": "Masculino. Buon compleanno! = ¡Feliz cumpleaños!" },
+        { "id": "u07-l-anno", "term": "l'anno", "translation": "el año", "alternatives": ["año"], "notes": "Masculino (l' delante de vocal). Plural: gli anni." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es \"agosto\"?", "choices": ["agosto", "aprile", "ottobre"], "answer": 0 },
+        { "type": "translate", "prompt": "en diciembre", "direction": "to-target", "answers": ["a dicembre", "in dicembre"] },
+        { "type": "translate", "prompt": "il primo luglio", "direction": "to-source", "answers": ["el primero de julio", "el uno de julio", "el 1 de julio", "el 1.º de julio", "1 de julio", "primero de julio", "uno de julio"] },
+        { "type": "listen", "text": "Il mio compleanno è a settembre.", "answers": ["il mio compleanno è a settembre"] },
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"l'anno\"?", "choices": ["el año", "el mes", "el día", "la semana"], "answer": 0 },
+        { "type": "translate", "prompt": "mi cumpleaños es en octubre", "direction": "to-target", "answers": ["il mio compleanno è a ottobre", "il mio compleanno è ad ottobre", "il mio compleanno è in ottobre"] },
+        { "type": "translate", "prompt": "novembre e dicembre", "direction": "to-source", "answers": ["noviembre y diciembre"] },
+        { "type": "listen", "text": "Il quindici agosto.", "answers": ["il quindici agosto", "il 15 agosto"] }
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "Las estaciones y el tiempo",
+      "intro": "Las cuatro estaciones son la primavera, l'estate, l'autunno y l'inverno, todas en minúscula. Ojo: l'estate (el verano) es femenino. Para decir \"en\" una estación, usa in: in estate, in inverno. También oirás d'estate y d'inverno.",
+      "vocabulary": [
+        { "id": "u07-la-primavera", "term": "la primavera", "translation": "la primavera", "alternatives": ["primavera"], "notes": "Femenino, igual que en español." },
+        { "id": "u07-l-estate", "term": "l'estate", "translation": "el verano", "alternatives": ["verano", "el estío"], "notes": "Femenino, aunque termine en -e: l'estate è calda." },
+        { "id": "u07-l-autunno", "term": "l'autunno", "translation": "el otoño", "alternatives": ["otoño"], "notes": "Masculino." },
+        { "id": "u07-l-inverno", "term": "l'inverno", "translation": "el invierno", "alternatives": ["invierno"], "notes": "Masculino." },
+        { "id": "u07-la-stagione", "term": "la stagione", "translation": "la estación", "alternatives": ["estación", "la temporada"], "notes": "Femenino. Plural: le stagioni." },
+        { "id": "u07-fa-caldo", "term": "fa caldo", "translation": "hace calor", "alternatives": ["está haciendo calor"], "notes": "Para el tiempo se usa fare, como \"hacer\" en español." },
+        { "id": "u07-fa-freddo", "term": "fa freddo", "translation": "hace frío", "alternatives": ["está haciendo frío"] },
+        { "id": "u07-che-tempo-fa", "term": "che tempo fa?", "translation": "¿qué tiempo hace?", "alternatives": ["¿cómo está el tiempo?", "¿cómo está el clima?"] }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué palabra significa \"invierno\"?", "choices": ["l'estate", "l'inverno", "l'autunno", "la primavera"], "answer": 1 },
+        { "type": "translate", "prompt": "en verano", "direction": "to-target", "answers": ["in estate", "d'estate"] },
+        { "type": "translate", "prompt": "in inverno fa freddo", "direction": "to-source", "answers": ["en invierno hace frío", "hace frío en invierno", "en el invierno hace frío", "hace frío en el invierno"] },
+        { "type": "listen", "text": "La primavera è la mia stagione preferita.", "answers": ["la primavera è la mia stagione preferita"] },
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"fa caldo\"?", "choices": ["hace calor", "hace frío", "está lloviendo"], "answer": 0 },
+        { "type": "translate", "prompt": "hace frío", "direction": "to-target", "answers": ["fa freddo"] },
+        { "type": "translate", "prompt": "che tempo fa oggi?", "direction": "to-source", "answers": ["¿qué tiempo hace hoy?", "¿cómo está el tiempo hoy?", "¿cómo está el clima hoy?"] },
+        { "type": "listen", "text": "D'estate fa molto caldo.", "answers": ["d'estate fa molto caldo"] }
+      ]
+    },
+    {
+      "id": "telling-the-time",
+      "title": "Decir la hora",
+      "intro": "Pregunta la hora con \"che ore sono?\". Responde con sono le más la hora (sono le due, sono le tre), igual que \"son las dos\"; pero usa è para la una, el mediodía y la medianoche: è l'una, è mezzogiorno, è mezzanotte. Añade e un quarto para \"y cuarto\" y e mezza para \"y media\".",
+      "vocabulary": [
+        { "id": "u07-che-ore-sono", "term": "che ore sono?", "translation": "¿qué hora es?", "alternatives": ["¿qué horas son?"], "notes": "También: che ora è?" },
+        { "id": "u07-sono-le-due", "term": "sono le due", "translation": "son las dos", "alternatives": ["son las dos en punto"], "notes": "Plural, como en español: sono le tre, sono le quattro." },
+        { "id": "u07-e-l-una", "term": "è l'una", "translation": "es la una", "alternatives": ["es la una en punto"], "notes": "Singular, como en español." },
+        { "id": "u07-mezzogiorno", "term": "mezzogiorno", "translation": "mediodía", "alternatives": ["el mediodía", "las doce del mediodía"], "notes": "Masculino. È mezzogiorno = es mediodía." },
+        { "id": "u07-mezzanotte", "term": "mezzanotte", "translation": "medianoche", "alternatives": ["la medianoche"], "notes": "Femenino. È mezzanotte = es medianoche." },
+        { "id": "u07-e-mezza", "term": "e mezza", "translation": "y media", "notes": "Sono le due e mezza = son las dos y media. E mezzo también es correcto." },
+        { "id": "u07-e-un-quarto", "term": "e un quarto", "translation": "y cuarto", "alternatives": ["y quince"], "notes": "Sono le tre e un quarto = son las tres y cuarto. Meno un quarto = menos cuarto." },
+        { "id": "u07-a-che-ora", "term": "a che ora?", "translation": "¿a qué hora?", "alternatives": ["¿a qué horas?"], "notes": "Se responde con alle: alle otto = a las ocho. A la una: all'una." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cómo se pregunta \"¿qué hora es?\"?", "choices": ["che ore sono?", "che giorno è?", "quanto costa?"], "answer": 0 },
+        { "type": "translate", "prompt": "son las dos", "direction": "to-target", "answers": ["sono le due", "sono le 2"] },
+        { "type": "translate", "prompt": "è l'una", "direction": "to-source", "answers": ["es la una", "es la una en punto", "es la 1"] },
+        { "type": "listen", "text": "Sono le tre e mezza.", "answers": ["sono le tre e mezza", "sono le 3 e mezza"] },
+        { "type": "multiple-choice", "prompt": "¿Cuál es correcto para la 1:00?", "choices": ["sono le una", "è l'una", "è la una"], "answer": 1 },
+        { "type": "translate", "prompt": "es mediodía", "direction": "to-target", "answers": ["è mezzogiorno"] },
+        { "type": "translate", "prompt": "sono le otto e un quarto", "direction": "to-source", "answers": ["son las ocho y cuarto", "son las 8 y cuarto", "son las ocho y quince", "son las 8 y quince", "son las 8:15"] },
+        { "type": "listen", "text": "È mezzanotte.", "answers": ["è mezzanotte"] }
+      ]
+    }
+  ]
+}

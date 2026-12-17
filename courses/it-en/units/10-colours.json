@@ -1,0 +1,81 @@
+{
+  "id": "10-colours",
+  "title": "Colours and describing things",
+  "description": "Name colours, make adjectives agree with nouns, and describe everyday things.",
+  "lessons": [
+    {
+      "id": "colours",
+      "title": "Colours",
+      "intro": "In Italian, colours usually come after the noun: una macchina rossa (a red car). Most colours change their ending to match the noun, but blu, rosa and viola never change: le borse blu (the blue bags).",
+      "vocabulary": [
+        { "id": "u10-rosso", "term": "rosso", "translation": "red", "notes": "Adjective: rosso, rossa, rossi, rosse." },
+        { "id": "u10-blu", "term": "blu", "translation": "blue", "alternatives": ["dark blue"], "notes": "Invariable: never changes. Light blue is azzurro." },
+        { "id": "u10-verde", "term": "verde", "translation": "green", "notes": "Ends in -e: verde (singular), verdi (plural)." },
+        { "id": "u10-giallo", "term": "giallo", "translation": "yellow", "notes": "giallo, gialla, gialli, gialle." },
+        { "id": "u10-bianco", "term": "bianco", "translation": "white", "notes": "Plural: bianchi, bianche." },
+        { "id": "u10-nero", "term": "nero", "translation": "black", "notes": "nero, nera, neri, nere." },
+        { "id": "u10-rosa", "term": "rosa", "translation": "pink", "notes": "Invariable. Also the noun la rosa (rose)." },
+        { "id": "u10-viola", "term": "viola", "translation": "purple", "alternatives": ["violet"], "notes": "Invariable." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which word means \"yellow\"?", "choices": ["verde", "giallo", "rosso", "bianco"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Which is correct for \"the blue bags\"?", "choices": ["le borse blu", "le borse blue", "le borse blui"], "answer": 0 },
+        { "type": "translate", "prompt": "a red car", "direction": "to-target", "answers": ["una macchina rossa", "un'auto rossa", "un'automobile rossa"] },
+        { "type": "translate", "prompt": "il gatto nero", "direction": "to-source", "answers": ["the black cat"] },
+        { "type": "translate", "prompt": "the white wine", "direction": "to-target", "answers": ["il vino bianco"] },
+        { "type": "translate", "prompt": "Ho due camicie rosa.", "direction": "to-source", "answers": ["I have two pink shirts", "I have 2 pink shirts", "I've got two pink shirts", "I have got two pink shirts"] },
+        { "type": "listen", "text": "La casa è gialla.", "answers": ["la casa è gialla"] },
+        { "type": "listen", "text": "Il mare è blu.", "answers": ["il mare è blu"] }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "Making adjectives agree",
+      "intro": "Adjectives match the noun in gender and number. Adjectives ending in -o have four forms: -o (masculine singular), -a (feminine singular), -i (masculine plural) and -e (feminine plural). Adjectives ending in -e have only two: -e in the singular and -i in the plural.",
+      "vocabulary": [
+        { "id": "u10-il-libro", "term": "il libro", "translation": "the book", "notes": "Masculine. Plural: i libri." },
+        { "id": "u10-la-penna", "term": "la penna", "translation": "the pen", "notes": "Feminine. Plural: le penne." },
+        { "id": "u10-la-mela", "term": "la mela", "translation": "the apple", "notes": "Feminine. Plural: le mele." },
+        { "id": "u10-gli-occhi", "term": "gli occhi", "translation": "the eyes", "notes": "Masculine plural. Singular: l'occhio." },
+        { "id": "u10-le-scarpe", "term": "le scarpe", "translation": "the shoes", "notes": "Feminine plural. Singular: la scarpa." },
+        { "id": "u10-la-macchina", "term": "la macchina", "translation": "the car", "notes": "Feminine. Also l'auto." },
+        { "id": "u10-i-capelli", "term": "i capelli", "translation": "the hair", "alternatives": ["hair"], "notes": "Masculine plural: hair is plural in Italian. Ho i capelli neri = I have black hair." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Choose the right ending: \"le scarpe ner_\" (the black shoes)", "choices": ["nero", "nera", "neri", "nere"], "answer": 3 },
+        { "type": "multiple-choice", "prompt": "Choose the right ending: \"i libri ross_\" (the red books)", "choices": ["rosso", "rossi", "rosse", "rossa"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "How do you say \"green eyes\"?", "choices": ["occhi verdi", "occhi verde", "occhi verda"], "answer": 0 },
+        { "type": "translate", "prompt": "the yellow pens", "direction": "to-target", "answers": ["le penne gialle"] },
+        { "type": "translate", "prompt": "I have black hair.", "direction": "to-target", "answers": ["ho i capelli neri", "io ho i capelli neri"] },
+        { "type": "translate", "prompt": "Le mele sono verdi.", "direction": "to-source", "answers": ["the apples are green"] },
+        { "type": "listen", "text": "Lei ha gli occhi verdi.", "answers": ["lei ha gli occhi verdi"] },
+        { "type": "listen", "text": "I libri sono bianchi.", "answers": ["i libri sono bianchi"] }
+      ]
+    },
+    {
+      "id": "describing-things",
+      "title": "Describing things",
+      "intro": "Most adjectives go after the noun, but a few very common ones, like bello, buono, grande and piccolo, can also go before it: una bella giornata (a lovely day). To say \"very\", put molto before the adjective: molto freddo (very cold).",
+      "vocabulary": [
+        { "id": "u10-grande", "term": "grande", "translation": "big", "alternatives": ["large", "great"], "notes": "Ends in -e: grande, grandi." },
+        { "id": "u10-piccolo", "term": "piccolo", "translation": "small", "alternatives": ["little"], "notes": "piccolo, piccola, piccoli, piccole." },
+        { "id": "u10-nuovo", "term": "nuovo", "translation": "new", "notes": "nuovo, nuova, nuovi, nuove." },
+        { "id": "u10-vecchio", "term": "vecchio", "translation": "old", "notes": "For things and people. Plural: vecchi, vecchie." },
+        { "id": "u10-bello", "term": "bello", "translation": "beautiful", "alternatives": ["nice", "lovely", "handsome"], "notes": "Before a noun it changes like the article: un bel libro." },
+        { "id": "u10-buono", "term": "buono", "translation": "good", "alternatives": ["tasty"], "notes": "Before a masculine noun often buon: buon viaggio." },
+        { "id": "u10-caldo", "term": "caldo", "translation": "hot", "alternatives": ["warm"], "notes": "Fa caldo = it's hot (weather)." },
+        { "id": "u10-freddo", "term": "freddo", "translation": "cold", "notes": "Fa freddo = it's cold (weather)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "What is the opposite of \"nuovo\"?", "choices": ["vecchio", "piccolo", "caldo", "bello"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Complete: \"Le case sono ___.\" (The houses are small.)", "choices": ["piccoli", "piccole", "piccola"], "answer": 1 },
+        { "type": "translate", "prompt": "a big house", "direction": "to-target", "answers": ["una casa grande", "una grande casa"] },
+        { "type": "translate", "prompt": "The coffee is hot.", "direction": "to-target", "answers": ["il caffè è caldo"] },
+        { "type": "translate", "prompt": "Fa freddo oggi.", "direction": "to-source", "answers": ["it's cold today", "it is cold today", "today it's cold", "today it is cold"] },
+        { "type": "translate", "prompt": "Questa pizza è molto buona.", "direction": "to-source", "answers": ["this pizza is very good", "this pizza is really good", "this pizza is very tasty", "this pizza is really tasty"] },
+        { "type": "listen", "text": "Che bella giornata!", "answers": ["che bella giornata"] },
+        { "type": "listen", "text": "Il mio telefono è nuovo.", "answers": ["il mio telefono è nuovo"] }
+      ]
+    }
+  ]
+}

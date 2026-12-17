@@ -1,0 +1,107 @@
+{
+  "id": "08-are-verbs",
+  "title": "रोज़ की क्रियाएँ (-are)",
+  "description": "नियमित -are क्रियाओं का वर्तमान काल, आपकी दिनचर्या, और non से \"नहीं\" कहना।",
+  "lessons": [
+    {
+      "id": "i-you-he-she",
+      "title": "मैं, तुम, वह",
+      "intro": "नियमित -are क्रियाओं में -are हटाकर अंत (ending) जोड़ते हैं: parlare से io parlo, tu parli, lui या lei parla। कर्ता सर्वनाम (io, tu...) अक्सर छोड़ दिए जाते हैं, क्योंकि अंत से ही पता चल जाता है कि कौन बोल रहा है। हिंदी के विपरीत, इतालवी क्रिया बोलने वाले के लिंग से नहीं बदलती: io parlo = मैं बोलता हूँ / मैं बोलती हूँ। बड़े L वाला Lei औपचारिक \"आप\" है और वही रूप लेता है: Lei parla।",
+      "vocabulary": [
+        { "id": "u08-parlare", "term": "parlare", "translation": "बोलना", "alternatives": ["बात करना"], "notes": "नियमित -are क्रिया।" },
+        { "id": "u08-parlo", "term": "parlo", "translation": "मैं बोलता हूँ", "alternatives": ["मैं बोलती हूँ", "मैं बोल रहा हूँ", "मैं बोल रही हूँ", "मैं बात करता हूँ", "मैं बात करती हूँ"], "notes": "io parlo। वर्तमान काल का मतलब \"मैं बोल रहा/रही हूँ\" भी होता है।" },
+        { "id": "u08-parli", "term": "parli", "translation": "तुम बोलते हो", "alternatives": ["तुम बोलती हो", "तू बोलता है", "तू बोलती है", "तुम बोल रहे हो", "तुम बोल रही हो", "तुम बात करते हो"], "notes": "tu parli: अनौपचारिक तुम/तू, एक व्यक्ति।" },
+        { "id": "u08-parla", "term": "parla", "translation": "वह बोलता है", "alternatives": ["वह बोलती है", "आप बोलते हैं", "आप बोलती हैं", "वह बोल रहा है", "वह बोल रही है"], "notes": "lui/lei parla। औपचारिक आप के लिए भी: Lei parla।" },
+        { "id": "u08-abitare", "term": "abitare", "translation": "रहना", "notes": "जहाँ आप रहते हैं (निवास)। ज़ोर पहले अक्षर पर: io àbito।" },
+        { "id": "u08-abito", "term": "abito", "translation": "मैं रहता हूँ", "alternatives": ["मैं रहती हूँ", "मैं रह रहा हूँ", "मैं रह रही हूँ"], "notes": "शहर से पहले a (abito a Roma), देश से पहले in (abito in Italia)।" },
+        { "id": "u08-lavorare", "term": "lavorare", "translation": "काम करना", "notes": "नियमित -are क्रिया: lavoro, lavori, lavora।" },
+        { "id": "u08-inglese", "term": "inglese", "translation": "अंग्रेज़ी", "notes": "भाषाओं के नाम छोटे अक्षर से लिखे जाते हैं: parlo inglese, parlo italiano।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"मैं बोलता हूँ\" कैसे कहते हैं?", "choices": ["parlo", "parli", "parla"], "answer": 0 },
+        { "type": "translate", "prompt": "मैं इतालवी बोलता हूँ", "direction": "to-target", "answers": ["parlo italiano", "io parlo italiano", "parlo l'italiano", "io parlo l'italiano"] },
+        { "type": "translate", "prompt": "abiti a Roma?", "direction": "to-source", "answers": ["क्या तुम रोम में रहते हो?", "क्या तुम रोम में रहती हो?", "तुम रोम में रहते हो?", "तुम रोम में रहती हो?", "क्या तू रोम में रहता है?", "क्या तू रोम में रहती है?"] },
+        { "type": "listen", "text": "Lei lavora a Milano.", "answers": ["lei lavora a Milano"] },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Tu ___ inglese.\" (तुम बोलते हो)", "choices": ["parlo", "parli", "parla", "parlano"], "answer": 1 },
+        { "type": "translate", "prompt": "वह नेपल्स में काम करती है", "direction": "to-target", "answers": ["lavora a Napoli", "lei lavora a Napoli"] },
+        { "type": "translate", "prompt": "Marco parla inglese", "direction": "to-source", "answers": ["मार्को अंग्रेज़ी बोलता है", "मार्को अंग्रेज़ी बोल रहा है", "Marco अंग्रेज़ी बोलता है", "Marco अंग्रेज़ी बोल रहा है"] },
+        { "type": "listen", "text": "Abito in Italia.", "answers": ["abito in Italia"] }
+      ]
+    },
+    {
+      "id": "we-you-they",
+      "title": "हम, तुम लोग और वे",
+      "intro": "-are क्रियाओं के बहुवचन रूप हैं noi parliamo, voi parlate और loro parlano। parlano में ज़ोर पहले अक्षर पर रहता है: PAR-la-no। -iare पर ख़त्म होने वाली क्रियाएँ, जैसे mangiare और studiare, i को कभी दोहराती नहीं: tu mangi, noi mangiamo, tu studi।",
+      "vocabulary": [
+        { "id": "u08-parliamo", "term": "parliamo", "translation": "हम बोलते हैं", "alternatives": ["हम बोल रहे हैं", "हम बात करते हैं", "चलो बात करते हैं"], "notes": "noi parliamo। इसका मतलब \"चलो बात करें\" भी होता है।" },
+        { "id": "u08-parlate", "term": "parlate", "translation": "तुम लोग बोलते हो", "alternatives": ["आप लोग बोलते हैं", "तुम सब बोलते हो", "तुम लोग बोल रहे हो"], "notes": "voi parlate: एक से ज़्यादा लोगों के लिए तुम/आप।" },
+        { "id": "u08-parlano", "term": "parlano", "translation": "वे बोलते हैं", "alternatives": ["वे बोल रहे हैं", "वो बोलते हैं", "वे बात करते हैं"], "notes": "loro parlano। ज़ोर पहले अक्षर पर।" },
+        { "id": "u08-mangiare", "term": "mangiare", "translation": "खाना", "notes": "-iare क्रिया: mangio, mangi (एक i), mangia, mangiamo, mangiate, mangiano।" },
+        { "id": "u08-mangiamo", "term": "mangiamo", "translation": "हम खाते हैं", "alternatives": ["हम खा रहे हैं", "चलो खाते हैं", "चलो खाएँ"], "notes": "noi mangiamo। \"चलो खाएँ\" के लिए भी इस्तेमाल होता है।" },
+        { "id": "u08-studiare", "term": "studiare", "translation": "पढ़ना", "notes": "पढ़ाई करना। -iare क्रिया: studio, studi, studia, studiamo, studiate, studiano।" },
+        { "id": "u08-studiano", "term": "studiano", "translation": "वे पढ़ते हैं", "alternatives": ["वे पढ़ रहे हैं", "वे पढ़ाई करते हैं", "वो पढ़ते हैं"], "notes": "loro studiano।" },
+        { "id": "u08-abitate", "term": "abitate", "translation": "तुम लोग रहते हो", "alternatives": ["आप लोग रहते हैं", "तुम सब रहते हो"], "notes": "voi abitate। Dove abitate? = तुम लोग कहाँ रहते हो?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"हम बोलते हैं\" कैसे कहते हैं?", "choices": ["parlano", "parliamo", "parlate"], "answer": 1 },
+        { "type": "translate", "prompt": "हम आठ बजे खाना खाते हैं", "direction": "to-target", "answers": ["mangiamo alle otto", "noi mangiamo alle otto", "mangiamo alle 8", "noi mangiamo alle 8"] },
+        { "type": "translate", "prompt": "loro studiano italiano", "direction": "to-source", "answers": ["वे इतालवी पढ़ते हैं", "वे इतालवी पढ़ती हैं", "वे इतालवी पढ़ रहे हैं", "वो इतालवी पढ़ते हैं", "वे इतालवी की पढ़ाई करते हैं"] },
+        { "type": "listen", "text": "Dove abitate?", "answers": ["dove abitate"] },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Voi ___ molto.\" (तुम लोग काम करते हो)", "choices": ["lavoriamo", "lavorate", "lavorano"], "answer": 1 },
+        { "type": "translate", "prompt": "वे अंग्रेज़ी बोलते हैं", "direction": "to-target", "answers": ["parlano inglese", "loro parlano inglese", "parlano l'inglese", "loro parlano l'inglese"] },
+        { "type": "translate", "prompt": "tu mangi la pizza", "direction": "to-source", "answers": ["तुम पिज़्ज़ा खाते हो", "तुम पिज़्ज़ा खाती हो", "तुम पिज़्ज़ा खा रहे हो", "तुम पिज़्ज़ा खा रही हो", "तू पिज़्ज़ा खाता है", "तू पिज़्ज़ा खाती है", "तुम पिज्जा खाते हो", "तुम पिज्जा खाती हो"] },
+        { "type": "listen", "text": "Noi studiamo insieme.", "answers": ["noi studiamo insieme"] }
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "title": "मेरी दिनचर्या",
+      "intro": "रोज़ की आदतों के लिए वर्तमान काल इस्तेमाल करें: la mattina studio, la sera guardo la televisione। La mattina का मतलब है सुबह (को), il pomeriggio दोपहर (को) और la sera शाम (को)।",
+      "vocabulary": [
+        { "id": "u08-ascoltare", "term": "ascoltare", "translation": "सुनना", "alternatives": ["ध्यान से सुनना"], "notes": "कोई अतिरिक्त शब्द नहीं चाहिए: ascolto la radio = मैं रेडियो सुनता हूँ।" },
+        { "id": "u08-ascolto-la-musica", "term": "ascolto la musica", "translation": "मैं संगीत सुनता हूँ", "alternatives": ["मैं संगीत सुनती हूँ", "मैं संगीत सुन रहा हूँ", "मैं संगीत सुन रही हूँ", "मैं गाने सुनता हूँ", "मैं गाने सुनती हूँ"] },
+        { "id": "u08-guardare", "term": "guardare", "translation": "देखना", "alternatives": ["नज़र डालना"], "notes": "कोई अतिरिक्त शब्द नहीं चाहिए: guardo il film = मैं फ़िल्म देखता हूँ।" },
+        { "id": "u08-guardo-la-televisione", "term": "guardo la televisione", "translation": "मैं टीवी देखता हूँ", "alternatives": ["मैं टीवी देखती हूँ", "मैं टेलीविज़न देखता हूँ", "मैं टेलीविज़न देखती हूँ", "मैं टीवी देख रहा हूँ", "मैं टीवी देख रही हूँ"], "notes": "अक्सर छोटा करके la tv (la tivù) कहते हैं।" },
+        { "id": "u08-lavoro", "term": "lavoro", "translation": "मैं काम करता हूँ", "alternatives": ["मैं काम करती हूँ", "मैं काम कर रहा हूँ", "मैं काम कर रही हूँ"], "notes": "io lavoro। यह संज्ञा भी है: il lavoro = काम, नौकरी।" },
+        { "id": "u08-la-mattina", "term": "la mattina", "translation": "सुबह को", "alternatives": ["सुबह", "सुबह में"], "notes": "स्त्रीलिंग। la mattinata भी कहते हैं।" },
+        { "id": "u08-il-pomeriggio", "term": "il pomeriggio", "translation": "दोपहर को", "alternatives": ["दोपहर", "दोपहर में", "दोपहर बाद"], "notes": "पुल्लिंग।" },
+        { "id": "u08-la-sera", "term": "la sera", "translation": "शाम को", "alternatives": ["शाम", "शाम में"], "notes": "स्त्रीलिंग। Buonasera = शुभ संध्या।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"guardare\" का क्या मतलब है?", "choices": ["देखना", "सुनना", "पहरा देना"], "answer": 0 },
+        { "type": "translate", "prompt": "सुबह को मैं काम करता हूँ", "direction": "to-target", "answers": ["la mattina lavoro", "la mattina io lavoro", "lavoro la mattina", "io lavoro la mattina"] },
+        { "type": "translate", "prompt": "la sera guardo la televisione", "direction": "to-source", "answers": ["शाम को मैं टीवी देखता हूँ", "शाम को मैं टीवी देखती हूँ", "मैं शाम को टीवी देखता हूँ", "मैं शाम को टीवी देखती हूँ", "शाम को मैं टेलीविज़न देखता हूँ", "शाम को मैं टेलीविज़न देखती हूँ", "मैं शाम को टेलीविज़न देखता हूँ", "मैं शाम को टेलीविज़न देखती हूँ"] },
+        { "type": "listen", "text": "Il pomeriggio studio in biblioteca.", "answers": ["il pomeriggio studio in biblioteca"] },
+        { "type": "multiple-choice", "prompt": "\"मैं संगीत सुनता हूँ\" कैसे कहते हैं?", "choices": ["ascolto la musica", "ascolto a la musica", "ascolti la musica"], "answer": 0 },
+        { "type": "translate", "prompt": "हम एक फ़िल्म देखते हैं", "direction": "to-target", "answers": ["guardiamo un film", "noi guardiamo un film"] },
+        { "type": "translate", "prompt": "mia sorella ascolta la radio", "direction": "to-source", "answers": ["मेरी बहन रेडियो सुनती है", "मेरी बहन रेडियो सुन रही है"] },
+        { "type": "listen", "text": "Mangio alle sette e mezza.", "answers": ["mangio alle sette e mezza", "mangio alle 7 e mezza"] }
+      ]
+    },
+    {
+      "id": "saying-no",
+      "title": "non से \"नहीं\" कहना",
+      "intro": "वाक्य को नकारात्मक बनाने के लिए non को क्रिया से ठीक पहले रखें: parlo tedesco बन जाता है non parlo tedesco। हिंदी में भी \"नहीं\" क्रिया से पहले आता है, इसलिए यह आसान है। किसी सवाल का जवाब देने के लिए पहले no और फिर non कहें: No, non lavoro oggi।",
+      "vocabulary": [
+        { "id": "u08-non", "term": "non", "translation": "नहीं", "alternatives": ["न"], "notes": "हमेशा क्रिया से ठीक पहले आता है।" },
+        { "id": "u08-no", "term": "no", "translation": "नहीं", "alternatives": ["ना", "जी नहीं"], "notes": "जवाब वाला शब्द। Non क्रिया को नकारात्मक बनाता है।" },
+        { "id": "u08-non-parlo-tedesco", "term": "non parlo tedesco", "translation": "मैं जर्मन नहीं बोलता", "alternatives": ["मैं जर्मन नहीं बोलती", "मैं जर्मन नहीं बोलता हूँ", "मैं जर्मन नहीं बोलती हूँ"], "notes": "tedesco = जर्मन (भाषा)।" },
+        { "id": "u08-non-lavoro-oggi", "term": "non lavoro oggi", "translation": "मैं आज काम नहीं कर रहा", "alternatives": ["मैं आज काम नहीं कर रही", "मैं आज काम नहीं कर रहा हूँ", "मैं आज काम नहीं कर रही हूँ", "आज मैं काम नहीं करता", "आज मैं काम नहीं करती"] },
+        { "id": "u08-non-mangiano-carne", "term": "non mangiano carne", "translation": "वे मांस नहीं खाते", "alternatives": ["वे मांस नहीं खातीं", "वे मांस नहीं खाते हैं", "वो मांस नहीं खाते", "वे मीट नहीं खाते"], "notes": "la carne = मांस (स्त्रीलिंग)।" },
+        { "id": "u08-non-capisco", "term": "non capisco", "translation": "मुझे समझ नहीं आ रहा", "alternatives": ["मुझे समझ नहीं आता", "मैं नहीं समझता", "मैं नहीं समझती", "मुझे समझ नहीं आया", "मैं समझा नहीं", "मैं समझी नहीं"], "notes": "capire एक -ire क्रिया है, पर यह वाक्य इतना काम का है कि इसे अभी सीख लें।" },
+        { "id": "u08-anche", "term": "anche", "translation": "भी", "alternatives": ["साथ ही"], "notes": "Anch'io = मैं भी।" },
+        { "id": "u08-perche", "term": "perché", "translation": "क्यों", "alternatives": ["क्योंकि"], "notes": "इसका मतलब क्यों भी है और क्योंकि भी। Accent पर ध्यान दें।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"मैं जर्मन नहीं बोलता\" कैसे कहते हैं?", "choices": ["parlo non tedesco", "non parlo tedesco", "no parlo tedesco"], "answer": 1 },
+        { "type": "translate", "prompt": "मैं रविवार को काम नहीं करता", "direction": "to-target", "answers": ["non lavoro la domenica", "io non lavoro la domenica"] },
+        { "type": "translate", "prompt": "non guardiamo la televisione", "direction": "to-source", "answers": ["हम टीवी नहीं देखते", "हम टीवी नहीं देखते हैं", "हम टेलीविज़न नहीं देखते", "हम टेलीविज़न नहीं देखते हैं", "हम टीवी नहीं देख रहे", "हम टीवी नहीं देख रहे हैं", "हम टेलीविज़न नहीं देख रहे हैं"] },
+        { "type": "listen", "text": "No, non capisco.", "answers": ["no non capisco"] },
+        { "type": "multiple-choice", "prompt": "नकारात्मक बनाएँ: \"Abito a Roma.\"", "choices": ["Non abito a Roma.", "Abito non a Roma.", "Abito a Roma non."], "answer": 0 },
+        { "type": "translate", "prompt": "वह मांस नहीं खाती", "direction": "to-target", "answers": ["non mangia carne", "lei non mangia carne", "non mangia la carne", "lei non mangia la carne"] },
+        { "type": "translate", "prompt": "perché non studi?", "direction": "to-source", "answers": ["तुम क्यों नहीं पढ़ते?", "तुम क्यों नहीं पढ़ती?", "तुम पढ़ते क्यों नहीं?", "तुम पढ़ती क्यों नहीं?", "तुम पढ़ाई क्यों नहीं करते?", "तुम पढ़ाई क्यों नहीं करती?", "तू क्यों नहीं पढ़ता?", "तुम क्यों नहीं पढ़ रहे?"] },
+        { "type": "listen", "text": "Non ascoltano la radio.", "answers": ["non ascoltano la radio"] }
+      ]
+    }
+  ]
+}

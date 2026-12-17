@@ -1,0 +1,82 @@
+{
+  "id": "06-family",
+  "title": "Família",
+  "description": "Nomeie as pessoas da sua família, diga de quem são e descreva-as.",
+  "lessons": [
+    {
+      "id": "family-members",
+      "title": "Membros da família",
+      "intro": "Como em português, muitas palavras de família mudam a terminação: -o para homem, -a para mulher, como em figlio (filho) e figlia (filha), nonno e nonna. O plural masculino também pode valer para um grupo misto: i figli pode ser filhos e filhas juntos, i nonni os avós.",
+      "vocabulary": [
+        { "id": "u06-madre", "term": "madre", "translation": "mãe", "notes": "Substantivo feminino (la madre). Informal: mamma = mamãe." },
+        { "id": "u06-padre", "term": "padre", "translation": "pai", "notes": "Substantivo masculino (il padre). Informal: papà = papai." },
+        { "id": "u06-fratello", "term": "fratello", "translation": "irmão", "notes": "Masculino. O plural fratelli pode ser irmãos homens, ou irmãos e irmãs." },
+        { "id": "u06-sorella", "term": "sorella", "translation": "irmã", "notes": "Feminino. Plural: sorelle." },
+        { "id": "u06-figlio", "term": "figlio", "translation": "filho", "notes": "Masculino. Plural figli = filhos (também filhos e filhas)." },
+        { "id": "u06-figlia", "term": "figlia", "translation": "filha", "notes": "Feminino. Plural: figlie." },
+        { "id": "u06-nonno", "term": "nonno", "translation": "avô", "alternatives": ["vovô", "vô"], "notes": "Masculino. I nonni = os avós." },
+        { "id": "u06-nonna", "term": "nonna", "translation": "avó", "alternatives": ["vovó", "vó"], "notes": "Feminino. Plural: nonne." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Qual palavra quer dizer \"irmã\"?", "choices": ["fratello", "sorella", "figlia", "nonna"], "answer": 1 },
+        { "type": "translate", "prompt": "il padre e la madre", "direction": "to-source", "answers": ["o pai e a mãe", "pai e mãe"] },
+        { "type": "translate", "prompt": "um irmão e uma irmã", "direction": "to-target", "answers": ["un fratello e una sorella"] },
+        { "type": "listen", "text": "Il nonno e la nonna.", "answers": ["il nonno e la nonna"] },
+        { "type": "multiple-choice", "prompt": "O que quer dizer \"figlio\"?", "choices": ["filha", "filho", "pai", "neto"], "answer": 1 },
+        { "type": "translate", "prompt": "os avós", "direction": "to-target", "answers": ["i nonni"] },
+        { "type": "translate", "prompt": "ho una figlia e un figlio", "direction": "to-source", "answers": ["tenho uma filha e um filho", "eu tenho uma filha e um filho"] },
+        { "type": "listen", "text": "Ho due fratelli.", "answers": ["ho due fratelli", "ho 2 fratelli"] }
+      ]
+    },
+    {
+      "id": "my-family",
+      "title": "Minha família",
+      "intro": "Com um único parente, o italiano não usa artigo: mio padre, mia sorella, tuo fratello (em português o artigo é opcional: meu pai, o meu pai). No plural o artigo volta: i miei genitori, le mie sorelle. Suo e sua querem dizer dele ou dela, e concordam com o parente, não com o dono, como \"seu\" e \"sua\": sua madre pode ser a mãe dele ou a mãe dela.",
+      "vocabulary": [
+        { "id": "u06-mio-padre", "term": "mio padre", "translation": "meu pai", "alternatives": ["o meu pai"], "notes": "mio = meu. Sem artigo com um único parente." },
+        { "id": "u06-mia-madre", "term": "mia madre", "translation": "minha mãe", "alternatives": ["a minha mãe"], "notes": "mia = minha. Mas com mamma o artigo fica: la mia mamma." },
+        { "id": "u06-tuo-fratello", "term": "tuo fratello", "translation": "seu irmão", "alternatives": ["o seu irmão", "teu irmão", "o teu irmão"], "notes": "tuo = seu, teu (informal, masculino)." },
+        { "id": "u06-tua-sorella", "term": "tua sorella", "translation": "sua irmã", "alternatives": ["a sua irmã", "tua irmã", "a tua irmã"], "notes": "tua = sua, tua (informal, feminino)." },
+        { "id": "u06-suo-marito", "term": "suo marito", "translation": "o marido dela", "alternatives": ["o marido dele", "seu marido", "o seu marido"], "notes": "marito = marido. suo concorda com marito, não com o dono. Suo com maiúscula = seu (formal)." },
+        { "id": "u06-sua-moglie", "term": "sua moglie", "translation": "a esposa dele", "alternatives": ["a mulher dele", "a esposa dela", "a mulher dela", "sua esposa", "a sua esposa", "sua mulher"], "notes": "moglie = esposa (feminino, plural mogli). sua concorda com moglie." },
+        { "id": "u06-i-miei-genitori", "term": "i miei genitori", "translation": "meus pais", "alternatives": ["os meus pais"], "notes": "Plural, então o artigo fica: i miei (m.), le mie (f.). genitori = pais (pai e mãe)." },
+        { "id": "u06-la-mia-famiglia", "term": "la mia famiglia", "translation": "minha família", "alternatives": ["a minha família"], "notes": "famiglia não é um único parente, então leva artigo." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Como se diz \"minha mãe\"?", "choices": ["la mia madre", "mia madre", "mio madre"], "answer": 1 },
+        { "type": "translate", "prompt": "meu pai", "direction": "to-target", "answers": ["mio padre"] },
+        { "type": "translate", "prompt": "tua sorella", "direction": "to-source", "answers": ["sua irmã", "a sua irmã", "tua irmã", "a tua irmã"] },
+        { "type": "multiple-choice", "prompt": "Complete: \"___ genitori\" (meus pais)", "choices": ["i miei", "mie", "miei"], "answer": 0 },
+        { "type": "listen", "text": "Sua moglie è italiana.", "answers": ["sua moglie è italiana"] },
+        { "type": "translate", "prompt": "seu irmão e minha irmã", "direction": "to-target", "answers": ["tuo fratello e mia sorella"] },
+        { "type": "translate", "prompt": "suo marito si chiama Marco", "direction": "to-source", "answers": ["o marido dela se chama Marco", "o marido dela chama-se Marco", "o nome do marido dela é Marco", "o marido dele se chama Marco", "o marido dele chama-se Marco", "o nome do marido dele é Marco", "seu marido se chama Marco", "o seu marido se chama Marco"] },
+        { "type": "listen", "text": "La mia famiglia è piccola.", "answers": ["la mia famiglia è piccola"] }
+      ]
+    },
+    {
+      "id": "describing-people",
+      "title": "Descrever pessoas",
+      "intro": "Os adjetivos concordam com a pessoa: alto para homem, alta para mulher. Os adjetivos terminados em -e, como giovane, são iguais para os dois. Use è (é) para descrever alguém: mio padre è alto.",
+      "vocabulary": [
+        { "id": "u06-alto", "term": "alto", "translation": "alto", "alternatives": ["alta"], "notes": "Adjetivo. Feminino: alta. Plural: alti, alte." },
+        { "id": "u06-basso", "term": "basso", "translation": "baixo", "alternatives": ["baixa"], "notes": "Adjetivo, para altura. Feminino: bassa." },
+        { "id": "u06-simpatico", "term": "simpatico", "translation": "simpático", "alternatives": ["legal", "agradável", "gentil"], "notes": "Igual ao português. Feminino: simpatica. Plural: simpatici, simpatiche." },
+        { "id": "u06-giovane", "term": "giovane", "translation": "jovem", "alternatives": ["novo"], "notes": "Igual no masculino e no feminino. Plural: giovani." },
+        { "id": "u06-anziano", "term": "anziano", "translation": "idoso", "alternatives": ["velho"], "notes": "Palavra educada para pessoas mais velhas. Feminino: anziana." },
+        { "id": "u06-e-verb", "term": "è", "translation": "é", "alternatives": ["ele é", "ela é"], "notes": "Do verbo essere (ser). Com acento quer dizer é; e sem acento quer dizer e, como em português." },
+        { "id": "u06-sono", "term": "sono", "translation": "são", "alternatives": ["eles são", "elas são", "eu sou", "sou"], "notes": "Do verbo essere: io sono = eu sou, loro sono = eles são." },
+        { "id": "u06-molto", "term": "molto", "translation": "muito", "alternatives": ["bastante"], "notes": "Antes de um adjetivo quer dizer muito e nunca muda: molto alta." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "O que quer dizer \"simpatico\"?", "choices": ["simpático", "compreensivo", "cansado", "baixo"], "answer": 0 },
+        { "type": "translate", "prompt": "minha irmã é alta", "direction": "to-target", "answers": ["mia sorella è alta"] },
+        { "type": "translate", "prompt": "mio nonno è anziano", "direction": "to-source", "answers": ["meu avô é idoso", "o meu avô é idoso", "meu avô é velho", "o meu avô é velho", "meu vovô é idoso", "meu vovô é velho"] },
+        { "type": "listen", "text": "Mia madre è molto simpatica.", "answers": ["mia madre è molto simpatica"] },
+        { "type": "multiple-choice", "prompt": "Escolha a forma certa: \"Mia figlia è ___\" (alta)", "choices": ["alto", "alta", "alti"], "answer": 1 },
+        { "type": "translate", "prompt": "meu irmão é jovem", "direction": "to-target", "answers": ["mio fratello è giovane"] },
+        { "type": "translate", "prompt": "i miei genitori sono simpatici", "direction": "to-source", "answers": ["meus pais são simpáticos", "os meus pais são simpáticos", "meus pais são legais", "os meus pais são legais", "meus pais são agradáveis", "meus pais são gentis"] },
+        { "type": "listen", "text": "Suo padre è basso.", "answers": ["suo padre è basso"] }
+      ]
+    }
+  ]
+}

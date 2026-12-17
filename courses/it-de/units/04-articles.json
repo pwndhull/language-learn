@@ -1,0 +1,107 @@
+{
+  "id": "04-articles",
+  "title": "Nomen und Artikel",
+  "description": "Männliche und weibliche Nomen, die Wörter für \"der, die, das\" und \"ein, eine\" und wie man den Plural bildet.",
+  "lessons": [
+    {
+      "id": "gender",
+      "title": "Männlich und weiblich",
+      "intro": "Jedes italienische Nomen ist entweder männlich oder weiblich – ein Neutrum wie im Deutschen gibt es nicht, und das Geschlecht stimmt oft nicht mit dem deutschen überein (das Buch = il libro, der Schlüssel = la chiave). Die meisten Nomen auf -o sind männlich (libro), die meisten auf -a weiblich (casa). Nomen auf -e können beides sein, also lerne sie mit ihrem Artikel: il cane, la notte.",
+      "vocabulary": [
+        { "id": "u04-libro", "term": "libro", "translation": "Buch", "notes": "Nomen, männlich: il libro, i libri." },
+        { "id": "u04-casa", "term": "casa", "translation": "Haus", "alternatives": ["Zuhause", "Heim"], "notes": "Nomen, weiblich: la casa, le case. A casa = zu Hause." },
+        { "id": "u04-ragazzo", "term": "ragazzo", "translation": "Junge", "alternatives": ["junger Mann", "Freund", "Bub"], "notes": "Nomen, männlich: il ragazzo, i ragazzi. Auch: fester Freund." },
+        { "id": "u04-ragazza", "term": "ragazza", "translation": "Mädchen", "alternatives": ["junge Frau", "Freundin"], "notes": "Nomen, weiblich (im Deutschen sächlich): la ragazza, le ragazze. Auch: feste Freundin." },
+        { "id": "u04-cane", "term": "cane", "translation": "Hund", "notes": "Nomen, männlich: il cane, i cani." },
+        { "id": "u04-pane", "term": "pane", "translation": "Brot", "notes": "Nomen, männlich (im Deutschen sächlich): il pane." },
+        { "id": "u04-notte", "term": "notte", "translation": "Nacht", "notes": "Nomen, weiblich: la notte, le notti." },
+        { "id": "u04-chiave", "term": "chiave", "translation": "Schlüssel", "notes": "Nomen, weiblich (im Deutschen männlich): la chiave, le chiavi." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Welches Nomen ist weiblich?", "choices": ["libro", "casa", "cane", "ragazzo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Diese Nomen enden alle auf -e. Welches ist männlich?", "choices": ["notte", "chiave", "pane"], "answer": 2 },
+        { "type": "translate", "prompt": "il ragazzo e la ragazza", "direction": "to-source", "answers": ["der Junge und das Mädchen", "der junge Mann und die junge Frau", "der Freund und die Freundin"] },
+        { "type": "translate", "prompt": "das Haus", "direction": "to-target", "answers": ["la casa"] },
+        { "type": "listen", "text": "il libro", "answers": ["il libro"] },
+        { "type": "translate", "prompt": "der Hund", "direction": "to-target", "answers": ["il cane"] },
+        { "type": "translate", "prompt": "la chiave", "direction": "to-source", "answers": ["der Schlüssel"] },
+        { "type": "listen", "text": "La ragazza ha la chiave.", "answers": ["La ragazza ha la chiave."] }
+      ]
+    },
+    {
+      "id": "definite-articles",
+      "title": "Der, die, das: il, la, l', lo",
+      "intro": "Männliche Nomen bekommen il, aber lo vor s + Konsonant (lo studente) oder z (lo zaino). Weibliche Nomen bekommen la. Vor einem Vokal werden lo und la zu l' verkürzt: l'amico, l'acqua.",
+      "vocabulary": [
+        { "id": "u04-il-treno", "term": "il treno", "translation": "der Zug", "notes": "Nomen, männlich: il treno, i treni." },
+        { "id": "u04-la-pizza", "term": "la pizza", "translation": "die Pizza", "notes": "Nomen, weiblich: la pizza, le pizze." },
+        { "id": "u04-il-gelato", "term": "il gelato", "translation": "das Eis", "alternatives": ["die Eiscreme", "das Speiseeis", "das Gelato"], "notes": "Nomen, männlich: il gelato, i gelati." },
+        { "id": "u04-l-amico", "term": "l'amico", "translation": "der Freund", "notes": "Nomen, männlich: l'amico, gli amici. l', weil amico mit einem Vokal beginnt." },
+        { "id": "u04-l-amica", "term": "l'amica", "translation": "die Freundin", "alternatives": ["Freundin"], "notes": "Nomen, weiblich: l'amica, le amiche." },
+        { "id": "u04-l-acqua", "term": "l'acqua", "translation": "das Wasser", "alternatives": ["Wasser"], "notes": "Nomen, weiblich (im Deutschen sächlich): l'acqua." },
+        { "id": "u04-lo-studente", "term": "lo studente", "translation": "der Student", "alternatives": ["der Schüler"], "notes": "Nomen, männlich: lo studente, gli studenti. Lo wegen s + Konsonant. Eine Studentin ist la studentessa." },
+        { "id": "u04-lo-zaino", "term": "lo zaino", "translation": "der Rucksack", "alternatives": ["die Schultasche", "der Schulranzen"], "notes": "Nomen, männlich: lo zaino, gli zaini. Lo wegen z." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Welcher Artikel passt zu \"studente\"?", "choices": ["il", "lo", "la", "l'"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Welcher Artikel passt zu \"acqua\"?", "choices": ["la", "l'", "lo"], "answer": 1 },
+        { "type": "translate", "prompt": "der Zug", "direction": "to-target", "answers": ["il treno"] },
+        { "type": "translate", "prompt": "lo zaino", "direction": "to-source", "answers": ["der Rucksack", "die Schultasche", "der Schulranzen"] },
+        { "type": "listen", "text": "l'amico e l'amica", "answers": ["l'amico e l'amica"] },
+        { "type": "translate", "prompt": "das Eis und die Pizza", "direction": "to-target", "answers": ["il gelato e la pizza"] },
+        { "type": "translate", "prompt": "Lo studente ha fame.", "direction": "to-source", "answers": ["der Student hat Hunger", "der Student ist hungrig", "der Schüler hat Hunger", "der Schüler ist hungrig"] },
+        { "type": "listen", "text": "Dov'è lo zaino?", "answers": ["Dov'è lo zaino?", "Dove è lo zaino?"] }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "Plural: i, gli, le",
+      "intro": "Im Plural werden -o und -e zu -i, und -a wird zu -e: libro, libri; cane, cani; casa, case. Il wird zu i, lo und männliches l' werden zu gli, la und weibliches l' werden zu le: i libri, gli studenti, le amiche.",
+      "vocabulary": [
+        { "id": "u04-i-libri", "term": "i libri", "translation": "die Bücher", "notes": "Plural von il libro." },
+        { "id": "u04-le-case", "term": "le case", "translation": "die Häuser", "alternatives": ["Häuser"], "notes": "Plural von la casa." },
+        { "id": "u04-i-cani", "term": "i cani", "translation": "die Hunde", "notes": "Plural von il cane: -e wird zu -i." },
+        { "id": "u04-le-chiavi", "term": "le chiavi", "translation": "die Schlüssel", "notes": "Plural von la chiave. Weibliche Nomen auf -e enden auch auf -i." },
+        { "id": "u04-gli-amici", "term": "gli amici", "translation": "die Freunde", "notes": "Plural von l'amico. Auch für eine gemischte Gruppe von Freunden." },
+        { "id": "u04-le-amiche", "term": "le amiche", "translation": "die Freundinnen", "alternatives": ["Freundinnen"], "notes": "Plural von l'amica. Das h erhält den harten k-Laut." },
+        { "id": "u04-gli-studenti", "term": "gli studenti", "translation": "die Studenten", "alternatives": ["die Studierenden", "die Schüler"], "notes": "Plural von lo studente." },
+        { "id": "u04-gli-zaini", "term": "gli zaini", "translation": "die Rucksäcke", "alternatives": ["die Schultaschen", "die Schulranzen"], "notes": "Plural von lo zaino." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Was ist der Plural von \"il ragazzo\"?", "choices": ["i ragazzi", "gli ragazzi", "le ragazze", "i ragazzo"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Was ist der Plural von \"lo studente\"?", "choices": ["i studenti", "gli studenti", "le studenti"], "answer": 1 },
+        { "type": "translate", "prompt": "die Häuser", "direction": "to-target", "answers": ["le case"] },
+        { "type": "translate", "prompt": "le chiavi", "direction": "to-source", "answers": ["die Schlüssel"] },
+        { "type": "listen", "text": "gli amici e le amiche", "answers": ["gli amici e le amiche"] },
+        { "type": "translate", "prompt": "Die Hunde haben Hunger.", "direction": "to-target", "answers": ["i cani hanno fame"] },
+        { "type": "translate", "prompt": "Ci sono tre pizze e due gelati.", "direction": "to-source", "answers": ["es gibt drei Pizzas und zwei Eis", "es gibt 3 Pizzas und 2 Eis", "es gibt drei Pizzen und zwei Eis", "es gibt 3 Pizzen und 2 Eis", "da sind drei Pizzas und zwei Eis", "da sind drei Pizzen und zwei Eis"] },
+        { "type": "listen", "text": "Dove sono le chiavi?", "answers": ["Dove sono le chiavi?"] }
+      ]
+    },
+    {
+      "id": "indefinite-articles",
+      "title": "Ein, eine: un, una, uno, un'",
+      "intro": "Für \"ein\" bekommen männliche Nomen un, oder uno vor s + Konsonant oder z: uno studente, uno zaino. Weibliche Nomen bekommen una, das vor einem Vokal zu un' wird: un'amica. Männliches un bekommt nie einen Apostroph: un amico.",
+      "vocabulary": [
+        { "id": "u04-un-caffe", "term": "un caffè", "translation": "ein Kaffee", "alternatives": ["ein Espresso"], "notes": "Nomen, männlich: il caffè, i caffè (unverändert im Plural). In Italien ist un caffè ein Espresso." },
+        { "id": "u04-una-birra", "term": "una birra", "translation": "ein Bier", "notes": "Nomen, weiblich (im Deutschen sächlich): la birra, le birre." },
+        { "id": "u04-un-amico", "term": "un amico", "translation": "ein Freund", "notes": "Kein Apostroph: männliches un bleibt vor einem Vokal un." },
+        { "id": "u04-un-amica", "term": "un'amica", "translation": "eine Freundin", "alternatives": ["Freundin"], "notes": "Apostroph, weil una vor einem Vokal sein a verliert." },
+        { "id": "u04-uno-studente", "term": "uno studente", "translation": "ein Student", "alternatives": ["ein Schüler"], "notes": "Uno vor s + Konsonant." },
+        { "id": "u04-uno-zaino", "term": "uno zaino", "translation": "ein Rucksack", "alternatives": ["eine Schultasche", "ein Schulranzen"], "notes": "Uno vor z." },
+        { "id": "u04-una-mela", "term": "una mela", "translation": "ein Apfel", "notes": "Nomen, weiblich (im Deutschen männlich): la mela, le mele." },
+        { "id": "u04-un-arancia", "term": "un'arancia", "translation": "eine Orange", "alternatives": ["eine Apfelsine"], "notes": "Nomen, weiblich: l'arancia, le arance." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Was ist richtig für \"ein Rucksack\"?", "choices": ["un zaino", "uno zaino", "una zaino"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Was ist richtig für \"eine Freundin\"?", "choices": ["un amica", "un'amica", "uno amica"], "answer": 1 },
+        { "type": "translate", "prompt": "einen Kaffee, bitte", "direction": "to-target", "answers": ["un caffè, per favore", "un caffè, per piacere", "un caffè, per cortesia"] },
+        { "type": "translate", "prompt": "una birra e una mela", "direction": "to-source", "answers": ["ein Bier und ein Apfel", "ein Bier und einen Apfel"] },
+        { "type": "listen", "text": "un amico e un'amica", "answers": ["un amico e un'amica"] },
+        { "type": "translate", "prompt": "Hier ist ein Student.", "direction": "to-target", "answers": ["c'è uno studente qui", "qui c'è uno studente"] },
+        { "type": "translate", "prompt": "Ho un'arancia.", "direction": "to-source", "answers": ["ich habe eine Orange", "ich hab eine Orange", "ich habe eine Apfelsine"] },
+        { "type": "listen", "text": "Una birra e un caffè, per favore.", "answers": ["Una birra e un caffè, per favore."] }
+      ]
+    }
+  ]
+}

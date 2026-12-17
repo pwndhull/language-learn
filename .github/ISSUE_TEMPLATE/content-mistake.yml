@@ -1,0 +1,55 @@
+name: Content mistake
+description: A wrong translation, a typo or an unnatural sentence in a course
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the courses better! Tell us where the mistake is and what it should say.
+  - type: input
+    id: course
+    attributes:
+      label: Course
+      description: The language you learn and the language you speak, or the folder name.
+      placeholder: "Italian for Hindi speakers (it-hi)"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Unit and lesson
+      placeholder: "Everyday sentences 2, Phrases 3"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+      description: Copy the sentence or answer exactly as the app shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should say
+      description: Your correction, and a short explanation if it helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of mistake
+      options:
+        - Wrong translation
+        - Typo or spelling
+        - Unnatural or old-fashioned sentence
+        - A correct answer was marked wrong
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Tatoeba link (optional)
+      description: If the item shows a Tatoeba sentence number or link, paste it here.

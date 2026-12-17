@@ -1,0 +1,107 @@
+{
+  "id": "03-essere-avere",
+  "title": "Ser e ter",
+  "description": "Pronomes pessoais, os verbos essere e avere e como dizer \"há\" com uma ou várias coisas.",
+  "lessons": [
+    {
+      "id": "subject-pronouns",
+      "title": "Eu, você, ele, ela...",
+      "intro": "Como em português, o italiano muitas vezes omite o pronome sujeito, porque a terminação do verbo já mostra quem é: sono sozinho quer dizer \"eu sou\". Use tu com amigos e Lei, muitas vezes escrito com L maiúsculo, para falar com educação com desconhecidos, como \"o senhor\" ou \"a senhora\". Lei usa a mesma forma verbal que lei (ela).",
+      "vocabulary": [
+        { "id": "u03-io", "term": "io", "translation": "eu", "notes": "Pronome. Só tem letra maiúscula no começo da frase." },
+        { "id": "u03-tu", "term": "tu", "translation": "você", "alternatives": ["tu"], "notes": "Pronome, singular informal: amigos, família, crianças." },
+        { "id": "u03-lui", "term": "lui", "translation": "ele", "notes": "Pronome." },
+        { "id": "u03-lei", "term": "lei", "translation": "ela", "notes": "Pronome. Com L maiúsculo, Lei é o \"você\" formal (o senhor, a senhora)." },
+        { "id": "u03-lei-formal", "term": "Lei", "translation": "o senhor", "alternatives": ["a senhora", "você"], "notes": "Pronome, singular formal. Usa a mesma forma verbal que lei (ela): Lei è, Lei ha." },
+        { "id": "u03-noi", "term": "noi", "translation": "nós", "alternatives": ["a gente"], "notes": "Pronome." },
+        { "id": "u03-voi", "term": "voi", "translation": "vocês", "alternatives": ["vós"], "notes": "Pronome, plural: para falar com duas ou mais pessoas." },
+        { "id": "u03-loro", "term": "loro", "translation": "eles", "alternatives": ["elas"], "notes": "Pronome, para pessoas de qualquer gênero: serve para eles e para elas." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Qual pronome quer dizer \"nós\"?", "choices": ["voi", "noi", "loro", "lui"], "answer": 1 },
+        { "type": "translate", "prompt": "eles", "direction": "to-target", "answers": ["loro"] },
+        { "type": "translate", "prompt": "lui", "direction": "to-source", "answers": ["ele"] },
+        { "type": "multiple-choice", "prompt": "Você está falando com um vendedor que não conhece. Que \"você\" usa?", "choices": ["tu", "Lei", "voi"], "answer": 1 },
+        { "type": "listen", "text": "io, tu, lui, lei", "answers": ["io, tu, lui, lei"] },
+        { "type": "translate", "prompt": "noi", "direction": "to-source", "answers": ["nós", "a gente"] },
+        { "type": "multiple-choice", "prompt": "Que pronome você usa para falar com dois amigos ao mesmo tempo?", "choices": ["tu", "voi", "loro"], "answer": 1 },
+        { "type": "listen", "text": "noi, voi, loro", "answers": ["noi, voi, loro"] }
+      ]
+    },
+    {
+      "id": "essere",
+      "title": "Essere: ser e estar",
+      "intro": "Essere é irregular: sono, sei, è, siamo, siete, sono. Ele cobre \"ser\" e muitas vezes também \"estar\": sono stanco = estou cansado. Atenção ao acento, como em português: è quer dizer \"é\", e e sem acento quer dizer \"e\". Sono quer dizer tanto \"eu sou\" quanto \"eles são\".",
+      "vocabulary": [
+        { "id": "u03-io-sono", "term": "io sono", "translation": "eu sou", "alternatives": ["sou", "eu estou", "estou"], "notes": "Verbo essere. Muitas vezes só: sono." },
+        { "id": "u03-tu-sei", "term": "tu sei", "translation": "você é", "alternatives": ["tu és", "você está", "tu estás"], "notes": "Verbo essere, singular informal." },
+        { "id": "u03-lui-e", "term": "lui è", "translation": "ele é", "alternatives": ["ele está"], "notes": "Verbo essere. Também lei è = ela é, Lei è = o senhor é (formal). Sempre com acento." },
+        { "id": "u03-noi-siamo", "term": "noi siamo", "translation": "nós somos", "alternatives": ["somos", "nós estamos", "estamos"], "notes": "Verbo essere." },
+        { "id": "u03-voi-siete", "term": "voi siete", "translation": "vocês são", "alternatives": ["vocês estão", "vós sois"], "notes": "Verbo essere, você no plural." },
+        { "id": "u03-loro-sono", "term": "loro sono", "translation": "eles são", "alternatives": ["elas são", "eles estão", "elas estão"], "notes": "Verbo essere. Mesma forma que io sono." },
+        { "id": "u03-italiano", "term": "italiano", "translation": "italiano", "notes": "Adjetivo: italiano, italiana, italiani, italiane. Com letra minúscula, como em português." },
+        { "id": "u03-stanco", "term": "stanco", "translation": "cansado", "notes": "Adjetivo: stanco, stanca, stanchi, stanche." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complete: Noi ___ italiani. (Nós somos italianos.)", "choices": ["siete", "siamo", "sono", "sei"], "answer": 1 },
+        { "type": "translate", "prompt": "Estou cansado.", "direction": "to-target", "answers": ["sono stanco", "sono stanca", "io sono stanco", "io sono stanca"] },
+        { "type": "translate", "prompt": "Lei è italiana.", "direction": "to-source", "answers": ["ela é italiana", "a senhora é italiana", "você é italiana"] },
+        { "type": "listen", "text": "Siete stanchi?", "answers": ["Siete stanchi?"] },
+        { "type": "translate", "prompt": "Somos italianos.", "direction": "to-target", "answers": ["siamo italiani", "noi siamo italiani", "siamo italiane", "noi siamo italiane"] },
+        { "type": "multiple-choice", "prompt": "O que quer dizer \"e\" (sem acento)?", "choices": ["é", "e", "você é"], "answer": 1 },
+        { "type": "translate", "prompt": "Tu sei stanco?", "direction": "to-source", "answers": ["você está cansado?", "tu estás cansado?", "está cansado?", "estás cansado?"] },
+        { "type": "listen", "text": "Luca e Sara sono italiani.", "answers": ["Luca e Sara sono italiani."] }
+      ]
+    },
+    {
+      "id": "avere",
+      "title": "Avere: ter",
+      "intro": "Avere (ter) também é irregular: ho, hai, ha, abbiamo, avete, hanno. O h nunca é pronunciado; só serve para distinguir ho (tenho) de o (ou) e ha (tem) de a (a, em). Como em português, o italiano usa avere para fome e sede: ho fame = tenho fome, estou com fome.",
+      "vocabulary": [
+        { "id": "u03-io-ho", "term": "io ho", "translation": "eu tenho", "alternatives": ["tenho"], "notes": "Verbo avere. O h é mudo. Muitas vezes só: ho." },
+        { "id": "u03-tu-hai", "term": "tu hai", "translation": "você tem", "alternatives": ["tu tens"], "notes": "Verbo avere, singular informal." },
+        { "id": "u03-lui-ha", "term": "lui ha", "translation": "ele tem", "alternatives": ["tem"], "notes": "Verbo avere. Também lei ha = ela tem, Lei ha = o senhor tem (formal)." },
+        { "id": "u03-noi-abbiamo", "term": "noi abbiamo", "translation": "nós temos", "alternatives": ["temos", "a gente tem"], "notes": "Verbo avere. B duplo." },
+        { "id": "u03-voi-avete", "term": "voi avete", "translation": "vocês têm", "alternatives": ["vós tendes"], "notes": "Verbo avere, você no plural." },
+        { "id": "u03-loro-hanno", "term": "loro hanno", "translation": "eles têm", "alternatives": ["elas têm"], "notes": "Verbo avere. N duplo." },
+        { "id": "u03-avere-fame", "term": "avere fame", "translation": "ter fome", "alternatives": ["estar com fome"], "notes": "Igual ao português: ho fame = tenho fome, estou com fome." },
+        { "id": "u03-avere-sete", "term": "avere sete", "translation": "ter sede", "alternatives": ["estar com sede"], "notes": "Igual ao português: ho sete = tenho sede, estou com sede." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complete: Loro ___ fame. (Eles estão com fome.)", "choices": ["hanno", "avete", "abbiamo", "ha"], "answer": 0 },
+        { "type": "translate", "prompt": "Estou com fome.", "direction": "to-target", "answers": ["ho fame", "io ho fame"] },
+        { "type": "translate", "prompt": "Hai sete?", "direction": "to-source", "answers": ["você está com sede?", "você tem sede?", "está com sede?", "tem sede?", "tens sede?", "estás com sede?"] },
+        { "type": "listen", "text": "Abbiamo fame.", "answers": ["Abbiamo fame."] },
+        { "type": "translate", "prompt": "Eles estão com sede.", "direction": "to-target", "answers": ["hanno sete", "loro hanno sete"] },
+        { "type": "multiple-choice", "prompt": "Como se diz \"vocês têm\" a um grupo de pessoas?", "choices": ["hai", "avete", "hanno"], "answer": 1 },
+        { "type": "translate", "prompt": "Marco ha vent'anni.", "direction": "to-source", "answers": ["Marco tem vinte anos", "o Marco tem vinte anos", "Marco tem 20 anos", "o Marco tem 20 anos"] },
+        { "type": "listen", "text": "Ho sete, e tu?", "answers": ["Ho sete, e tu?"] }
+      ]
+    },
+    {
+      "id": "ce-ci-sono",
+      "title": "Há, existe, tem",
+      "intro": "Em português \"há\" serve para uma ou várias coisas, mas em italiano não: use c'è para uma coisa e ci sono para mais de uma: c'è un bar, ci sono due bar. Para perguntar onde fica algo, diga dov'è, forma curta de dove è.",
+      "vocabulary": [
+        { "id": "u03-c-e", "term": "c'è", "translation": "há", "alternatives": ["tem", "existe"], "notes": "Forma curta de ci è. Usado com uma coisa só." },
+        { "id": "u03-ci-sono", "term": "ci sono", "translation": "existem", "alternatives": ["há", "tem"], "notes": "Usado com mais de uma coisa." },
+        { "id": "u03-non-c-e", "term": "non c'è", "translation": "não há", "alternatives": ["não tem", "não existe"], "notes": "Coloque non antes do verbo para negar: non ci sono = não há (várias coisas)." },
+        { "id": "u03-qui", "term": "qui", "translation": "aqui", "notes": "Advérbio. Qua também quer dizer aqui." },
+        { "id": "u03-dove", "term": "dove", "translation": "onde", "notes": "Palavra interrogativa. dove + è vira dov'è." },
+        { "id": "u03-dov-e-il-bagno", "term": "Dov'è il bagno?", "translation": "Onde fica o banheiro?", "alternatives": ["Onde é o banheiro?", "Onde está o banheiro?", "Onde fica a casa de banho?"], "notes": "il bagno = banheiro." },
+        { "id": "u03-un-bar", "term": "un bar", "translation": "um café", "alternatives": ["um bar", "uma cafeteria", "uma lanchonete"], "notes": "Substantivo masculino. Um bar italiano é sobretudo um café. Plural: i bar (não muda)." },
+        { "id": "u03-una-farmacia", "term": "una farmacia", "translation": "uma farmácia", "alternatives": ["uma drogaria"], "notes": "Substantivo feminino: la farmacia, le farmacie." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complete: ___ due bar qui. (Há dois cafés aqui.)", "choices": ["C'è", "Ci sono", "Dov'è"], "answer": 1 },
+        { "type": "translate", "prompt": "Há uma farmácia aqui.", "direction": "to-target", "answers": ["c'è una farmacia qui", "qui c'è una farmacia"] },
+        { "type": "translate", "prompt": "Ci sono tre bar.", "direction": "to-source", "answers": ["há três bares", "tem três bares", "existem três bares", "há três cafés", "tem três cafés", "existem três cafés", "há 3 bares", "tem 3 bares", "há 3 cafés", "tem 3 cafés"] },
+        { "type": "listen", "text": "Dov'è il bagno?", "answers": ["Dov'è il bagno?", "Dove è il bagno?"] },
+        { "type": "translate", "prompt": "Onde fica o banheiro?", "direction": "to-target", "answers": ["dov'è il bagno?", "dove è il bagno?"] },
+        { "type": "multiple-choice", "prompt": "O que quer dizer \"non c'è\"?", "choices": ["há", "não há", "onde fica"], "answer": 1 },
+        { "type": "translate", "prompt": "C'è un bar qui?", "direction": "to-source", "answers": ["há um café aqui?", "tem um café aqui?", "há um bar aqui?", "tem um bar aqui?", "tem uma cafeteria aqui?", "há uma cafeteria aqui?"] },
+        { "type": "listen", "text": "Qui non c'è una farmacia.", "answers": ["Qui non c'è una farmacia."] }
+      ]
+    }
+  ]
+}

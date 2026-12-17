@@ -1,0 +1,122 @@
+{
+  "id": "02-numbers",
+  "title": "संख्याएँ",
+  "description": "0 से 20 तक गिनें, आसान जोड़-घटाव करें और अपनी उम्र बताएँ।",
+  "lessons": [
+    {
+      "id": "zero-to-five",
+      "title": "संख्याएँ 0 से 5",
+      "intro": "हिंदी की तरह इतालवी में भी संख्याएँ पुल्लिंग या स्त्रीलिंग संज्ञा के साथ नहीं बदलतीं: due caffè, due pizze। अकेला अपवाद uno (एक) है, जो संज्ञा से पहले un या una बन जाता है, ठीक \"एक\" (a/an) वाले शब्द की तरह: un caffè, una pizza।",
+      "vocabulary": [
+        { "id": "u02-zero", "term": "zero", "translation": "शून्य", "alternatives": ["0", "०", "ज़ीरो", "सिफ़र"] },
+        { "id": "u02-uno", "term": "uno", "translation": "एक", "alternatives": ["1", "१"], "notes": "संज्ञा से पहले un या una बनता है: un caffè, una pizza।" },
+        { "id": "u02-due", "term": "due", "translation": "दो", "alternatives": ["2", "२"] },
+        { "id": "u02-tre", "term": "tre", "translation": "तीन", "alternatives": ["3", "३"], "notes": "अकेले में कोई accent नहीं, पर लंबी संख्याओं के आखिर में accent लगता है: ventitré (23)।" },
+        { "id": "u02-quattro", "term": "quattro", "translation": "चार", "alternatives": ["4", "४"], "notes": "दोहरा t साफ़ बोलें: क्वात्-त्रो।" },
+        { "id": "u02-cinque", "term": "cinque", "translation": "पाँच", "alternatives": ["5", "५", "पांच"], "notes": "ci की आवाज़ \"ची\" जैसी है: चीन-क्वे।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"tre\" कौन-सी संख्या है?", "choices": ["2", "3", "4"], "answer": 1 },
+        { "type": "translate", "prompt": "पाँच", "direction": "to-target", "answers": ["cinque"] },
+        { "type": "translate", "prompt": "quattro", "direction": "to-source", "answers": ["चार", "4", "४"] },
+        { "type": "listen", "text": "due", "answers": ["due", "2"] },
+        { "type": "multiple-choice", "prompt": "\"एक कॉफ़ी\" कैसे कहते हैं?", "choices": ["uno caffè", "un caffè", "una caffè"], "answer": 1 },
+        { "type": "translate", "prompt": "दो पिज़्ज़ा", "direction": "to-target", "answers": ["due pizze"] },
+        { "type": "listen", "text": "zero, uno, due, tre, quattro, cinque", "answers": ["zero, uno, due, tre, quattro, cinque", "0, 1, 2, 3, 4, 5"] }
+      ]
+    },
+    {
+      "id": "six-to-ten",
+      "title": "संख्याएँ 6 से 10",
+      "intro": "Sei का मतलब छह है, लेकिन इसका मतलब \"तुम हो\" (tu sei) भी है; संदर्भ से बात साफ़ हो जाती है। \"कितने?\" पूछने के लिए पुल्लिंग संज्ञा के साथ quanti? और स्त्रीलिंग संज्ञा के साथ quante? लगाएँ, जैसे हिंदी में \"कितने\" और \"कितनी\"।",
+      "vocabulary": [
+        { "id": "u02-sei", "term": "sei", "translation": "छह", "alternatives": ["6", "६", "छः", "छे"], "notes": "इसका मतलब \"तुम हो\" (tu sei) भी है।" },
+        { "id": "u02-sette", "term": "sette", "translation": "सात", "alternatives": ["7", "७"] },
+        { "id": "u02-otto", "term": "otto", "translation": "आठ", "alternatives": ["8", "८"] },
+        { "id": "u02-nove", "term": "nove", "translation": "नौ", "alternatives": ["9", "९"] },
+        { "id": "u02-dieci", "term": "dieci", "translation": "दस", "alternatives": ["10", "१०"] },
+        { "id": "u02-quanti", "term": "quanti?", "translation": "कितने?", "alternatives": ["कितनी?"], "notes": "प्रश्नवाचक शब्द। पुल्लिंग संज्ञा के साथ quanti, स्त्रीलिंग के साथ quante: quanti caffè? quante pizze?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"आठ\" के लिए कौन-सा शब्द है?", "choices": ["otto", "sette", "nove", "sei"], "answer": 0 },
+        { "type": "translate", "prompt": "दस", "direction": "to-target", "answers": ["dieci"] },
+        { "type": "translate", "prompt": "sette", "direction": "to-source", "answers": ["सात", "7", "७"] },
+        { "type": "listen", "text": "nove", "answers": ["nove", "9"] },
+        { "type": "multiple-choice", "prompt": "\"कितने पिज़्ज़ा?\" कैसे पूछेंगे?", "choices": ["quanti pizze?", "quante pizze?", "quanto pizze?"], "answer": 1 },
+        { "type": "translate", "prompt": "Quanti caffè?", "direction": "to-source", "answers": ["कितनी कॉफ़ी?", "कितनी कॉफी?", "कितने कॉफ़ी?", "कितने कॉफी?", "कितने कप कॉफ़ी?", "कितने कप कॉफी?", "कितनी कॉफ़ियाँ?"] },
+        { "type": "translate", "prompt": "छह कॉफ़ी", "direction": "to-target", "answers": ["sei caffè"] },
+        { "type": "listen", "text": "sei, sette, otto, nove, dieci", "answers": ["sei, sette, otto, nove, dieci", "6, 7, 8, 9, 10"] }
+      ]
+    },
+    {
+      "id": "eleven-to-fifteen",
+      "title": "संख्याएँ 11 से 15",
+      "intro": "11 से 16 तक की संख्याएँ -dici पर खत्म होती हैं, जो dieci (दस) से आता है। आसान जोड़ के लिए \"प्लस\" को più और \"बराबर\" को fa कहें: dieci più due fa dodici (10 + 2 = 12)।",
+      "vocabulary": [
+        { "id": "u02-undici", "term": "undici", "translation": "ग्यारह", "alternatives": ["11", "११"] },
+        { "id": "u02-dodici", "term": "dodici", "translation": "बारह", "alternatives": ["12", "१२"] },
+        { "id": "u02-tredici", "term": "tredici", "translation": "तेरह", "alternatives": ["13", "१३"] },
+        { "id": "u02-quattordici", "term": "quattordici", "translation": "चौदह", "alternatives": ["14", "१४"] },
+        { "id": "u02-quindici", "term": "quindici", "translation": "पंद्रह", "alternatives": ["15", "१५", "पन्द्रह"] },
+        { "id": "u02-piu", "term": "più", "translation": "प्लस", "alternatives": ["जमा", "धन", "और", "ज़्यादा", "अधिक"], "notes": "हमेशा accent के साथ। जोड़ में: tre più due fa cinque (3 + 2 = 5)।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"quattordici\" कौन-सी संख्या है?", "choices": ["12", "14", "15", "13"], "answer": 1 },
+        { "type": "translate", "prompt": "ग्यारह", "direction": "to-target", "answers": ["undici"] },
+        { "type": "translate", "prompt": "quindici", "direction": "to-source", "answers": ["पंद्रह", "पन्द्रह", "15", "१५"] },
+        { "type": "listen", "text": "tredici", "answers": ["tredici", "13"] },
+        { "type": "multiple-choice", "prompt": "दस प्लस दो कितना होता है? (dieci più due fa ...)", "choices": ["dodici", "undici", "tredici"], "answer": 0 },
+        { "type": "translate", "prompt": "Dieci più cinque fa quindici.", "direction": "to-source", "answers": ["दस प्लस पाँच पंद्रह होता है", "दस प्लस पाँच बराबर पंद्रह", "दस प्लस पाँच पंद्रह", "दस और पाँच पंद्रह होते हैं", "दस और पाँच पंद्रह", "दस जमा पाँच पंद्रह होता है", "दस जमा पाँच बराबर पंद्रह", "दस धन पाँच बराबर पंद्रह", "दस प्लस पांच पंद्रह होता है", "दस प्लस पांच बराबर पंद्रह", "10 प्लस 5 बराबर 15", "10 प्लस 5 15 होता है", "10 और 5 15 होते हैं"] },
+        { "type": "translate", "prompt": "बारह", "direction": "to-target", "answers": ["dodici"] },
+        { "type": "listen", "text": "undici, dodici, tredici, quattordici, quindici", "answers": ["undici, dodici, tredici, quattordici, quindici", "11, 12, 13, 14, 15"] }
+      ]
+    },
+    {
+      "id": "sixteen-to-twenty",
+      "title": "संख्याएँ 16 से 20",
+      "intro": "Sedici (16) अभी भी -dici पर खत्म होता है, लेकिन 17 से क्रम उलट जाता है: पहले dieci, फिर इकाई। तो diciassette = 10 + 7, diciotto = 10 + 8 और diciannove = 10 + 9। \"माइनस\" (घटा) के लिए meno कहें।",
+      "vocabulary": [
+        { "id": "u02-sedici", "term": "sedici", "translation": "सोलह", "alternatives": ["16", "१६"] },
+        { "id": "u02-diciassette", "term": "diciassette", "translation": "सत्रह", "alternatives": ["17", "१७"], "notes": "dieci + sette, दोहरे s के साथ।" },
+        { "id": "u02-diciotto", "term": "diciotto", "translation": "अठारह", "alternatives": ["18", "१८"], "notes": "dieci + otto।" },
+        { "id": "u02-diciannove", "term": "diciannove", "translation": "उन्नीस", "alternatives": ["19", "१९"], "notes": "dieci + nove, दोहरे n के साथ।" },
+        { "id": "u02-venti", "term": "venti", "translation": "बीस", "alternatives": ["20", "२०"], "notes": "स्वर से पहले अक्सर आखिरी i हट जाता है: vent'anni (बीस साल)।" },
+        { "id": "u02-meno", "term": "meno", "translation": "माइनस", "alternatives": ["घटा", "ऋण", "कम"], "notes": "घटाव में: venti meno tre fa diciassette (20 - 3 = 17)।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "18 के लिए कौन-सा शब्द है?", "choices": ["diciassette", "diciotto", "diciannove", "sedici"], "answer": 1 },
+        { "type": "translate", "prompt": "बीस", "direction": "to-target", "answers": ["venti"] },
+        { "type": "translate", "prompt": "diciassette", "direction": "to-source", "answers": ["सत्रह", "17", "१७"] },
+        { "type": "listen", "text": "diciannove", "answers": ["diciannove", "19"] },
+        { "type": "multiple-choice", "prompt": "बीस माइनस चार कितना होता है?", "choices": ["quattordici", "sedici", "diciotto"], "answer": 1 },
+        { "type": "translate", "prompt": "बीस माइनस एक उन्नीस होता है।", "direction": "to-target", "answers": ["venti meno uno fa diciannove", "venti meno uno è diciannove", "venti meno uno è uguale a diciannove"] },
+        { "type": "translate", "prompt": "sedici", "direction": "to-source", "answers": ["सोलह", "16", "१६"] },
+        { "type": "listen", "text": "sedici, diciassette, diciotto, diciannove, venti", "answers": ["sedici, diciassette, diciotto, diciannove, venti", "16, 17, 18, 19, 20"] }
+      ]
+    },
+    {
+      "id": "how-old-are-you",
+      "title": "आपकी उम्र क्या है?",
+      "intro": "उम्र बताने के लिए इतालवी में \"रखना/होना\" (avere) क्रिया का इस्तेमाल होता है: \"Ho vent'anni\" का शब्दशः अर्थ है \"मेरे पास बीस साल हैं\", यानी \"मैं बीस साल का/की हूँ\"। दोस्त से \"Quanti anni hai?\" और अनजान व्यक्ति से \"Quanti anni ha?\" पूछें।",
+      "vocabulary": [
+        { "id": "u02-quanti-anni-hai", "term": "Quanti anni hai?", "translation": "तुम्हारी उम्र क्या है?", "alternatives": ["तुम्हारी उम्र कितनी है?", "तुम कितने साल के हो?", "तुम कितने साल की हो?"], "notes": "अनौपचारिक। शब्दशः \"तुम्हारे पास कितने साल हैं?\"" },
+        { "id": "u02-quanti-anni-ha", "term": "Quanti anni ha?", "translation": "आपकी उम्र क्या है?", "alternatives": ["आपकी उम्र कितनी है?", "आप कितने साल के हैं?", "आप कितने साल की हैं?", "उसकी उम्र क्या है?", "उसकी उम्र कितनी है?", "वह कितने साल का है?", "वह कितने साल की है?"], "notes": "औपचारिक \"आप\" (Lei)। इसका मतलब \"उसकी उम्र क्या है?\" भी है।" },
+        { "id": "u02-ho-dieci-anni", "term": "Ho dieci anni.", "translation": "मैं दस साल का हूँ।", "alternatives": ["मैं दस साल की हूँ।", "मेरी उम्र दस साल है।", "मैं दस का हूँ।", "मैं दस की हूँ।"], "notes": "ho = मेरे पास है, avere क्रिया से।" },
+        { "id": "u02-ho-vent-anni", "term": "Ho vent'anni.", "translation": "मैं बीस साल का हूँ।", "alternatives": ["मैं बीस साल की हूँ।", "मेरी उम्र बीस साल है।", "मैं बीस का हूँ।", "मैं बीस की हूँ।"], "notes": "anni से पहले venti का आखिरी i हट जाता है। Ho venti anni भी सही है।" },
+        { "id": "u02-ha-sette-anni", "term": "Ha sette anni.", "translation": "वह सात साल का है।", "alternatives": ["वह सात साल की है।", "उसकी उम्र सात साल है।", "आप सात साल के हैं।", "आपकी उम्र सात साल है।"], "notes": "ha = उसके पास है, या औपचारिक \"आपके पास है\"।" },
+        { "id": "u02-anno", "term": "l'anno", "translation": "साल", "alternatives": ["वर्ष", "बरस"], "notes": "संज्ञा, पुल्लिंग: l'anno, gli anni।" },
+        { "id": "u02-buon-compleanno", "term": "Buon compleanno!", "translation": "जन्मदिन मुबारक!", "alternatives": ["जन्मदिन की शुभकामनाएँ!", "जन्मदिन की बधाई!", "हैप्पी बर्थडे!"], "notes": "il compleanno = जन्मदिन। इतालवी लोग Tanti auguri! (ढेर सारी शुभकामनाएँ) भी कहते हैं।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "दोस्त से उसकी उम्र कैसे पूछेंगे?", "choices": ["Quanti anni hai?", "Quanti anni ha?", "Come stai?"], "answer": 0 },
+        { "type": "translate", "prompt": "मैं अठारह साल का/की हूँ।", "direction": "to-target", "answers": ["ho diciotto anni", "io ho diciotto anni"] },
+        { "type": "translate", "prompt": "Ho quindici anni.", "direction": "to-source", "answers": ["मैं पंद्रह साल का हूँ", "मैं पंद्रह साल की हूँ", "मेरी उम्र पंद्रह साल है", "मैं पंद्रह का हूँ", "मैं पंद्रह की हूँ", "मैं पन्द्रह साल का हूँ", "मैं पन्द्रह साल की हूँ", "मैं 15 साल का हूँ", "मैं 15 साल की हूँ", "मेरी उम्र 15 साल है"] },
+        { "type": "listen", "text": "Quanti anni hai?", "answers": ["Quanti anni hai?"] },
+        { "type": "multiple-choice", "prompt": "किस वाक्य का मतलब \"मैं बीस साल का/की हूँ\" है?", "choices": ["Ha vent'anni.", "Ho vent'anni.", "Ho dieci anni."], "answer": 1 },
+        { "type": "translate", "prompt": "Quanti anni ha?", "direction": "to-source", "answers": ["आपकी उम्र क्या है?", "आपकी उम्र कितनी है?", "आप कितने साल के हैं?", "आप कितने साल की हैं?", "उसकी उम्र क्या है?", "उसकी उम्र कितनी है?", "वह कितने साल का है?", "वह कितने साल की है?"] },
+        { "type": "translate", "prompt": "जन्मदिन मुबारक!", "direction": "to-target", "answers": ["buon compleanno", "tanti auguri", "auguri"] },
+        { "type": "listen", "text": "Ho vent'anni.", "answers": ["Ho vent'anni.", "Ho venti anni."] }
+      ]
+    }
+  ]
+}

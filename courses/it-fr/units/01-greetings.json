@@ -1,0 +1,79 @@
+{
+  "id": "01-greetings",
+  "title": "Salutations",
+  "description": "Dire bonjour et au revoir, te présenter et demander comment ça va.",
+  "lessons": [
+    {
+      "id": "hello-goodbye",
+      "title": "Bonjour et au revoir",
+      "intro": "Les Italiens disent \"ciao\" aux amis et à la famille, à la fois pour bonjour et pour au revoir, comme \"salut\". Avec des inconnus, dis \"buongiorno\" pendant la journée et \"buonasera\" à partir de la fin d'après-midi.",
+      "vocabulary": [
+        { "id": "ciao", "term": "ciao", "translation": "salut", "alternatives": ["coucou", "bonjour", "au revoir"], "notes": "Familier. Veut dire à la fois bonjour et au revoir." },
+        { "id": "buongiorno", "term": "buongiorno", "translation": "bonjour", "alternatives": ["bonne journée"], "notes": "Salutation polie, utilisée jusqu'au milieu de l'après-midi." },
+        { "id": "buonasera", "term": "buonasera", "translation": "bonsoir", "notes": "Salutation polie à partir de la fin d'après-midi." },
+        { "id": "arrivederci", "term": "arrivederci", "translation": "au revoir" },
+        { "id": "a-presto", "term": "a presto", "translation": "à bientôt" },
+        { "id": "u01-buonanotte", "term": "buonanotte", "translation": "bonne nuit", "notes": "Se dit quand on va se coucher ou quand on part tard le soir, pas pour saluer quelqu'un." },
+        { "id": "u01-salve", "term": "salve", "translation": "bonjour", "alternatives": ["salut"], "notes": "Salutation neutre, un bon choix quand tu ne sais pas s'il faut être poli ou familier." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel mot veut dire « au revoir » ?", "choices": ["buongiorno", "arrivederci", "buonasera"], "answer": 1 },
+        { "type": "translate", "prompt": "bonsoir", "direction": "to-target", "answers": ["buonasera"] },
+        { "type": "translate", "prompt": "a presto", "direction": "to-source", "answers": ["à bientôt"] },
+        { "type": "listen", "text": "ciao", "answers": ["ciao"] },
+        { "type": "multiple-choice", "prompt": "Tu entres dans un magasin à 10 heures du matin. Que dis-tu ?", "choices": ["buonanotte", "buongiorno", "buonasera", "a presto"], "answer": 1 },
+        { "type": "translate", "prompt": "buonanotte", "direction": "to-source", "answers": ["bonne nuit"] },
+        { "type": "translate", "prompt": "au revoir", "direction": "to-target", "answers": ["arrivederci", "ciao"] },
+        { "type": "listen", "text": "Buonasera, a presto!", "answers": ["Buonasera, a presto!"] }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": "Se présenter",
+      "intro": "Pour dire ton nom, dis \"mi chiamo\" puis ton nom (comme \"je m'appelle\"). Demande à un ami \"come ti chiami?\" (tutoiement), mais à un inconnu ou à une personne plus âgée \"come si chiama?\", la forme polie, comme le vouvoiement.",
+      "vocabulary": [
+        { "id": "mi-chiamo", "term": "mi chiamo", "translation": "je m'appelle", "notes": "Mot à mot « je m'appelle », exactement comme en français." },
+        { "id": "come-ti-chiami", "term": "come ti chiami?", "translation": "comment tu t'appelles ?", "alternatives": ["comment t'appelles-tu ?", "tu t'appelles comment ?"], "notes": "Familier (tu)." },
+        { "id": "piacere", "term": "piacere", "translation": "enchanté", "alternatives": ["enchantée", "ravi de te rencontrer", "ravie de te rencontrer"] },
+        { "id": "grazie", "term": "grazie", "translation": "merci" },
+        { "id": "u01-come-si-chiama", "term": "come si chiama?", "translation": "comment vous appelez-vous ?", "alternatives": ["comment vous vous appelez ?", "vous vous appelez comment ?"], "notes": "Poli (forme Lei), comme le vouvoiement. À utiliser avec les adultes que tu ne connais pas." },
+        { "id": "u01-prego", "term": "prego", "translation": "de rien", "alternatives": ["je vous en prie", "je t'en prie", "allez-y", "vas-y"], "notes": "La réponse habituelle à grazie. Sert aussi à inviter quelqu'un à entrer ou à le laisser passer en premier." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment dit-on « enchanté » ?", "choices": ["piacere", "grazie", "ciao"], "answer": 0 },
+        { "type": "translate", "prompt": "je m'appelle Luca", "direction": "to-target", "answers": ["mi chiamo Luca"] },
+        { "type": "translate", "prompt": "come ti chiami?", "direction": "to-source", "answers": ["comment tu t'appelles ?", "comment t'appelles-tu ?", "tu t'appelles comment ?", "c'est quoi ton nom ?", "quel est ton nom ?"] },
+        { "type": "multiple-choice", "prompt": "Tu rencontres ta nouvelle responsable. Comment lui demandes-tu son nom poliment ?", "choices": ["come ti chiami?", "come si chiama?", "mi chiamo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Quelqu'un te dit « grazie ». Que réponds-tu ?", "choices": ["prego", "piacere", "buonasera"], "answer": 0 },
+        { "type": "translate", "prompt": "Piacere, mi chiamo Giulia.", "direction": "to-source", "answers": ["enchanté, je m'appelle Giulia", "enchantée, je m'appelle Giulia", "enchanté, je suis Giulia", "enchantée, je suis Giulia", "ravi de te rencontrer, je m'appelle Giulia", "ravie de te rencontrer, je m'appelle Giulia", "ravi de vous rencontrer, je m'appelle Giulia", "ravie de vous rencontrer, je m'appelle Giulia"] },
+        { "type": "translate", "prompt": "de rien", "direction": "to-target", "answers": ["prego"] },
+        { "type": "listen", "text": "Mi chiamo Marco, piacere.", "answers": ["Mi chiamo Marco, piacere."] }
+      ]
+    },
+    {
+      "id": "how-are-you",
+      "title": "Comment ça va ?",
+      "intro": "Demande à un ami \"come stai?\" (comment vas-tu ?) et à un inconnu ou à une personne plus âgée \"come sta?\" (comment allez-vous ?). Pour retourner la question, dis \"e tu?\" à un ami et \"e Lei?\" pour vouvoyer. De la même façon, \"scusa\" correspond au tutoiement et \"scusi\" au vouvoiement.",
+      "vocabulary": [
+        { "id": "u01-come-stai", "term": "come stai?", "translation": "comment vas-tu ?", "alternatives": ["comment ça va ?", "ça va ?", "comment tu vas ?"], "notes": "Familier, à un ami ou à un membre de la famille." },
+        { "id": "u01-come-sta", "term": "come sta?", "translation": "comment allez-vous ?", "alternatives": ["comment vous allez ?"], "notes": "Poli (forme Lei), à un inconnu ou à une personne plus âgée." },
+        { "id": "u01-bene", "term": "bene", "translation": "bien", "notes": "Adverbe. Bene, grazie = bien, merci. Sto bene = je vais bien." },
+        { "id": "u01-male", "term": "male", "translation": "mal", "alternatives": ["pas bien"], "notes": "Adverbe. Non c'è male = pas mal." },
+        { "id": "u01-cosi-cosi", "term": "così così", "translation": "comme ci, comme ça", "alternatives": ["couci-couça", "bof"], "notes": "Ni bien ni mal." },
+        { "id": "u01-e-tu", "term": "e tu?", "translation": "et toi ?", "notes": "Familier. Poli : e Lei? (et vous ?)" },
+        { "id": "u01-scusa", "term": "scusa", "translation": "pardon", "alternatives": ["excuse-moi", "désolé", "désolée"], "notes": "Familier. Poli : scusi (excusez-moi). Sert à s'excuser ou à attirer l'attention de quelqu'un." },
+        { "id": "u01-per-favore", "term": "per favore", "translation": "s'il te plaît", "alternatives": ["s'il vous plaît"], "notes": "Se place à la fin ou au début d'une demande : un caffè, per favore." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment demandes-tu poliment « comment allez-vous ? » à un inconnu ?", "choices": ["come stai?", "come sta?", "come ti chiami?"], "answer": 1 },
+        { "type": "translate", "prompt": "Comment vas-tu ? (à un ami)", "direction": "to-target", "answers": ["come stai?", "tu come stai?"] },
+        { "type": "translate", "prompt": "Bene, grazie. E tu?", "direction": "to-source", "answers": ["bien, merci. Et toi ?", "je vais bien, merci. Et toi ?", "ça va bien, merci. Et toi ?", "ça va, merci. Et toi ?", "très bien, merci. Et toi ?"] },
+        { "type": "multiple-choice", "prompt": "Que veut dire « male » dans « Sto male » ?", "choices": ["bien", "comme ci, comme ça", "mal", "s'il te plaît"], "answer": 2 },
+        { "type": "listen", "text": "Scusi, come sta?", "answers": ["Scusi, come sta?"] },
+        { "type": "translate", "prompt": "s'il te plaît", "direction": "to-target", "answers": ["per favore", "per piacere", "per cortesia"] },
+        { "type": "translate", "prompt": "Scusa, come stai?", "direction": "to-source", "answers": ["pardon, comment vas-tu ?", "pardon, comment tu vas ?", "pardon, comment ça va ?", "excuse-moi, comment vas-tu ?", "excuse-moi, comment tu vas ?", "excuse-moi, comment ça va ?", "désolé, comment vas-tu ?", "désolée, comment vas-tu ?"] },
+        { "type": "translate", "prompt": "Comme ci, comme ça, et vous ?", "direction": "to-target", "answers": ["così così, e Lei?"] }
+      ]
+    }
+  ]
+}

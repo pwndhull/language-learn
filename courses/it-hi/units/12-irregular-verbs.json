@@ -1,0 +1,105 @@
+{
+  "id": "12-irregular-verbs",
+  "title": "ज़रूरी अनियमित क्रियाएँ",
+  "description": "andare, fare, volere, potere और dovere को वर्तमान काल में इस्तेमाल करें।",
+  "lessons": [
+    {
+      "id": "andare",
+      "title": "Andare: जाना",
+      "intro": "Andare (जाना) अनियमित है: vado, vai, va, andiamo, andate, vanno। शहरों के साथ a लगाएँ (vado a Roma) और देशों व कई जगहों के साथ in (vado in Italia, vado in banca)। इतालवी लोग आमतौर पर io, tu वगैरह छोड़ देते हैं, क्योंकि क्रिया के अंत से ही पता चल जाता है कि कौन।",
+      "vocabulary": [
+        { "id": "u12-andare", "term": "andare", "translation": "जाना", "notes": "अनियमित क्रिया।" },
+        { "id": "u12-vado", "term": "vado", "translation": "मैं जाता हूँ", "alternatives": ["मैं जाती हूँ", "मैं जा रहा हूँ", "मैं जा रही हूँ"], "notes": "io vado" },
+        { "id": "u12-vai", "term": "vai", "translation": "तुम जाते हो", "alternatives": ["तुम जाती हो", "तुम जा रहे हो", "तुम जा रही हो", "तू जाता है", "तू जाती है"], "notes": "tu vai (अनौपचारिक, एकवचन)" },
+        { "id": "u12-va", "term": "va", "translation": "वह जाता है", "alternatives": ["वह जाती है", "आप जाते हैं", "आप जाती हैं", "वह जा रहा है", "वह जा रही है"], "notes": "lui, lei va; औपचारिक Lei va (आप जाते हैं) भी।" },
+        { "id": "u12-andiamo", "term": "andiamo", "translation": "हम जाते हैं", "alternatives": ["हम जा रहे हैं", "चलो", "चलो चलें", "चलो चलते हैं"], "notes": "noi andiamo। Andiamo! = चलो!" },
+        { "id": "u12-andate", "term": "andate", "translation": "तुम लोग जाते हो", "alternatives": ["तुम लोग जा रहे हो", "आप लोग जाते हैं", "आप लोग जा रहे हैं", "तुम सब जाते हो"], "notes": "voi andate (बहुवचन तुम/आप)" },
+        { "id": "u12-vanno", "term": "vanno", "translation": "वे जाते हैं", "alternatives": ["वे जा रहे हैं", "वो जाते हैं", "वे जाती हैं"], "notes": "loro vanno" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "किस रूप का मतलब \"मैं जाता हूँ\" है?", "choices": ["vado", "vai", "va", "vanno"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Marco ___ in banca.\" (मार्को बैंक जाता है।)", "choices": ["vado", "va", "andiamo"], "answer": 1 },
+        { "type": "translate", "prompt": "मैं रोम जा रहा हूँ।", "direction": "to-target", "answers": ["vado a Roma", "io vado a Roma"] },
+        { "type": "translate", "prompt": "हम इटली जा रहे हैं।", "direction": "to-target", "answers": ["andiamo in Italia", "noi andiamo in Italia"] },
+        { "type": "translate", "prompt": "Dove vai?", "direction": "to-source", "answers": ["तुम कहाँ जा रहे हो?", "तुम कहाँ जा रही हो?", "कहाँ जा रहे हो?", "कहाँ जा रही हो?", "तुम कहाँ जाते हो?", "तुम कहाँ जाती हो?", "तू कहाँ जा रहा है?", "तू कहाँ जा रही है?"] },
+        { "type": "translate", "prompt": "Vanno al cinema stasera.", "direction": "to-source", "answers": ["वे आज रात सिनेमा जा रहे हैं", "वे आज शाम सिनेमा जा रहे हैं", "आज रात वे सिनेमा जा रहे हैं", "आज शाम वे सिनेमा जा रहे हैं", "वे आज रात फ़िल्म देखने जा रहे हैं", "वे आज शाम फ़िल्म देखने जा रहे हैं", "वो आज रात सिनेमा जा रहे हैं", "वे आज रात सिनेमा जा रही हैं", "वे आज रात सिनेमा जाते हैं"] },
+        { "type": "listen", "text": "Andiamo!", "answers": ["andiamo"] },
+        { "type": "listen", "text": "Domani vado a Milano in treno.", "answers": ["domani vado a Milano in treno"] }
+      ]
+    },
+    {
+      "id": "fare",
+      "title": "Fare: करना, बनाना",
+      "intro": "Fare का मतलब है \"करना\" या \"बनाना\": faccio, fai, fa, facciamo, fate, fanno। यह रोज़ के कई वाक्यांशों में आता है: fare colazione (नाश्ता करना), fare la spesa (घर का सामान ख़रीदना) और fa caldo (गर्मी है)। हिंदी में भी \"नाश्ता करना\", \"ख़रीदारी करना\" में \"करना\" आता है।",
+      "vocabulary": [
+        { "id": "u12-fare", "term": "fare", "translation": "करना", "alternatives": ["बनाना"], "notes": "अनियमित क्रिया।" },
+        { "id": "u12-faccio", "term": "faccio", "translation": "मैं करता हूँ", "alternatives": ["मैं करती हूँ", "मैं बनाता हूँ", "मैं बनाती हूँ", "मैं कर रहा हूँ", "मैं कर रही हूँ"], "notes": "io faccio" },
+        { "id": "u12-fai", "term": "fai", "translation": "तुम करते हो", "alternatives": ["तुम करती हो", "तुम बनाते हो", "तुम कर रहे हो", "तुम कर रही हो"], "notes": "tu fai" },
+        { "id": "u12-fa", "term": "fa", "translation": "वह करता है", "alternatives": ["वह करती है", "वह बनाता है", "वह बनाती है"], "notes": "lui, lei fa। Fa freddo = ठंड है।" },
+        { "id": "u12-facciamo", "term": "facciamo", "translation": "हम करते हैं", "alternatives": ["हम बनाते हैं", "चलो करते हैं"], "notes": "noi facciamo" },
+        { "id": "u12-fanno", "term": "fanno", "translation": "वे करते हैं", "alternatives": ["वे बनाते हैं", "वे करती हैं"], "notes": "loro fanno। बहुवचन तुम/आप: voi fate।" },
+        { "id": "u12-faccio-colazione", "term": "faccio colazione", "translation": "मैं नाश्ता करता हूँ", "alternatives": ["मैं नाश्ता करती हूँ", "मैं नाश्ता कर रहा हूँ", "मैं नाश्ता कर रही हूँ"], "notes": "Fare colazione = नाश्ता करना।" },
+        { "id": "u12-fare-la-spesa", "term": "fare la spesa", "translation": "घर का सामान ख़रीदना", "alternatives": ["राशन ख़रीदना", "ख़रीदारी करना", "सब्ज़ी-राशन लाना"], "notes": "कपड़े वगैरह की ख़रीदारी के लिए: fare shopping।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"faccio colazione\" का क्या मतलब है?", "choices": ["मैं नाश्ता करता हूँ", "मैं कॉफ़ी बनाता हूँ", "मैं कैफ़े जाता हूँ"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Loro ___ una pausa.\" (वे ब्रेक लेते हैं।)", "choices": ["fa", "fanno", "fate", "facciamo"], "answer": 1 },
+        { "type": "translate", "prompt": "तुम क्या कर रहे हो?", "direction": "to-target", "answers": ["che cosa fai?", "cosa fai?", "che fai?", "che cosa stai facendo?", "cosa stai facendo?"] },
+        { "type": "translate", "prompt": "हम हर शनिवार को घर का सामान ख़रीदते हैं।", "direction": "to-target", "answers": ["facciamo la spesa il sabato", "noi facciamo la spesa il sabato", "il sabato facciamo la spesa"] },
+        { "type": "translate", "prompt": "Fa caldo.", "direction": "to-source", "answers": ["गर्मी है", "गर्मी हो रही है", "गर्मी पड़ रही है"] },
+        { "type": "translate", "prompt": "Che lavoro fai?", "direction": "to-source", "answers": ["तुम क्या काम करते हो?", "तुम क्या काम करती हो?", "तुम्हारा काम क्या है?", "तुम क्या करते हो?", "तुम क्या करती हो?", "तुम्हारी नौकरी क्या है?", "आप क्या काम करते हैं?"] },
+        { "type": "listen", "text": "Faccio colazione al bar.", "answers": ["faccio colazione al bar"] },
+        { "type": "listen", "text": "Che tempo fa?", "answers": ["che tempo fa?"] }
+      ]
+    },
+    {
+      "id": "volere",
+      "title": "Volere: चाहना",
+      "intro": "Volere का मतलब है \"चाहना\": voglio, vuoi, vuole, vogliamo, volete, vogliono। कुछ माँगते समय \"voglio\" रूखा लग सकता है, इसलिए दुकानों और कैफ़े में \"vorrei\" (मैं चाहूँगा/चाहूँगी) कहें।",
+      "vocabulary": [
+        { "id": "u12-volere", "term": "volere", "translation": "चाहना", "notes": "अनियमित क्रिया।" },
+        { "id": "u12-voglio", "term": "voglio", "translation": "मैं चाहता हूँ", "alternatives": ["मैं चाहती हूँ", "मुझे चाहिए"], "notes": "io voglio" },
+        { "id": "u12-vuoi", "term": "vuoi", "translation": "तुम चाहते हो", "alternatives": ["तुम चाहती हो", "क्या तुम चाहते हो?", "तुम्हें चाहिए", "क्या तुम्हें चाहिए?"], "notes": "tu vuoi। Vuoi un caffè? = क्या तुम्हें कॉफ़ी चाहिए?" },
+        { "id": "u12-vuole", "term": "vuole", "translation": "वह चाहता है", "alternatives": ["वह चाहती है", "आप चाहते हैं", "आप चाहती हैं", "उसे चाहिए"], "notes": "lui, lei vuole; औपचारिक Lei vuole (आप चाहते हैं) भी।" },
+        { "id": "u12-vogliamo", "term": "vogliamo", "translation": "हम चाहते हैं", "notes": "noi vogliamo" },
+        { "id": "u12-vogliono", "term": "vogliono", "translation": "वे चाहते हैं", "notes": "loro vogliono। बहुवचन तुम/आप: voi volete।" },
+        { "id": "u12-vorrei", "term": "vorrei", "translation": "मैं चाहूँगा", "alternatives": ["मैं चाहूँगी", "मुझे चाहिए"], "notes": "विनम्र रूप (conditional)। दुकानों और कैफ़े में इसे इस्तेमाल करें।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "कॉफ़ी मँगवाने का सबसे विनम्र तरीका कौन-सा है?", "choices": ["voglio un caffè", "vorrei un caffè", "vuoi un caffè"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"I bambini ___ giocare.\" (बच्चे खेलना चाहते हैं।)", "choices": ["vuole", "vogliono", "voglio"], "answer": 1 },
+        { "type": "translate", "prompt": "मैं एक कॉफ़ी लेना चाहूँगा, कृपया।", "direction": "to-target", "answers": ["vorrei un caffè, per favore", "vorrei un caffè, per piacere", "io vorrei un caffè, per favore"] },
+        { "type": "translate", "prompt": "क्या तुम्हें एक आइसक्रीम चाहिए?", "direction": "to-target", "answers": ["vuoi un gelato?", "tu vuoi un gelato?", "vuole un gelato?"] },
+        { "type": "translate", "prompt": "Vogliamo andare al mare.", "direction": "to-source", "answers": ["हम समुद्र किनारे जाना चाहते हैं", "हम समुद्र के किनारे जाना चाहते हैं", "हम समुद्र पर जाना चाहते हैं", "हम समुद्र जाना चाहते हैं", "हम समुद्र तट पर जाना चाहते हैं", "हम समुद्र तट जाना चाहते हैं", "हम बीच पर जाना चाहते हैं"] },
+        { "type": "translate", "prompt": "Che cosa vuoi?", "direction": "to-source", "answers": ["तुम्हें क्या चाहिए?", "तुम क्या चाहते हो?", "तुम क्या चाहती हो?", "तुम क्या लोगे?", "तुम क्या लोगी?", "तू क्या चाहता है?"] },
+        { "type": "listen", "text": "Vorrei due biglietti.", "answers": ["vorrei due biglietti", "vorrei 2 biglietti"] },
+        { "type": "listen", "text": "Voglio imparare l'italiano.", "answers": ["voglio imparare l'italiano"] }
+      ]
+    },
+    {
+      "id": "potere-dovere",
+      "title": "Potere और dovere: सकना और करना पड़ना",
+      "intro": "Potere (सकना) और dovere (करना है, करना पड़ना) के बाद क्रिया अपने मूल रूप (infinitive) में आती है: posso entrare? (क्या मैं अंदर आ सकता हूँ?), devo andare (मुझे जाना है)। ध्यान दें: हिंदी में \"मुझे जाना है\" कहते हैं, पर इतालवी में कर्ता सीधे आता है: (io) devo andare। Potere: posso, puoi, può, possiamo, potete, possono। Dovere: devo, devi, deve, dobbiamo, dovete, devono।",
+      "vocabulary": [
+        { "id": "u12-potere", "term": "potere", "translation": "सकना", "alternatives": ["कर सकना"], "notes": "अनियमित: posso, puoi, può, possiamo, potete, possono।" },
+        { "id": "u12-posso", "term": "posso", "translation": "मैं सकता हूँ", "alternatives": ["मैं सकती हूँ", "मैं कर सकता हूँ", "मैं कर सकती हूँ", "क्या मैं कर सकता हूँ?", "क्या मैं कर सकती हूँ?"], "notes": "Posso entrare? = क्या मैं अंदर आ सकता/सकती हूँ?" },
+        { "id": "u12-puoi", "term": "puoi", "translation": "तुम सकते हो", "alternatives": ["तुम सकती हो", "तुम कर सकते हो", "क्या तुम कर सकते हो?"], "notes": "tu puoi। औपचारिक: Lei può।" },
+        { "id": "u12-puo", "term": "può", "translation": "वह सकता है", "alternatives": ["वह सकती है", "वह कर सकता है", "वह कर सकती है", "आप कर सकते हैं"], "notes": "ò के साथ लिखा जाता है। औपचारिक आप के लिए भी।" },
+        { "id": "u12-dovere", "term": "dovere", "translation": "करना पड़ना", "alternatives": ["करना होना", "चाहिए", "ज़रूरी होना"], "notes": "अनियमित: devo, devi, deve, dobbiamo, dovete, devono। इसका मतलब किसी का कर्ज़दार होना (देना है) भी है।" },
+        { "id": "u12-devo", "term": "devo", "translation": "मुझे करना है", "alternatives": ["मुझे करना पड़ेगा", "मुझे करना होगा", "मुझे करना चाहिए", "मुझे ज़रूर करना है"], "notes": "io devo" },
+        { "id": "u12-deve", "term": "deve", "translation": "उसे करना है", "alternatives": ["उसे करना पड़ेगा", "उसे करना होगा", "उसे करना चाहिए", "आपको करना है"], "notes": "lui, lei deve; औपचारिक Lei deve भी।" },
+        { "id": "u12-dobbiamo", "term": "dobbiamo", "translation": "हमें करना है", "alternatives": ["हमें करना पड़ेगा", "हमें करना होगा", "हमें करना चाहिए"], "notes": "noi dobbiamo" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"Posso entrare?\" का क्या मतलब है?", "choices": ["क्या मैं अंदर आ सकता हूँ?", "मुझे अंदर जाना है।", "क्या तुम अंदर आना चाहते हो?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Noi ___ studiare.\" (हमें पढ़ना है।)", "choices": ["devo", "dobbiamo", "devono"], "answer": 1 },
+        { "type": "translate", "prompt": "मुझे जाना है।", "direction": "to-target", "answers": ["devo andare", "io devo andare", "devo andare via"] },
+        { "type": "translate", "prompt": "क्या तुम मेरी मदद कर सकते हो?", "direction": "to-target", "answers": ["puoi aiutarmi?", "mi puoi aiutare?", "tu puoi aiutarmi?", "può aiutarmi?", "mi può aiutare?"] },
+        { "type": "translate", "prompt": "Dobbiamo partire domani.", "direction": "to-source", "answers": ["हमें कल जाना है", "हमें कल निकलना है", "हमें कल रवाना होना है", "हमें कल जाना पड़ेगा", "हमें कल निकलना पड़ेगा", "हमें कल जाना होगा", "हमें कल निकलना होगा"] },
+        { "type": "translate", "prompt": "Non posso venire stasera.", "direction": "to-source", "answers": ["मैं आज रात नहीं आ सकता", "मैं आज रात नहीं आ सकती", "मैं आज शाम नहीं आ सकता", "मैं आज शाम नहीं आ सकती", "आज रात मैं नहीं आ सकता", "आज रात मैं नहीं आ सकती", "मैं आज रात नहीं आ पाऊँगा", "मैं आज रात नहीं आ पाऊँगी"] },
+        { "type": "listen", "text": "Posso pagare con la carta?", "answers": ["posso pagare con la carta?"] },
+        { "type": "listen", "text": "Devo andare.", "answers": ["devo andare"] }
+      ]
+    }
+  ]
+}
