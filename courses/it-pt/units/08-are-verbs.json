@@ -1,0 +1,107 @@
+{
+  "id": "08-are-verbs",
+  "title": "Verbos do dia a dia (-are)",
+  "description": "O presente dos verbos regulares em -are, sua rotina diária e como negar com non.",
+  "lessons": [
+    {
+      "id": "i-you-he-she",
+      "title": "Eu, você, ele e ela",
+      "intro": "Os verbos regulares em -are perdem o -are e ganham uma terminação: parlare vira io parlo, tu parli, lui ou lei parla. Como em português, os pronomes sujeito geralmente são omitidos, porque a terminação já mostra quem fala. Tu é o tratamento informal (você, tu). Lei com L maiúsculo é o tratamento formal (o senhor, a senhora) e usa a mesma forma de ele e ela: Lei parla.",
+      "vocabulary": [
+        { "id": "u08-parlare", "term": "parlare", "translation": "falar", "alternatives": ["conversar"], "notes": "Verbo regular em -are." },
+        { "id": "u08-parlo", "term": "parlo", "translation": "eu falo", "alternatives": ["falo", "estou falando", "eu estou falando"], "notes": "io parlo. O presente também quer dizer \"estou falando\"." },
+        { "id": "u08-parli", "term": "parli", "translation": "você fala", "alternatives": ["tu falas", "você está falando", "fala"], "notes": "tu parli: tratamento informal, uma pessoa." },
+        { "id": "u08-parla", "term": "parla", "translation": "ele fala", "alternatives": ["ela fala", "o senhor fala", "a senhora fala", "você fala", "ele está falando", "ela está falando"], "notes": "lui/lei parla. Também o tratamento formal: Lei parla." },
+        { "id": "u08-abitare", "term": "abitare", "translation": "morar", "alternatives": ["viver", "residir"], "notes": "Onde você mora. Acento tônico na primeira sílaba: io àbito." },
+        { "id": "u08-abito", "term": "abito", "translation": "eu moro", "alternatives": ["moro", "estou morando", "eu vivo", "vivo"], "notes": "a + cidade (abito a Roma), in + país (abito in Italia)." },
+        { "id": "u08-lavorare", "term": "lavorare", "translation": "trabalhar", "notes": "Verbo regular em -are: lavoro, lavori, lavora." },
+        { "id": "u08-inglese", "term": "inglese", "translation": "inglês", "notes": "As línguas são escritas com letra minúscula, como em português: parlo inglese, parlo italiano." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Como se diz \"eu falo\"?", "choices": ["parlo", "parli", "parla"], "answer": 0 },
+        { "type": "translate", "prompt": "eu falo italiano", "direction": "to-target", "answers": ["parlo italiano", "io parlo italiano", "parlo l'italiano", "io parlo l'italiano"] },
+        { "type": "translate", "prompt": "abiti a Roma?", "direction": "to-source", "answers": ["você mora em Roma?", "você está morando em Roma?", "você vive em Roma?", "tu moras em Roma?"] },
+        { "type": "listen", "text": "Lei lavora a Milano.", "answers": ["lei lavora a Milano"] },
+        { "type": "multiple-choice", "prompt": "Complete: \"Tu ___ inglese.\" (você fala)", "choices": ["parlo", "parli", "parla", "parlano"], "answer": 1 },
+        { "type": "translate", "prompt": "ela trabalha em Nápoles", "direction": "to-target", "answers": ["lavora a Napoli", "lei lavora a Napoli"] },
+        { "type": "translate", "prompt": "Marco parla inglese", "direction": "to-source", "answers": ["Marco fala inglês", "Marco está falando inglês"] },
+        { "type": "listen", "text": "Abito in Italia.", "answers": ["abito in Italia"] }
+      ]
+    },
+    {
+      "id": "we-you-they",
+      "title": "Nós, vocês e eles",
+      "intro": "As terminações do plural dos verbos em -are são noi parliamo, voi parlate e loro parlano. Em parlano o acento tônico fica na primeira sílaba: PAR-la-no. Verbos terminados em -iare, como mangiare e studiare, nunca dobram o i: tu mangi, noi mangiamo, tu studi.",
+      "vocabulary": [
+        { "id": "u08-parliamo", "term": "parliamo", "translation": "nós falamos", "alternatives": ["falamos", "estamos falando", "nós estamos falando"], "notes": "noi parliamo. Também quer dizer \"vamos conversar\"." },
+        { "id": "u08-parlate", "term": "parlate", "translation": "vocês falam", "alternatives": ["vocês estão falando", "vós falais"], "notes": "voi parlate: vocês, mais de uma pessoa." },
+        { "id": "u08-parlano", "term": "parlano", "translation": "eles falam", "alternatives": ["elas falam", "eles estão falando", "elas estão falando"], "notes": "loro parlano. Acento tônico na primeira sílaba." },
+        { "id": "u08-mangiare", "term": "mangiare", "translation": "comer", "notes": "Verbo em -iare: mangio, mangi (um i só), mangia, mangiamo, mangiate, mangiano." },
+        { "id": "u08-mangiamo", "term": "mangiamo", "translation": "nós comemos", "alternatives": ["comemos", "estamos comendo", "nós estamos comendo", "vamos comer"], "notes": "noi mangiamo. Também usado como \"vamos comer\"." },
+        { "id": "u08-studiare", "term": "studiare", "translation": "estudar", "notes": "Verbo em -iare: studio, studi, studia, studiamo, studiate, studiano." },
+        { "id": "u08-studiano", "term": "studiano", "translation": "eles estudam", "alternatives": ["elas estudam", "eles estão estudando", "elas estão estudando"], "notes": "loro studiano." },
+        { "id": "u08-abitate", "term": "abitate", "translation": "vocês moram", "alternatives": ["vocês vivem"], "notes": "voi abitate. Dove abitate? = Onde vocês moram?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Como se diz \"nós falamos\"?", "choices": ["parlano", "parliamo", "parlate"], "answer": 1 },
+        { "type": "translate", "prompt": "nós comemos às oito", "direction": "to-target", "answers": ["mangiamo alle otto", "noi mangiamo alle otto", "mangiamo alle 8", "noi mangiamo alle 8"] },
+        { "type": "translate", "prompt": "loro studiano italiano", "direction": "to-source", "answers": ["eles estudam italiano", "elas estudam italiano", "eles estão estudando italiano", "elas estão estudando italiano"] },
+        { "type": "listen", "text": "Dove abitate?", "answers": ["dove abitate"] },
+        { "type": "multiple-choice", "prompt": "Complete: \"Voi ___ molto.\" (vocês trabalham)", "choices": ["lavoriamo", "lavorate", "lavorano"], "answer": 1 },
+        { "type": "translate", "prompt": "eles falam inglês", "direction": "to-target", "answers": ["parlano inglese", "loro parlano inglese", "parlano l'inglese", "loro parlano l'inglese"] },
+        { "type": "translate", "prompt": "tu mangi la pizza", "direction": "to-source", "answers": ["você come pizza", "você come a pizza", "você está comendo pizza", "você está comendo a pizza", "tu comes pizza", "tu comes a pizza"] },
+        { "type": "listen", "text": "Noi studiamo insieme.", "answers": ["noi studiamo insieme"] }
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "title": "Um dia na minha vida",
+      "intro": "Use o presente para os hábitos do dia a dia: la mattina studio, la sera guardo la televisione. La mattina quer dizer de manhã, il pomeriggio à tarde e la sera à noite.",
+      "vocabulary": [
+        { "id": "u08-ascoltare", "term": "ascoltare", "translation": "escutar", "alternatives": ["ouvir"], "notes": "Sem preposição: ascolto la radio (escuto o rádio)." },
+        { "id": "u08-ascolto-la-musica", "term": "ascolto la musica", "translation": "eu escuto música", "alternatives": ["escuto música", "eu ouço música", "ouço música", "estou ouvindo música", "estou escutando música"] },
+        { "id": "u08-guardare", "term": "guardare", "translation": "assistir", "alternatives": ["olhar", "ver"], "notes": "Diferente de \"assistir a\", não leva preposição: guardo il film. Atenção: não quer dizer \"guardar\"." },
+        { "id": "u08-guardo-la-televisione", "term": "guardo la televisione", "translation": "eu assisto televisão", "alternatives": ["assisto televisão", "eu assisto TV", "assisto TV", "eu vejo televisão", "vejo TV", "estou assistindo televisão", "estou assistindo TV"], "notes": "Muitas vezes abreviado para la tv (la tivù)." },
+        { "id": "u08-lavoro", "term": "lavoro", "translation": "eu trabalho", "alternatives": ["trabalho", "estou trabalhando"], "notes": "io lavoro. Também é substantivo: il lavoro = o trabalho, o emprego." },
+        { "id": "u08-la-mattina", "term": "la mattina", "translation": "de manhã", "alternatives": ["pela manhã", "a manhã"], "notes": "Feminino. Também la mattinata." },
+        { "id": "u08-il-pomeriggio", "term": "il pomeriggio", "translation": "à tarde", "alternatives": ["de tarde", "a tarde"], "notes": "Masculino." },
+        { "id": "u08-la-sera", "term": "la sera", "translation": "à noite", "alternatives": ["de noite", "a noite"], "notes": "Feminino. É o começo da noite. Buonasera = boa tarde, boa noite (ao chegar)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "O que significa \"guardare\"?", "choices": ["assistir", "escutar", "guardar"], "answer": 0 },
+        { "type": "translate", "prompt": "de manhã eu trabalho", "direction": "to-target", "answers": ["la mattina lavoro", "la mattina io lavoro", "lavoro la mattina", "io lavoro la mattina"] },
+        { "type": "translate", "prompt": "la sera guardo la televisione", "direction": "to-source", "answers": ["à noite eu assisto televisão", "à noite assisto televisão", "à noite eu assisto TV", "à noite assisto TV", "eu assisto televisão à noite", "assisto televisão à noite", "eu assisto TV à noite", "assisto TV à noite", "à noite eu vejo televisão", "à noite eu vejo TV"] },
+        { "type": "listen", "text": "Il pomeriggio studio in biblioteca.", "answers": ["il pomeriggio studio in biblioteca"] },
+        { "type": "multiple-choice", "prompt": "Como se diz \"eu escuto música\"?", "choices": ["ascolto la musica", "ascolto a la musica", "ascolti la musica"], "answer": 0 },
+        { "type": "translate", "prompt": "nós assistimos a um filme", "direction": "to-target", "answers": ["guardiamo un film", "noi guardiamo un film"] },
+        { "type": "translate", "prompt": "mia sorella ascolta la radio", "direction": "to-source", "answers": ["minha irmã escuta rádio", "minha irmã escuta o rádio", "minha irmã ouve rádio", "minha irmã ouve o rádio", "minha irmã está ouvindo rádio", "minha irmã está ouvindo o rádio", "minha irmã está escutando o rádio", "a minha irmã ouve rádio"] },
+        { "type": "listen", "text": "Mangio alle sette e mezza.", "answers": ["mangio alle sette e mezza", "mangio alle 7 e mezza"] }
+      ]
+    },
+    {
+      "id": "saying-no",
+      "title": "Dizendo não com non",
+      "intro": "Para deixar uma frase negativa, coloque non logo antes do verbo, como o \"não\" em português: parlo tedesco vira non parlo tedesco. Para responder a uma pergunta, diga no e depois non: No, non lavoro oggi.",
+      "vocabulary": [
+        { "id": "u08-non", "term": "non", "translation": "não","notes": "Sempre vem logo antes do verbo, como em \"não falo\"." },
+        { "id": "u08-no", "term": "no", "translation": "não", "notes": "A palavra de resposta. Non é o que torna o verbo negativo. Em português os dois são \"não\"." },
+        { "id": "u08-non-parlo-tedesco", "term": "non parlo tedesco", "translation": "eu não falo alemão", "alternatives": ["não falo alemão"], "notes": "tedesco = alemão (língua)." },
+        { "id": "u08-non-lavoro-oggi", "term": "non lavoro oggi", "translation": "não trabalho hoje", "alternatives": ["eu não trabalho hoje", "não estou trabalhando hoje", "não vou trabalhar hoje"] },
+        { "id": "u08-non-mangiano-carne", "term": "non mangiano carne", "translation": "eles não comem carne", "alternatives": ["elas não comem carne", "não comem carne"], "notes": "la carne = a carne (feminino)." },
+        { "id": "u08-non-capisco", "term": "non capisco", "translation": "não entendo", "alternatives": ["eu não entendo", "não compreendo", "não estou entendendo"], "notes": "capire é um verbo em -ire, mas esta frase é útil demais para esperar." },
+        { "id": "u08-anche", "term": "anche", "translation": "também", "alternatives": ["inclusive"], "notes": "Anch'io = eu também." },
+        { "id": "u08-perche", "term": "perché", "translation": "por que", "alternatives": ["porque", "por quê"], "notes": "Quer dizer por que e porque. Repare no acento." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Como se diz \"eu não falo alemão\"?", "choices": ["parlo non tedesco", "non parlo tedesco", "no parlo tedesco"], "answer": 1 },
+        { "type": "translate", "prompt": "eu não trabalho aos domingos", "direction": "to-target", "answers": ["non lavoro la domenica", "io non lavoro la domenica"] },
+        { "type": "translate", "prompt": "non guardiamo la televisione", "direction": "to-source", "answers": ["não assistimos televisão", "não assistimos TV", "nós não assistimos televisão", "nós não assistimos TV", "não estamos assistindo televisão", "não estamos assistindo TV", "nós não estamos assistindo televisão", "nós não estamos assistindo TV", "não vemos televisão", "não vemos TV"] },
+        { "type": "listen", "text": "No, non capisco.", "answers": ["no non capisco"] },
+        { "type": "multiple-choice", "prompt": "Passe para a forma negativa: \"Abito a Roma.\"", "choices": ["Non abito a Roma.", "Abito non a Roma.", "Abito a Roma non."], "answer": 0 },
+        { "type": "translate", "prompt": "ela não come carne", "direction": "to-target", "answers": ["non mangia carne", "lei non mangia carne", "non mangia la carne", "lei non mangia la carne"] },
+        { "type": "translate", "prompt": "perché non studi?", "direction": "to-source", "answers": ["por que você não estuda?", "por que você não está estudando?", "por que não estuda?", "por que tu não estudas?"] },
+        { "type": "listen", "text": "Non ascoltano la radio.", "answers": ["non ascoltano la radio"] }
+      ]
+    }
+  ]
+}

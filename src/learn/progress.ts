@@ -3,6 +3,7 @@
  * Pure functions first, then a tiny store with a React hook.
  */
 import { useSyncExternalStore } from "react";
+import type { Course, Lesson, Unit } from "../course/types";
 import {
   dayFromKey,
   dueCount,
@@ -423,4 +424,22 @@ const serverSnapshot = emptyProgress();
 /** React hook: the current progress, re-rendering when it changes (in this tab or another). */
 export function useProgress(): ProgressData {
   return useSyncExternalStore(subscribe, getProgress, () => serverSnapshot);
+}
+
+/** The first lesson of the course the learner hasn't finished, in course order. Undefined when all are done. */
+export function nextLesson(
+  data: ProgressData,
+  course: Course,
+): { unit: Unit; lesson: Lesson } | undefined {
+  const done = data.courses[course.id]?.lessons ?? {};
+  for (const unit of course.unitData)
+    for (const lesson of unit.lessons) if (!done[lessonKey(unit.id, lesson.id)]) return { unit, lesson };
+  return undefined;
+}
+
+/** The lesson after this one in course order, if any. */
+export function lessonAfter(course: Course, unitId: string, lessonId: string): { unit: Unit; lesson: Lesson } | undefined {
+  const flat = course.unitData.flatMap((unit) => unit.lessons.map((lesson) => ({ unit, lesson })));
+  const i = flat.findIndex((x) => x.unit.id === unitId && x.lesson.id === lessonId);
+  return i >= 0 ? flat[i + 1] : undefined;
 }

@@ -1,0 +1,82 @@
+{
+  "id": "05-cafe",
+  "title": "कैफ़े में",
+  "description": "इटली के bar (कैफ़े) में पेय और नाश्ता मँगाएँ और बिल चुकाएँ।",
+  "lessons": [
+    {
+      "id": "ordering-drinks",
+      "title": "पेय मँगाना",
+      "intro": "इटली में \"un caffè\" एक छोटा एस्प्रेसो होता है, जिसे आमतौर पर bar के काउंटर पर खड़े-खड़े कुछ घूँटों में पी लिया जाता है। बहुत से इतालवी लोग कैपुचीनो सिर्फ़ सुबह पीते हैं, खाने के बाद कभी नहीं। विनम्रता से मँगाने के लिए \"vorrei\" (मुझे ... चाहिए / मैं ... चाहूँगा) से शुरू करें।",
+      "vocabulary": [
+        { "id": "u05-vorrei", "term": "vorrei", "translation": "मुझे चाहिए", "alternatives": ["मैं चाहूँगा", "मैं चाहूँगी", "मैं लेना चाहूँगा", "मैं लेना चाहूँगी"], "notes": "volere (चाहना) का विनम्र रूप। कुछ मँगाने के लिए सबसे अच्छा शब्द।" },
+        { "id": "u05-un-caffe", "term": "un caffè", "translation": "एक कॉफ़ी", "alternatives": ["एक कॉफी", "एक एस्प्रेसो"], "notes": "पुल्लिंग। इटली में caffè हमेशा एस्प्रेसो होता है।" },
+        { "id": "u05-un-cappuccino", "term": "un cappuccino", "translation": "एक कैपुचीनो", "alternatives": ["एक कैपुचिनो", "एक कपुचीनो"], "notes": "पुल्लिंग। ज़्यादातर इतालवी लोगों के लिए सुबह का पेय।" },
+        { "id": "u05-un-te", "term": "un tè", "translation": "एक चाय", "alternatives": ["चाय"], "notes": "पुल्लिंग। accent पर ध्यान दें: tè।" },
+        { "id": "u05-acqua-naturale", "term": "acqua naturale", "translation": "सादा पानी", "alternatives": ["बिना गैस वाला पानी", "स्टिल वॉटर"], "notes": "स्त्रीलिंग संज्ञा: l'acqua (पानी)।" },
+        { "id": "u05-acqua-frizzante", "term": "acqua frizzante", "translation": "सोडा वाला पानी", "alternatives": ["गैस वाला पानी", "स्पार्कलिंग वॉटर", "सोडा"], "notes": "इसे acqua gassata भी कहते हैं।" },
+        { "id": "u05-un-bicchiere-di-vino", "term": "un bicchiere di vino", "translation": "एक गिलास वाइन", "alternatives": ["एक ग्लास वाइन", "एक गिलास शराब"], "notes": "bicchiere = गिलास (पुल्लिंग)। vino rosso = रेड वाइन, vino bianco = व्हाइट वाइन।" },
+        { "id": "u05-per-favore", "term": "per favore", "translation": "कृपया", "alternatives": ["प्लीज़"], "notes": "per piacere भी कहते हैं। इसे अपने ऑर्डर के आखिर में लगाएँ।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "विनम्रता से \"मुझे ... चाहिए\" कैसे कहते हैं?", "choices": ["vorrei", "prego", "ecco"], "answer": 0 },
+        { "type": "translate", "prompt": "एक कैपुचीनो, कृपया", "direction": "to-target", "answers": ["un cappuccino per favore", "un cappuccino per piacere"] },
+        { "type": "translate", "prompt": "vorrei un caffè", "direction": "to-source", "answers": ["मुझे एक कॉफ़ी चाहिए", "मुझे एक कॉफी चाहिए", "मैं एक कॉफ़ी चाहूँगा", "मैं एक कॉफ़ी चाहूँगी", "मैं एक कॉफी चाहूँगा", "मैं एक कॉफी चाहूँगी", "मैं एक कॉफ़ी लेना चाहूँगा", "मैं एक कॉफ़ी लेना चाहूँगी", "मुझे एक एस्प्रेसो चाहिए"] },
+        { "type": "listen", "text": "Acqua frizzante, per favore.", "answers": ["acqua frizzante per favore"] },
+        { "type": "multiple-choice", "prompt": "\"acqua naturale\" क्या है?", "choices": ["सोडा वाला पानी", "सादा पानी", "एक गिलास वाइन", "एक चाय"], "answer": 1 },
+        { "type": "translate", "prompt": "मुझे एक गिलास वाइन चाहिए", "direction": "to-target", "answers": ["vorrei un bicchiere di vino"] },
+        { "type": "translate", "prompt": "un tè, per favore", "direction": "to-source", "answers": ["एक चाय, कृपया", "एक चाय प्लीज़", "एक चाय प्लीज", "चाय, कृपया", "एक चाय दीजिए", "एक चाय दे दीजिए"] },
+        { "type": "listen", "text": "Vorrei un bicchiere di vino rosso.", "answers": ["vorrei un bicchiere di vino rosso"] }
+      ]
+    },
+    {
+      "id": "food-and-snacks",
+      "title": "खाना और नाश्ता",
+      "intro": "bar में इतालवी लोगों का आम नाश्ता होता है कैपुचीनो के साथ cornetto, जो क्रोसां (croissant) जैसी एक मीठी पेस्ट्री है। -o पर खत्म होने वाली ज़्यादातर संज्ञाएँ पुल्लिंग होती हैं और \"un\" लेती हैं; -a पर खत्म होने वाली ज़्यादातर स्त्रीलिंग होती हैं और \"una\" लेती हैं।",
+      "vocabulary": [
+        { "id": "u05-un-cornetto", "term": "un cornetto", "translation": "एक क्रोसां", "alternatives": ["एक क्रोइसैंट", "एक क्रॉसां", "एक पेस्ट्री", "एक कॉर्नेटो"], "notes": "पुल्लिंग। नाश्ते की मीठी पेस्ट्री। Cornetto alla crema = क्रीम (कस्टर्ड) भरा हुआ।" },
+        { "id": "u05-un-panino", "term": "un panino", "translation": "एक सैंडविच", "alternatives": ["एक बन", "एक ब्रेड रोल", "एक रोल"], "notes": "पुल्लिंग। कुरकुरे ब्रेड रोल से बनता है। बहुवचन: panini।" },
+        { "id": "u05-un-tramezzino", "term": "un tramezzino", "translation": "एक तिकोना सैंडविच", "alternatives": ["एक सैंडविच"], "notes": "पुल्लिंग। नरम सफ़ेद ब्रेड, तिकोने टुकड़ों में कटी हुई।" },
+        { "id": "u05-una-spremuta", "term": "una spremuta", "translation": "एक ताज़ा जूस", "alternatives": ["एक ताज़ा रस", "एक ताज़ा निचोड़ा हुआ जूस", "एक ताज़ा संतरे का जूस"], "notes": "स्त्रीलिंग। Spremuta d'arancia = ताज़ा संतरे का जूस।" },
+        { "id": "u05-una-fetta-di-torta", "term": "una fetta di torta", "translation": "केक का एक टुकड़ा", "alternatives": ["केक का एक स्लाइस", "एक टुकड़ा केक", "एक स्लाइस केक"], "notes": "fetta = टुकड़ा, torta = केक। दोनों स्त्रीलिंग।" },
+        { "id": "u05-con", "term": "con", "translation": "के साथ", "alternatives": ["साथ"], "notes": "संबंधबोधक (preposition)। Un caffè con latte = दूध के साथ कॉफ़ी।" },
+        { "id": "u05-senza", "term": "senza", "translation": "के बिना", "alternatives": ["बिना"], "notes": "संबंधबोधक (preposition)। Senza zucchero = बिना चीनी के।" },
+        { "id": "u05-per-me", "term": "per me", "translation": "मेरे लिए", "notes": "ऑर्डर करने का आम तरीका: Per me un panino।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"एक क्रोसां\" के लिए कौन-सा शब्द है?", "choices": ["un panino", "un cornetto", "una spremuta"], "answer": 1 },
+        { "type": "translate", "prompt": "एक कैपुचीनो और एक क्रोसां", "direction": "to-target", "answers": ["un cappuccino e un cornetto"] },
+        { "type": "translate", "prompt": "un panino, per favore", "direction": "to-source", "answers": ["एक सैंडविच, कृपया", "एक सैंडविच प्लीज़", "एक सैंडविच प्लीज", "एक सैंडविच दीजिए", "एक बन, कृपया", "एक ब्रेड रोल, कृपया"] },
+        { "type": "listen", "text": "Per me un cornetto alla crema.", "answers": ["per me un cornetto alla crema"] },
+        { "type": "multiple-choice", "prompt": "सही उपपद चुनें: \"___ spremuta\"", "choices": ["un", "una", "uno"], "answer": 1 },
+        { "type": "translate", "prompt": "बिना चीनी की एक कॉफ़ी", "direction": "to-target", "answers": ["un caffè senza zucchero"] },
+        { "type": "translate", "prompt": "una fetta di torta", "direction": "to-source", "answers": ["केक का एक टुकड़ा", "केक का एक स्लाइस", "एक टुकड़ा केक", "एक स्लाइस केक"] },
+        { "type": "listen", "text": "Vorrei una spremuta d'arancia.", "answers": ["vorrei una spremuta d'arancia"] }
+      ]
+    },
+    {
+      "id": "paying-the-bill",
+      "title": "बिल चुकाना",
+      "intro": "बिल माँगने के लिए \"il conto, per favore\" कहें। कई bar में आप पहले कैश काउंटर (la cassa) पर पैसे देते हैं और फिर अपनी रसीद काउंटर पर दिखाते हैं। euro शब्द बहुवचन में नहीं बदलता: un euro, due euro।",
+      "vocabulary": [
+        { "id": "u05-il-conto", "term": "il conto", "translation": "बिल", "alternatives": ["हिसाब"], "notes": "पुल्लिंग। Il conto, per favore = बिल, कृपया।" },
+        { "id": "u05-quanto-costa", "term": "quanto costa?", "translation": "यह कितने का है?", "alternatives": ["कितने का है?", "इसकी कीमत क्या है?", "इसका दाम क्या है?", "कितना हुआ?"], "notes": "एक से ज़्यादा चीज़ों के लिए: quanto costano?" },
+        { "id": "u05-euro", "term": "euro", "translation": "यूरो", "alternatives": ["यूरो मुद्रा"], "notes": "पुल्लिंग, बहुवचन में भी वही: un euro, tre euro।" },
+        { "id": "u05-la-cassa", "term": "la cassa", "translation": "कैश काउंटर", "alternatives": ["कैश डेस्क", "बिलिंग काउंटर", "गल्ला"], "notes": "स्त्रीलिंग। जहाँ पैसे दिए जाते हैं।" },
+        { "id": "u05-lo-scontrino", "term": "lo scontrino", "translation": "रसीद", "alternatives": ["पर्ची", "बिल की रसीद"], "notes": "पुल्लिंग। s + व्यंजन से शुरू होने की वजह से lo लेता है।" },
+        { "id": "u05-ecco", "term": "ecco", "translation": "यह लीजिए", "alternatives": ["ये लीजिए", "यह रहा", "ये रहा", "लीजिए"], "notes": "कुछ थमाते समय कहा जाता है। Ecco il conto = यह रहा बिल।" },
+        { "id": "u05-prego", "term": "prego", "translation": "कोई बात नहीं", "alternatives": ["आपका स्वागत है", "स्वागत है", "पहले आप", "जी बताइए"], "notes": "grazie का आम जवाब। स्टाफ़ इसे \"क्या लेंगे?\" के मतलब में भी कहता है।" },
+        { "id": "u05-posso-pagare-con-la-carta", "term": "posso pagare con la carta?", "translation": "क्या मैं कार्ड से पैसे दे सकता हूँ?", "alternatives": ["क्या मैं कार्ड से पैसे दे सकती हूँ?", "क्या मैं कार्ड से पेमेंट कर सकता हूँ?", "क्या मैं कार्ड से पेमेंट कर सकती हूँ?", "क्या मैं कार्ड से भुगतान कर सकता हूँ?", "क्या मैं कार्ड से भुगतान कर सकती हूँ?"], "notes": "posso = मैं सकता/सकती हूँ, pagare = भुगतान करना, la carta = कार्ड।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"यह कितने का है?\" कैसे पूछेंगे?", "choices": ["quanto costa?", "che ore sono?", "come stai?"], "answer": 0 },
+        { "type": "translate", "prompt": "बिल, कृपया", "direction": "to-target", "answers": ["il conto per favore", "il conto per piacere"] },
+        { "type": "translate", "prompt": "quanto costa un cappuccino?", "direction": "to-source", "answers": ["एक कैपुचीनो कितने का है?", "कैपुचीनो कितने का है?", "एक कैपुचिनो कितने का है?", "कैपुचिनो कितने का है?", "एक कैपुचीनो की कीमत क्या है?", "एक कैपुचीनो का दाम क्या है?"] },
+        { "type": "listen", "text": "Sono due euro.", "answers": ["sono due euro", "sono 2 euro"] },
+        { "type": "multiple-choice", "prompt": "\"lo scontrino\" क्या है?", "choices": ["रसीद", "बिल", "कैश काउंटर", "टिप"], "answer": 0 },
+        { "type": "translate", "prompt": "क्या मैं कार्ड से पैसे दे सकता/सकती हूँ?", "direction": "to-target", "answers": ["posso pagare con la carta?", "posso pagare con carta?", "posso pagare con la carta di credito?"] },
+        { "type": "translate", "prompt": "ecco il conto", "direction": "to-source", "answers": ["यह रहा बिल", "ये रहा बिल", "यह रहा आपका बिल", "यह लीजिए बिल", "ये लीजिए बिल", "बिल लीजिए", "लीजिए, बिल"] },
+        { "type": "listen", "text": "Prego, ecco lo scontrino.", "answers": ["prego ecco lo scontrino"] }
+      ]
+    }
+  ]
+}

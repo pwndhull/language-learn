@@ -1,0 +1,107 @@
+{
+  "id": "03-essere-avere",
+  "title": "Être et avoir",
+  "description": "Les pronoms sujets, les verbes essere et avere, et comment dire « il y a ».",
+  "lessons": [
+    {
+      "id": "subject-pronouns",
+      "title": "Je, tu, il, elle...",
+      "intro": "Contrairement au français, l'italien omet souvent le pronom sujet, car la terminaison du verbe montre déjà de qui on parle : sono tout seul veut dire « je suis ». Utilise tu avec les amis et Lei, souvent écrit avec un L majuscule, pour vouvoyer un inconnu. Attention : là où le français vouvoie avec « vous », l'italien utilise Lei, avec la même forme du verbe que lei (elle).",
+      "vocabulary": [
+        { "id": "u03-io", "term": "io", "translation": "je", "alternatives": ["moi"], "notes": "Pronom. Pas de majuscule, sauf en début de phrase." },
+        { "id": "u03-tu", "term": "tu", "translation": "tu", "alternatives": ["toi"], "notes": "Pronom, singulier familier : amis, famille, enfants." },
+        { "id": "u03-lui", "term": "lui", "translation": "il", "alternatives": ["lui"], "notes": "Pronom." },
+        { "id": "u03-lei", "term": "lei", "translation": "elle", "notes": "Pronom. Avec un L majuscule, Lei est le « vous » de politesse." },
+        { "id": "u03-lei-formal", "term": "Lei", "translation": "vous", "notes": "Pronom, singulier poli (vouvoiement d'une seule personne). Même forme du verbe que lei (elle) : Lei è, Lei ha." },
+        { "id": "u03-noi", "term": "noi", "translation": "nous", "alternatives": ["on"], "notes": "Pronom." },
+        { "id": "u03-voi", "term": "voi", "translation": "vous", "notes": "Pronom, pluriel : quand on parle à deux personnes ou plus." },
+        { "id": "u03-loro", "term": "loro", "translation": "ils", "alternatives": ["elles", "eux"], "notes": "Pronom, pour des personnes de n'importe quel genre." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel pronom veut dire « nous » ?", "choices": ["voi", "noi", "loro", "lui"], "answer": 1 },
+        { "type": "translate", "prompt": "ils", "direction": "to-target", "answers": ["loro"] },
+        { "type": "translate", "prompt": "lui", "direction": "to-source", "answers": ["il", "lui"] },
+        { "type": "multiple-choice", "prompt": "Tu parles à un vendeur que tu ne connais pas. Quel pronom utilises-tu pour le vouvoyer ?", "choices": ["tu", "Lei", "voi"], "answer": 1 },
+        { "type": "listen", "text": "io, tu, lui, lei", "answers": ["io, tu, lui, lei"] },
+        { "type": "translate", "prompt": "noi", "direction": "to-source", "answers": ["nous", "on"] },
+        { "type": "multiple-choice", "prompt": "Quel pronom utilises-tu pour parler à deux amis en même temps ?", "choices": ["tu", "voi", "loro"], "answer": 1 },
+        { "type": "listen", "text": "noi, voi, loro", "answers": ["noi, voi, loro"] }
+      ]
+    },
+    {
+      "id": "essere",
+      "title": "Essere : être",
+      "intro": "Essere (être) est irrégulier : sono, sei, è, siamo, siete, sono. Attention à l'accent : è veut dire « est », alors que e sans accent veut dire « et » (c'est l'inverse du français !). Sono veut dire à la fois « je suis » et « ils sont ».",
+      "vocabulary": [
+        { "id": "u03-io-sono", "term": "io sono", "translation": "je suis", "notes": "Verbe essere. Souvent juste : sono." },
+        { "id": "u03-tu-sei", "term": "tu sei", "translation": "tu es", "notes": "Verbe essere, singulier familier." },
+        { "id": "u03-lui-e", "term": "lui è", "translation": "il est", "notes": "Verbe essere. Aussi lei è = elle est, Lei è = vous êtes (poli). Toujours avec l'accent." },
+        { "id": "u03-noi-siamo", "term": "noi siamo", "translation": "nous sommes", "alternatives": ["on est"], "notes": "Verbe essere." },
+        { "id": "u03-voi-siete", "term": "voi siete", "translation": "vous êtes", "notes": "Verbe essere, « vous » pluriel." },
+        { "id": "u03-loro-sono", "term": "loro sono", "translation": "ils sont", "alternatives": ["elles sont"], "notes": "Verbe essere. Même forme que io sono." },
+        { "id": "u03-italiano", "term": "italiano", "translation": "italien", "alternatives": ["italienne"], "notes": "Adjectif : italiano, italiana, italiani, italiane. Pas de majuscule, comme en français." },
+        { "id": "u03-stanco", "term": "stanco", "translation": "fatigué", "alternatives": ["fatiguée"], "notes": "Adjectif : stanco, stanca, stanchi, stanche." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complète : Noi ___ italiani. (Nous sommes italiens.)", "choices": ["siete", "siamo", "sono", "sei"], "answer": 1 },
+        { "type": "translate", "prompt": "Je suis fatigué.", "direction": "to-target", "answers": ["sono stanco", "sono stanca", "io sono stanco", "io sono stanca"] },
+        { "type": "translate", "prompt": "Lei è italiana.", "direction": "to-source", "answers": ["elle est italienne", "vous êtes italienne"] },
+        { "type": "listen", "text": "Siete stanchi?", "answers": ["Siete stanchi?"] },
+        { "type": "translate", "prompt": "Nous sommes italiens.", "direction": "to-target", "answers": ["siamo italiani", "noi siamo italiani", "siamo italiane", "noi siamo italiane"] },
+        { "type": "multiple-choice", "prompt": "Que veut dire « e » (sans accent) ?", "choices": ["est", "et", "tu es"], "answer": 1 },
+        { "type": "translate", "prompt": "Tu sei stanco?", "direction": "to-source", "answers": ["tu es fatigué ?", "es-tu fatigué ?", "tu es fatigué"] },
+        { "type": "listen", "text": "Luca e Sara sono italiani.", "answers": ["Luca e Sara sono italiani."] }
+      ]
+    },
+    {
+      "id": "avere",
+      "title": "Avere : avoir",
+      "intro": "Avere (avoir) est irrégulier lui aussi : ho, hai, ha, abbiamo, avete, hanno. Le h ne se prononce jamais ; il sert seulement à distinguer ho (j'ai) de o (ou), et ha (a) de a (à). Comme en français, on dit « avoir faim » et « avoir soif » : ho fame = j'ai faim.",
+      "vocabulary": [
+        { "id": "u03-io-ho", "term": "io ho", "translation": "j'ai", "notes": "Verbe avere. Le h est muet. Souvent juste : ho." },
+        { "id": "u03-tu-hai", "term": "tu hai", "translation": "tu as", "notes": "Verbe avere, singulier familier." },
+        { "id": "u03-lui-ha", "term": "lui ha", "translation": "il a", "notes": "Verbe avere. Aussi lei ha = elle a, Lei ha = vous avez (poli)." },
+        { "id": "u03-noi-abbiamo", "term": "noi abbiamo", "translation": "nous avons", "alternatives": ["on a"], "notes": "Verbe avere. Double b." },
+        { "id": "u03-voi-avete", "term": "voi avete", "translation": "vous avez", "notes": "Verbe avere, « vous » pluriel." },
+        { "id": "u03-loro-hanno", "term": "loro hanno", "translation": "ils ont", "alternatives": ["elles ont"], "notes": "Verbe avere. Double n." },
+        { "id": "u03-avere-fame", "term": "avere fame", "translation": "avoir faim", "notes": "Comme en français : ho fame = j'ai faim." },
+        { "id": "u03-avere-sete", "term": "avere sete", "translation": "avoir soif", "notes": "Comme en français : ho sete = j'ai soif." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complète : Loro ___ fame. (Ils ont faim.)", "choices": ["hanno", "avete", "abbiamo", "ha"], "answer": 0 },
+        { "type": "translate", "prompt": "J'ai faim.", "direction": "to-target", "answers": ["ho fame", "io ho fame"] },
+        { "type": "translate", "prompt": "Hai sete?", "direction": "to-source", "answers": ["tu as soif ?", "as-tu soif ?", "tu as soif"] },
+        { "type": "listen", "text": "Abbiamo fame.", "answers": ["Abbiamo fame."] },
+        { "type": "translate", "prompt": "Ils ont soif.", "direction": "to-target", "answers": ["hanno sete", "loro hanno sete"] },
+        { "type": "multiple-choice", "prompt": "Comment dis-tu « vous avez » à un groupe de personnes ?", "choices": ["hai", "avete", "hanno"], "answer": 1 },
+        { "type": "translate", "prompt": "Marco ha vent'anni.", "direction": "to-source", "answers": ["Marco a vingt ans", "Marco a 20 ans"] },
+        { "type": "listen", "text": "Ho sete, e tu?", "answers": ["Ho sete, e tu?"] }
+      ]
+    },
+    {
+      "id": "ce-ci-sono",
+      "title": "Il y a",
+      "intro": "Le français dit « il y a » dans tous les cas, mais l'italien fait la différence : c'è pour une seule chose et ci sono pour plusieurs : c'è un bar, ci sono due bar. Pour demander où se trouve quelque chose, dis dov'è, forme courte de dove è.",
+      "vocabulary": [
+        { "id": "u03-c-e", "term": "c'è", "translation": "il y a", "alternatives": ["y a-t-il", "est-ce qu'il y a"], "notes": "Forme courte de ci è. S'utilise avec une seule chose." },
+        { "id": "u03-ci-sono", "term": "ci sono", "translation": "il y a", "alternatives": ["y a-t-il", "est-ce qu'il y a"], "notes": "S'utilise avec plusieurs choses." },
+        { "id": "u03-non-c-e", "term": "non c'è", "translation": "il n'y a pas", "alternatives": ["il n'y a pas de", "y a pas"], "notes": "Mets non devant le verbe pour la négation : non ci sono = il n'y a pas (au pluriel)." },
+        { "id": "u03-qui", "term": "qui", "translation": "ici", "notes": "Adverbe. Qua veut aussi dire ici." },
+        { "id": "u03-dove", "term": "dove", "translation": "où", "notes": "Mot interrogatif. dove + è devient dov'è." },
+        { "id": "u03-dov-e-il-bagno", "term": "Dov'è il bagno?", "translation": "Où sont les toilettes ?", "alternatives": ["Où est la salle de bain ?", "Où sont les WC ?", "Où est la salle de bains ?"], "notes": "il bagno = les toilettes, la salle de bain." },
+        { "id": "u03-un-bar", "term": "un bar", "translation": "un café", "alternatives": ["un bar"], "notes": "Nom masculin. Un bar italien est surtout un café. Pluriel : i bar (ne change pas)." },
+        { "id": "u03-una-farmacia", "term": "una farmacia", "translation": "une pharmacie", "notes": "Nom féminin : la farmacia, le farmacie." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Complète : ___ due bar qui. (Il y a deux cafés ici.)", "choices": ["C'è", "Ci sono", "Dov'è"], "answer": 1 },
+        { "type": "translate", "prompt": "Il y a une pharmacie ici.", "direction": "to-target", "answers": ["c'è una farmacia qui", "qui c'è una farmacia"] },
+        { "type": "translate", "prompt": "Ci sono tre bar.", "direction": "to-source", "answers": ["il y a trois bars", "il y a trois cafés", "il y a 3 bars", "il y a 3 cafés"] },
+        { "type": "listen", "text": "Dov'è il bagno?", "answers": ["Dov'è il bagno?", "Dove è il bagno?"] },
+        { "type": "translate", "prompt": "Où sont les toilettes ?", "direction": "to-target", "answers": ["dov'è il bagno?", "dove è il bagno?"] },
+        { "type": "multiple-choice", "prompt": "Que veut dire « non c'è » ?", "choices": ["il y a", "il n'y a pas", "où est"], "answer": 1 },
+        { "type": "translate", "prompt": "C'è un bar qui?", "direction": "to-source", "answers": ["il y a un café ici ?", "y a-t-il un café ici ?", "est-ce qu'il y a un café ici ?", "il y a un bar ici ?", "y a-t-il un bar ici ?", "est-ce qu'il y a un bar ici ?"] },
+        { "type": "listen", "text": "Qui non c'è una farmacia.", "answers": ["Qui non c'è una farmacia."] }
+      ]
+    }
+  ]
+}

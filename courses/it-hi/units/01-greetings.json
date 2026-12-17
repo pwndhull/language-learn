@@ -1,0 +1,79 @@
+{
+  "id": "01-greetings",
+  "title": "अभिवादन",
+  "description": "नमस्ते और अलविदा कहना, अपना परिचय देना और किसी का हालचाल पूछना सीखें।",
+  "lessons": [
+    {
+      "id": "hello-goodbye",
+      "title": "नमस्ते और अलविदा",
+      "intro": "इतालवी लोग दोस्तों और परिवार के साथ मिलते समय भी और जाते समय भी \"ciao\" कहते हैं। अनजान लोगों से दिन में \"buongiorno\" और देर दोपहर से \"buonasera\" कहें।",
+      "vocabulary": [
+        { "id": "ciao", "term": "ciao", "translation": "हाय", "alternatives": ["नमस्ते", "बाय", "अलविदा", "हेलो"], "notes": "अनौपचारिक। इसका मतलब मिलते समय \"हाय\" और जाते समय \"बाय\" दोनों है।" },
+        { "id": "buongiorno", "term": "buongiorno", "translation": "सुप्रभात", "alternatives": ["गुड मॉर्निंग", "नमस्ते", "शुभ दिन"], "notes": "औपचारिक अभिवादन, दोपहर के बीच तक इस्तेमाल होता है।" },
+        { "id": "buonasera", "term": "buonasera", "translation": "शुभ संध्या", "alternatives": ["गुड ईवनिंग", "नमस्ते"], "notes": "देर दोपहर से इस्तेमाल होने वाला औपचारिक अभिवादन।" },
+        { "id": "arrivederci", "term": "arrivederci", "translation": "अलविदा", "alternatives": ["फिर मिलेंगे", "बाय"] },
+        { "id": "a-presto", "term": "a presto", "translation": "जल्द मिलेंगे", "alternatives": ["जल्दी मिलते हैं", "फिर जल्द मिलेंगे"] },
+        { "id": "u01-buonanotte", "term": "buonanotte", "translation": "शुभ रात्रि", "alternatives": ["गुड नाइट"], "notes": "सोने जाते समय या देर रात विदा लेते समय कहा जाता है, मिलते समय नहीं।" },
+        { "id": "u01-salve", "term": "salve", "translation": "नमस्ते", "alternatives": ["हाय", "हेलो", "namaste"], "notes": "सामान्य अभिवादन। जब पक्का न हो कि औपचारिक रहना है या नहीं, तब यह सुरक्षित विकल्प है।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"अलविदा\" के लिए कौन-सा शब्द है?", "choices": ["buongiorno", "arrivederci", "buonasera"], "answer": 1 },
+        { "type": "translate", "prompt": "शुभ संध्या", "direction": "to-target", "answers": ["buonasera"] },
+        { "type": "translate", "prompt": "a presto", "direction": "to-source", "answers": ["जल्द मिलेंगे", "जल्दी मिलेंगे", "जल्दी मिलते हैं", "जल्द मिलते हैं", "फिर जल्द मिलेंगे"] },
+        { "type": "listen", "text": "ciao", "answers": ["ciao"] },
+        { "type": "multiple-choice", "prompt": "आप सुबह 10 बजे किसी दुकान में जाते हैं। आप क्या कहेंगे?", "choices": ["buonanotte", "buongiorno", "buonasera", "a presto"], "answer": 1 },
+        { "type": "translate", "prompt": "buonanotte", "direction": "to-source", "answers": ["शुभ रात्रि", "गुड नाइट"] },
+        { "type": "translate", "prompt": "अलविदा", "direction": "to-target", "answers": ["arrivederci", "ciao"] },
+        { "type": "listen", "text": "Buonasera, a presto!", "answers": ["Buonasera, a presto!"] }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": "अपना परिचय देना",
+      "intro": "अपना नाम बताने के लिए \"mi chiamo\" और फिर अपना नाम कहें। दोस्त से \"come ti chiami?\" पूछें (जैसे हिंदी में \"तुम\"), लेकिन किसी अनजान या बड़े व्यक्ति से \"come si chiama?\" पूछें, जो \"आप\" जैसा विनम्र रूप है।",
+      "vocabulary": [
+        { "id": "mi-chiamo", "term": "mi chiamo", "translation": "मेरा नाम है", "notes": "शब्दशः \"मैं खुद को बुलाता/बुलाती हूँ\"।" },
+        { "id": "come-ti-chiami", "term": "come ti chiami?", "translation": "तुम्हारा नाम क्या है?", "alternatives": ["तेरा नाम क्या है?", "आपका नाम क्या है?"], "notes": "अनौपचारिक (तुम वाला रूप)।" },
+        { "id": "piacere", "term": "piacere", "translation": "आपसे मिलकर खुशी हुई", "alternatives": ["तुमसे मिलकर खुशी हुई", "मिलकर खुशी हुई", "मिलकर अच्छा लगा"] },
+        { "id": "grazie", "term": "grazie", "translation": "धन्यवाद", "alternatives": ["शुक्रिया", "थैंक यू"] },
+        { "id": "u01-come-si-chiama", "term": "come si chiama?", "translation": "आपका नाम क्या है?", "alternatives": ["आपका शुभ नाम क्या है?", "आप का नाम क्या है?"], "notes": "औपचारिक (Lei रूप, हिंदी के \"आप\" जैसा)। अनजान बड़ों के साथ इस्तेमाल करें।" },
+        { "id": "u01-prego", "term": "prego", "translation": "कोई बात नहीं", "alternatives": ["आपका स्वागत है", "स्वागत है", "पहले आप", "आइए"], "notes": "grazie का आम जवाब। किसी को अंदर बुलाने या पहले जाने देने के लिए भी कहा जाता है।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"आपसे मिलकर खुशी हुई\" कैसे कहते हैं?", "choices": ["piacere", "grazie", "ciao"], "answer": 0 },
+        { "type": "translate", "prompt": "मेरा नाम लूका है", "direction": "to-target", "answers": ["mi chiamo Luca"] },
+        { "type": "translate", "prompt": "come ti chiami?", "direction": "to-source", "answers": ["तुम्हारा नाम क्या है?", "तेरा नाम क्या है?", "आपका नाम क्या है?"] },
+        { "type": "multiple-choice", "prompt": "आप अपने नए मैनेजर से मिलते हैं। उनका नाम विनम्रता से कैसे पूछेंगे?", "choices": ["come ti chiami?", "come si chiama?", "mi chiamo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "कोई आपसे \"grazie\" कहता है। आप क्या जवाब देंगे?", "choices": ["prego", "piacere", "buonasera"], "answer": 0 },
+        { "type": "translate", "prompt": "Piacere, mi chiamo Giulia.", "direction": "to-source", "answers": ["आपसे मिलकर खुशी हुई, मेरा नाम जूलिया है", "मिलकर खुशी हुई, मेरा नाम जूलिया है", "तुमसे मिलकर खुशी हुई, मेरा नाम जूलिया है", "मिलकर अच्छा लगा, मेरा नाम जूलिया है", "आपसे मिलकर खुशी हुई, मैं जूलिया हूँ", "मिलकर खुशी हुई, मैं जूलिया हूँ", "मिलकर अच्छा लगा, मैं जूलिया हूँ", "आपसे मिलकर खुशी हुई, मेरा नाम Giulia है", "मिलकर खुशी हुई, मेरा नाम Giulia है", "मिलकर खुशी हुई, मैं Giulia हूँ"] },
+        { "type": "translate", "prompt": "कोई बात नहीं (धन्यवाद के जवाब में)", "direction": "to-target", "answers": ["prego"] },
+        { "type": "listen", "text": "Mi chiamo Marco, piacere.", "answers": ["Mi chiamo Marco, piacere."] }
+      ]
+    },
+    {
+      "id": "how-are-you",
+      "title": "आप कैसे हैं?",
+      "intro": "दोस्त से \"come stai?\" (तुम कैसे हो?) और अनजान या बड़े व्यक्ति से \"come sta?\" (आप कैसे हैं?) पूछें। सवाल वापस पूछने के लिए दोस्त से \"e tu?\" और विनम्रता से \"e Lei?\" कहें। इसी तरह \"scusa\" अनौपचारिक है और \"scusi\" औपचारिक।",
+      "vocabulary": [
+        { "id": "u01-come-stai", "term": "come stai?", "translation": "तुम कैसे हो?", "alternatives": ["कैसे हो?", "तुम कैसी हो?", "आप कैसे हैं?"], "notes": "अनौपचारिक, दोस्त या परिवार के सदस्य से।" },
+        { "id": "u01-come-sta", "term": "come sta?", "translation": "आप कैसे हैं?", "alternatives": ["आप कैसी हैं?", "कैसे हैं?"], "notes": "औपचारिक (Lei रूप), अनजान या बड़े व्यक्ति से।" },
+        { "id": "u01-bene", "term": "bene", "translation": "अच्छा", "alternatives": ["ठीक", "बढ़िया", "अच्छी तरह"], "notes": "क्रिया-विशेषण। Bene, grazie = ठीक हूँ, धन्यवाद। Sto bene = मैं ठीक हूँ।" },
+        { "id": "u01-male", "term": "male", "translation": "बुरा", "alternatives": ["खराब", "ठीक नहीं", "बुरी तरह"], "notes": "क्रिया-विशेषण। Non c'è male = बुरा नहीं।" },
+        { "id": "u01-cosi-cosi", "term": "così così", "translation": "ठीक-ठाक", "alternatives": ["ठीक ठाक", "बस ऐसे ही", "ऐसा-वैसा"], "notes": "न अच्छा, न बुरा।" },
+        { "id": "u01-e-tu", "term": "e tu?", "translation": "और तुम?", "alternatives": ["और तुम कैसे हो?", "तुम्हारा क्या?"], "notes": "अनौपचारिक। औपचारिक: e Lei? (और आप?)" },
+        { "id": "u01-scusa", "term": "scusa", "translation": "माफ़ करना", "alternatives": ["सॉरी", "माफ़ कीजिए", "सुनो"], "notes": "अनौपचारिक। औपचारिक: scusi। माफ़ी माँगने या किसी का ध्यान खींचने के लिए।" },
+        { "id": "u01-per-favore", "term": "per favore", "translation": "कृपया", "alternatives": ["प्लीज़"], "notes": "अनुरोध के आखिर में या शुरू में आता है: un caffè, per favore।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "किसी अनजान व्यक्ति से विनम्रता से \"आप कैसे हैं?\" कैसे पूछेंगे?", "choices": ["come stai?", "come sta?", "come ti chiami?"], "answer": 1 },
+        { "type": "translate", "prompt": "तुम कैसे हो? (दोस्त से)", "direction": "to-target", "answers": ["come stai?", "tu come stai?"] },
+        { "type": "translate", "prompt": "Bene, grazie. E tu?", "direction": "to-source", "answers": ["ठीक हूँ, धन्यवाद। और तुम?", "ठीक हूँ, शुक्रिया। और तुम?", "अच्छा हूँ, धन्यवाद। और तुम?", "अच्छा हूँ, शुक्रिया। और तुम?", "अच्छी हूँ, धन्यवाद। और तुम?", "अच्छी हूँ, शुक्रिया। और तुम?", "मैं ठीक हूँ, धन्यवाद। और तुम?", "मैं ठीक हूँ, शुक्रिया। और तुम?", "मैं अच्छा हूँ, धन्यवाद। और तुम?", "मैं अच्छी हूँ, धन्यवाद। और तुम?", "ठीक, धन्यवाद। और तुम?", "बढ़िया, धन्यवाद। और तुम?"] },
+        { "type": "multiple-choice", "prompt": "\"Sto male\" में \"male\" का क्या मतलब है?", "choices": ["अच्छा", "ठीक-ठाक", "बुरा", "कृपया"], "answer": 2 },
+        { "type": "listen", "text": "Scusi, come sta?", "answers": ["Scusi, come sta?"] },
+        { "type": "translate", "prompt": "कृपया", "direction": "to-target", "answers": ["per favore", "per piacere", "per cortesia"] },
+        { "type": "translate", "prompt": "Scusa, come stai?", "direction": "to-source", "answers": ["माफ़ करना, तुम कैसे हो?", "सॉरी, तुम कैसे हो?", "सुनो, तुम कैसे हो?", "माफ़ करना, कैसे हो?", "माफ़ करना, तुम कैसी हो?", "सुनो, तुम कैसी हो?"] },
+        { "type": "translate", "prompt": "ठीक-ठाक, और आप? (औपचारिक)", "direction": "to-target", "answers": ["così così, e Lei?"] }
+      ]
+    }
+  ]
+}

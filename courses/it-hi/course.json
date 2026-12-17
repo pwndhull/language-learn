@@ -4,10 +4,22 @@
   "source": "hi",
   "name": "Italian",
   "nativeName": "Italiano",
-  "description": "Learn Italian from Hindi with short, real sentences translated by people.",
+  "description": "बिल्कुल शुरुआत से इतालवी बोलना सीखें: अभिवादन, गिनती, रोज़ के वाक्यांश और व्याकरण की बुनियादी बातें, फिर Tatoeba से असली वाक्य।",
   "level": "A1",
   "icon": "🇮🇹",
   "units": [
+    "01-greetings",
+    "02-numbers",
+    "03-essere-avere",
+    "04-articles",
+    "05-cafe",
+    "06-family",
+    "07-time",
+    "08-are-verbs",
+    "09-questions",
+    "10-colours",
+    "11-travel",
+    "12-irregular-verbs",
     "tatoeba-01"
   ],
   "credits": [

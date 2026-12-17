@@ -1,0 +1,80 @@
+{
+  "id": "09-questions",
+  "title": "Questions et itinéraires",
+  "description": "Demandez qui, quoi, où, quand, comment et pourquoi, et trouvez votre chemin en ville.",
+  "lessons": [
+    {
+      "id": "question-words",
+      "title": "Les mots interrogatifs",
+      "intro": "Les mots interrogatifs se placent en général au début de la question : Dove abiti? (Où habites-tu ?). À l'oral, une question fermée garde souvent l'ordre d'une affirmation ; seule la voix monte à la fin, comme dans « tu habites ici ? ». Perché veut dire à la fois « pourquoi » et « parce que ».",
+      "vocabulary": [
+        { "id": "u09-chi", "term": "chi", "translation": "qui", "alternatives": ["qui est-ce qui"], "notes": "Mot interrogatif. Chi è? = Qui est-ce ?" },
+        { "id": "u09-che-cosa", "term": "che cosa", "translation": "que", "alternatives": ["quoi", "qu'est-ce que"], "notes": "À l'oral, souvent réduit à cosa ou che." },
+        { "id": "u09-dove", "term": "dove", "translation": "où", "notes": "Devant è, il devient dov'è (où est)." },
+        { "id": "u09-quando", "term": "quando", "translation": "quand", "notes": "Mot interrogatif et conjonction." },
+        { "id": "u09-come", "term": "come", "translation": "comment", "alternatives": ["comme"], "notes": "Come stai? = Comment vas-tu ? Veut aussi dire comme." },
+        { "id": "u09-perche", "term": "perché", "translation": "pourquoi", "alternatives": ["parce que"], "notes": "Veut dire à la fois pourquoi et parce que. S'écrit avec é." },
+        { "id": "u09-quanto", "term": "quanto", "translation": "combien", "alternatives": ["combien de"], "notes": "S'accorde avec le nom : quanto, quanta, quanti, quante." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel mot veut dire « quand » ?", "choices": ["dove", "quando", "chi", "come"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "« Perché » veut dire « pourquoi », et aussi...", "choices": ["parce que", "où", "combien"], "answer": 0 },
+        { "type": "translate", "prompt": "Où est Marco ?", "direction": "to-target", "answers": ["dov'è Marco?", "dove è Marco?", "Marco dov'è?"] },
+        { "type": "translate", "prompt": "Chi è?", "direction": "to-source", "answers": ["qui est-ce ?", "c'est qui ?", "qui c'est ?", "qui est-il ?", "qui est-elle ?"] },
+        { "type": "translate", "prompt": "Comment vas-tu ?", "direction": "to-target", "answers": ["come stai?", "come sta?", "tu come stai?", "lei come sta?"] },
+        { "type": "translate", "prompt": "Perché studi l'italiano?", "direction": "to-source", "answers": ["pourquoi tu étudies l'italien ?", "pourquoi étudies-tu l'italien ?", "pourquoi est-ce que tu étudies l'italien ?", "pourquoi tu apprends l'italien ?", "pourquoi apprends-tu l'italien ?", "pourquoi est-ce que tu apprends l'italien ?"] },
+        { "type": "listen", "text": "Che cosa fai?", "answers": ["che cosa fai?"] },
+        { "type": "listen", "text": "Quando parte il treno?", "answers": ["quando parte il treno?"] }
+      ]
+    },
+    {
+      "id": "asking-the-way",
+      "title": "Demander son chemin",
+      "intro": "Dites « scusi » pour attirer poliment l'attention d'un inconnu ; avec des amis, dites « scusa ». « Dov'è » est la forme courte de « dove è » (où est). « Sempre dritto » veut dire tout droit ; on entend aussi « sempre diritto ».",
+      "vocabulary": [
+        { "id": "u09-scusi", "term": "scusi", "translation": "excusez-moi", "alternatives": ["pardon"], "notes": "Forme de politesse. Informel : scusa (excuse-moi)." },
+        { "id": "u09-dov-e", "term": "dov'è...?", "translation": "où est...?", "alternatives": ["où se trouve...?"], "notes": "Forme courte de dove è. Pluriel : dove sono...?" },
+        { "id": "u09-a-destra", "term": "a destra", "translation": "à droite", "alternatives": ["sur la droite", "vers la droite"] },
+        { "id": "u09-a-sinistra", "term": "a sinistra", "translation": "à gauche", "alternatives": ["sur la gauche", "vers la gauche"] },
+        { "id": "u09-sempre-dritto", "term": "sempre dritto", "translation": "tout droit", "alternatives": ["toujours tout droit"], "notes": "Aussi : sempre diritto." },
+        { "id": "u09-vicino", "term": "vicino", "translation": "près", "alternatives": ["proche", "tout près", "à côté"], "notes": "Vicino a = près de : vicino alla stazione." },
+        { "id": "u09-lontano", "term": "lontano", "translation": "loin", "alternatives": ["éloigné"], "notes": "È lontano? = C'est loin ?" },
+        { "id": "u09-giri-a-destra", "term": "giri a destra", "translation": "tournez à droite", "notes": "Forme de politesse de girare (tourner). À un ami : gira a destra (tourne à droite)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment dit-on « à gauche » ?", "choices": ["a destra", "a sinistra", "sempre dritto", "lontano"], "answer": 1 },
+        { "type": "translate", "prompt": "Excusez-moi, où est la gare ?", "direction": "to-target", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?", "scusa, dov'è la stazione?", "scusa, dove è la stazione?", "mi scusi, dov'è la stazione?", "mi scusi, dove è la stazione?"] },
+        { "type": "translate", "prompt": "È lontano?", "direction": "to-source", "answers": ["c'est loin ?", "est-ce que c'est loin ?", "est-ce loin ?", "c'est loin d'ici ?"] },
+        { "type": "translate", "prompt": "Sempre dritto, poi a destra.", "direction": "to-source", "answers": ["tout droit, puis à droite", "tout droit, ensuite à droite", "tout droit, puis sur la droite", "allez tout droit, puis à droite", "continuez tout droit, puis à droite", "tout droit, puis tournez à droite", "allez tout droit, puis tournez à droite"] },
+        { "type": "multiple-choice", "prompt": "Que veut dire « vicino » ?", "choices": ["loin", "près", "à gauche"], "answer": 1 },
+        { "type": "translate", "prompt": "C'est près de la gare.", "direction": "to-target", "answers": ["è vicino alla stazione"] },
+        { "type": "listen", "text": "Scusi, dov'è la stazione?", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?"] },
+        { "type": "listen", "text": "Giri a sinistra.", "answers": ["giri a sinistra"] }
+      ]
+    },
+    {
+      "id": "useful-questions",
+      "title": "Questions utiles",
+      "intro": "En français, on dit « il y a » dans tous les cas, mais l'italien fait la différence : « c'è » s'emploie avec un singulier et « ci sono » avec un pluriel. Dites-les avec une intonation montante et ils deviennent des questions : C'è un bar? (Il y a un café ?). « A che ora? » demande à quelle heure quelque chose a lieu.",
+      "vocabulary": [
+        { "id": "u09-c-e", "term": "c'è", "translation": "il y a", "alternatives": ["y a-t-il ?", "est-ce qu'il y a ?"], "notes": "Forme courte de ci è, suivie d'un singulier. Pluriel : ci sono." },
+        { "id": "u09-ci-sono", "term": "ci sono", "translation": "il y a", "alternatives": ["y a-t-il ?", "est-ce qu'il y a ?"], "notes": "Suivi d'un pluriel : ci sono due bagni." },
+        { "id": "u09-a-che-ora", "term": "a che ora?", "translation": "à quelle heure ?", "alternatives": ["quelle heure ?"] },
+        { "id": "u09-quanto-costa", "term": "quanto costa?", "translation": "combien ça coûte ?", "alternatives": ["ça coûte combien ?", "c'est combien ?", "combien est-ce que ça coûte ?"], "notes": "Pour plusieurs choses : quanto costano?" },
+        { "id": "u09-quanti-anni-hai", "term": "quanti anni hai?", "translation": "quel âge as-tu ?", "alternatives": ["tu as quel âge ?", "quel âge tu as ?"], "notes": "Littéralement : combien d'années as-tu ? Comme en français, on « a » son âge. Forme de politesse : quanti anni ha?" },
+        { "id": "u09-dove-sono-i-bagni", "term": "dove sono i bagni?", "translation": "où sont les toilettes ?", "alternatives": ["où sont les WC ?", "où se trouvent les toilettes ?"] },
+        { "id": "u09-che-cosa-vuol-dire", "term": "che cosa vuol dire?", "translation": "qu'est-ce que ça veut dire ?", "alternatives": ["ça veut dire quoi ?", "qu'est-ce que cela veut dire ?", "qu'est-ce que ça signifie ?"], "notes": "Aussi : cosa vuol dire?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment demande-t-on « Il y a une pharmacie près d'ici ? »", "choices": ["C'è una farmacia qui vicino?", "Ci sono una farmacia qui vicino?", "Dov'è una farmacia lontano?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Que veut dire « ci sono » ?", "choices": ["il y a (une seule chose)", "il y a (plusieurs choses)", "où sont"], "answer": 1 },
+        { "type": "translate", "prompt": "À quelle heure ouvre le musée ?", "direction": "to-target", "answers": ["a che ora apre il museo?", "il museo a che ora apre?"] },
+        { "type": "translate", "prompt": "Quanti anni hai?", "direction": "to-source", "answers": ["quel âge as-tu ?", "tu as quel âge ?", "quel âge tu as ?"] },
+        { "type": "translate", "prompt": "Ci sono due bagni.", "direction": "to-source", "answers": ["il y a deux toilettes", "il y a 2 toilettes", "il y a deux salles de bains", "il y a 2 salles de bains", "il y a deux salles de bain", "il y a 2 salles de bain"] },
+        { "type": "translate", "prompt": "Combien coûte le billet ?", "direction": "to-target", "answers": ["quanto costa il biglietto?", "il biglietto quanto costa?"] },
+        { "type": "listen", "text": "Quanto costa?", "answers": ["quanto costa?"] },
+        { "type": "listen", "text": "Che cosa vuol dire?", "answers": ["che cosa vuol dire?"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "10-colours",
+  "title": "रंग और चीज़ों का वर्णन",
+  "description": "रंगों के नाम लें, विशेषणों को संज्ञा से मिलाएँ, और रोज़ की चीज़ों का वर्णन करें।",
+  "lessons": [
+    {
+      "id": "colours",
+      "title": "रंग",
+      "intro": "इतालवी में रंग आमतौर पर संज्ञा के बाद आते हैं: una macchina rossa (एक लाल कार)। ज़्यादातर रंग संज्ञा से मेल खाने के लिए अपना अंत बदलते हैं, लेकिन blu, rosa और viola कभी नहीं बदलते, जैसे हिंदी में \"लाल\" नहीं बदलता: le borse blu (नीले बैग)।",
+      "vocabulary": [
+        { "id": "u10-rosso", "term": "rosso", "translation": "लाल", "notes": "विशेषण: rosso, rossa, rossi, rosse। हिंदी के \"लाल\" के विपरीत, यह बदलता है।" },
+        { "id": "u10-blu", "term": "blu", "translation": "नीला", "alternatives": ["नीली", "नीले", "गहरा नीला"], "notes": "अपरिवर्तनीय: कभी नहीं बदलता। हल्का नीला azzurro है।" },
+        { "id": "u10-verde", "term": "verde", "translation": "हरा", "alternatives": ["हरी", "हरे"], "notes": "-e पर ख़त्म: verde (एकवचन), verdi (बहुवचन)।" },
+        { "id": "u10-giallo", "term": "giallo", "translation": "पीला", "alternatives": ["पीली", "पीले"], "notes": "giallo, gialla, gialli, gialle।" },
+        { "id": "u10-bianco", "term": "bianco", "translation": "सफ़ेद", "notes": "बहुवचन: bianchi, bianche।" },
+        { "id": "u10-nero", "term": "nero", "translation": "काला", "alternatives": ["काली", "काले"], "notes": "nero, nera, neri, nere।" },
+        { "id": "u10-rosa", "term": "rosa", "translation": "गुलाबी", "notes": "अपरिवर्तनीय। संज्ञा la rosa का मतलब गुलाब है।" },
+        { "id": "u10-viola", "term": "viola", "translation": "बैंगनी", "alternatives": ["जामुनी"], "notes": "अपरिवर्तनीय।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "किस शब्द का मतलब \"पीला\" है?", "choices": ["verde", "giallo", "rosso", "bianco"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"नीले बैग\" के लिए कौन-सा सही है?", "choices": ["le borse blu", "le borse blue", "le borse blui"], "answer": 0 },
+        { "type": "translate", "prompt": "एक लाल कार", "direction": "to-target", "answers": ["una macchina rossa", "un'auto rossa", "un'automobile rossa"] },
+        { "type": "translate", "prompt": "il gatto nero", "direction": "to-source", "answers": ["काली बिल्ली", "काला बिल्ला", "वह काली बिल्ली", "वो काली बिल्ली"] },
+        { "type": "translate", "prompt": "सफ़ेद वाइन", "direction": "to-target", "answers": ["il vino bianco"] },
+        { "type": "translate", "prompt": "Ho due camicie rosa.", "direction": "to-source", "answers": ["मेरे पास दो गुलाबी कमीज़ें हैं", "मेरे पास 2 गुलाबी कमीज़ें हैं", "मेरे पास दो गुलाबी शर्ट हैं", "मेरे पास 2 गुलाबी शर्ट हैं", "मेरे पास दो गुलाबी शर्टें हैं", "मेरे पास दो गुलाबी कमीजें हैं"] },
+        { "type": "listen", "text": "La casa è gialla.", "answers": ["la casa è gialla"] },
+        { "type": "listen", "text": "Il mare è blu.", "answers": ["il mare è blu"] }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "विशेषण का मेल",
+      "intro": "विशेषण लिंग और वचन में संज्ञा से मेल खाते हैं, जैसे हिंदी में काला, काली, काले। -o पर ख़त्म होने वाले विशेषणों के चार रूप हैं: -o (पुल्लिंग एकवचन), -a (स्त्रीलिंग एकवचन), -i (पुल्लिंग बहुवचन) और -e (स्त्रीलिंग बहुवचन)। -e पर ख़त्म होने वाले विशेषणों के सिर्फ़ दो रूप हैं: एकवचन में -e और बहुवचन में -i। ध्यान दें: इतालवी संज्ञा का लिंग हिंदी से अलग हो सकता है।",
+      "vocabulary": [
+        { "id": "u10-il-libro", "term": "il libro", "translation": "किताब", "notes": "पुल्लिंग (हिंदी में किताब स्त्रीलिंग है)। बहुवचन: i libri।" },
+        { "id": "u10-la-penna", "term": "la penna", "translation": "कलम", "alternatives": ["पेन"], "notes": "स्त्रीलिंग। बहुवचन: le penne।" },
+        { "id": "u10-la-mela", "term": "la mela", "translation": "सेब", "notes": "स्त्रीलिंग (हिंदी में सेब पुल्लिंग है)। बहुवचन: le mele।" },
+        { "id": "u10-gli-occhi", "term": "gli occhi", "translation": "आँखें", "notes": "पुल्लिंग बहुवचन (हिंदी में आँख स्त्रीलिंग है)। एकवचन: l'occhio।" },
+        { "id": "u10-le-scarpe", "term": "le scarpe", "translation": "जूते", "notes": "स्त्रीलिंग बहुवचन (हिंदी में जूता पुल्लिंग है)। एकवचन: la scarpa।" },
+        { "id": "u10-la-macchina", "term": "la macchina", "translation": "कार", "alternatives": ["गाड़ी"], "notes": "स्त्रीलिंग। l'auto भी कहते हैं।" },
+        { "id": "u10-i-capelli", "term": "i capelli", "translation": "बाल", "alternatives": ["सिर के बाल"], "notes": "पुल्लिंग बहुवचन, हिंदी के \"बाल\" की तरह। Ho i capelli neri = मेरे बाल काले हैं।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "सही अंत चुनें: \"le scarpe ner_\" (काले जूते)", "choices": ["nero", "nera", "neri", "nere"], "answer": 3 },
+        { "type": "multiple-choice", "prompt": "सही अंत चुनें: \"i libri ross_\" (लाल किताबें)", "choices": ["rosso", "rossi", "rosse", "rossa"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"हरी आँखें\" कैसे कहते हैं?", "choices": ["occhi verdi", "occhi verde", "occhi verda"], "answer": 0 },
+        { "type": "translate", "prompt": "पीली कलमें", "direction": "to-target", "answers": ["le penne gialle"] },
+        { "type": "translate", "prompt": "मेरे बाल काले हैं।", "direction": "to-target", "answers": ["ho i capelli neri", "io ho i capelli neri"] },
+        { "type": "translate", "prompt": "Le mele sono verdi.", "direction": "to-source", "answers": ["सेब हरे हैं", "ये सेब हरे हैं", "वे सेब हरे हैं"] },
+        { "type": "listen", "text": "Lei ha gli occhi verdi.", "answers": ["lei ha gli occhi verdi"] },
+        { "type": "listen", "text": "I libri sono bianchi.", "answers": ["i libri sono bianchi"] }
+      ]
+    },
+    {
+      "id": "describing-things",
+      "title": "चीज़ों का वर्णन",
+      "intro": "ज़्यादातर विशेषण संज्ञा के बाद आते हैं (हिंदी में पहले आते हैं), लेकिन कुछ बहुत आम विशेषण, जैसे bello, buono, grande और piccolo, पहले भी आ सकते हैं: una bella giornata (एक सुहाना दिन)। \"बहुत\" कहने के लिए विशेषण से पहले molto लगाएँ: molto freddo (बहुत ठंडा)।",
+      "vocabulary": [
+        { "id": "u10-grande", "term": "grande", "translation": "बड़ा", "alternatives": ["बड़ी", "बड़े", "महान"], "notes": "-e पर ख़त्म: grande, grandi।" },
+        { "id": "u10-piccolo", "term": "piccolo", "translation": "छोटा", "alternatives": ["छोटी", "छोटे", "नन्हा"], "notes": "piccolo, piccola, piccoli, piccole।" },
+        { "id": "u10-nuovo", "term": "nuovo", "translation": "नया", "alternatives": ["नई", "नए"], "notes": "nuovo, nuova, nuovi, nuove।" },
+        { "id": "u10-vecchio", "term": "vecchio", "translation": "पुराना", "alternatives": ["बूढ़ा", "पुरानी", "बूढ़ी"], "notes": "चीज़ों (पुराना) और लोगों (बूढ़ा) दोनों के लिए। बहुवचन: vecchi, vecchie।" },
+        { "id": "u10-bello", "term": "bello", "translation": "सुंदर", "alternatives": ["ख़ूबसूरत", "अच्छा", "प्यारा", "सुहाना"], "notes": "संज्ञा से पहले आने पर यह article की तरह बदलता है: un bel libro।" },
+        { "id": "u10-buono", "term": "buono", "translation": "अच्छा", "alternatives": ["स्वादिष्ट"], "notes": "पुल्लिंग संज्ञा से पहले अक्सर buon: buon viaggio (शुभ यात्रा)।" },
+        { "id": "u10-caldo", "term": "caldo", "translation": "गर्म", "alternatives": ["गरम", "गुनगुना"], "notes": "Fa caldo = गर्मी है (मौसम)।" },
+        { "id": "u10-freddo", "term": "freddo", "translation": "ठंडा", "notes": "Fa freddo = ठंड है (मौसम)।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"nuovo\" का उल्टा क्या है?", "choices": ["vecchio", "piccolo", "caldo", "bello"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "पूरा करें: \"Le case sono ___.\" (घर छोटे हैं।)", "choices": ["piccoli", "piccole", "piccola"], "answer": 1 },
+        { "type": "translate", "prompt": "एक बड़ा घर", "direction": "to-target", "answers": ["una casa grande", "una grande casa"] },
+        { "type": "translate", "prompt": "कॉफ़ी गर्म है।", "direction": "to-target", "answers": ["il caffè è caldo"] },
+        { "type": "translate", "prompt": "Fa freddo oggi.", "direction": "to-source", "answers": ["आज ठंड है", "आज ठंड हो रही है", "आज ठंड पड़ रही है", "आज सर्दी है"] },
+        { "type": "translate", "prompt": "Questa pizza è molto buona.", "direction": "to-source", "answers": ["यह पिज़्ज़ा बहुत अच्छा है", "यह पिज़्ज़ा बहुत स्वादिष्ट है", "ये पिज़्ज़ा बहुत अच्छा है", "ये पिज़्ज़ा बहुत स्वादिष्ट है", "यह पिज्जा बहुत अच्छा है", "यह पिज्जा बहुत स्वादिष्ट है"] },
+        { "type": "listen", "text": "Che bella giornata!", "answers": ["che bella giornata"] },
+        { "type": "listen", "text": "Il mio telefono è nuovo.", "answers": ["il mio telefono è nuovo"] }
+      ]
+    }
+  ]
+}

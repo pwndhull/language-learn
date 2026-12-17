@@ -47,7 +47,7 @@ export function SpeakButton({
       onClick={onClick}
       aria-label={label ?? `Listen: ${text}`}
       aria-pressed={on}
-      title={on ? "Stop" : "Listen"}
+      title={label ?? text}
     >
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
         <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" />

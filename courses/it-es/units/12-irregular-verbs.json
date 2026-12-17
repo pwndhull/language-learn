@@ -1,0 +1,105 @@
+{
+  "id": "12-irregular-verbs",
+  "title": "Verbos irregulares clave",
+  "description": "Usa andare, fare, volere, potere y dovere en presente.",
+  "lessons": [
+    {
+      "id": "andare",
+      "title": "Andare: ir",
+      "intro": "Andare (ir) es irregular: vado, vai, va, andiamo, andate, vanno. Usa a con ciudades (vado a Roma) e in con países y muchos lugares (vado in Italia, vado in banca). Igual que en español, los italianos suelen omitir io, tu, etc., porque la terminación del verbo ya indica quién.",
+      "vocabulary": [
+        { "id": "u12-andare", "term": "andare", "translation": "ir", "notes": "Verbo irregular." },
+        { "id": "u12-vado", "term": "vado", "translation": "voy", "alternatives": ["yo voy", "estoy yendo"], "notes": "io vado" },
+        { "id": "u12-vai", "term": "vai", "translation": "vas", "alternatives": ["tú vas", "vos vas", "estás yendo"], "notes": "tu vai (tú, informal)" },
+        { "id": "u12-va", "term": "va", "translation": "va", "alternatives": ["él va", "ella va", "usted va"], "notes": "lui, lei va; también el formal Lei va (usted va)." },
+        { "id": "u12-andiamo", "term": "andiamo", "translation": "vamos", "alternatives": ["nosotros vamos", "vámonos", "estamos yendo"], "notes": "noi andiamo. Andiamo! = ¡Vamos!" },
+        { "id": "u12-andate", "term": "andate", "translation": "vais", "alternatives": ["vosotros vais", "ustedes van", "estáis yendo"], "notes": "voi andate (vosotros / ustedes)" },
+        { "id": "u12-vanno", "term": "vanno", "translation": "van", "alternatives": ["ellos van", "ellas van", "están yendo"], "notes": "loro vanno" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué forma significa \"voy\"?", "choices": ["vado", "vai", "va", "vanno"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Completa: \"Marco ___ in banca.\" (Marco va al banco.)", "choices": ["vado", "va", "andiamo"], "answer": 1 },
+        { "type": "translate", "prompt": "Voy a Roma.", "direction": "to-target", "answers": ["vado a Roma", "io vado a Roma"] },
+        { "type": "translate", "prompt": "Vamos a Italia.", "direction": "to-target", "answers": ["andiamo in Italia", "noi andiamo in Italia"] },
+        { "type": "translate", "prompt": "Dove vai?", "direction": "to-source", "answers": ["¿adónde vas?", "¿a dónde vas?", "¿dónde vas?", "¿adónde vas tú?", "¿a dónde vas tú?"] },
+        { "type": "translate", "prompt": "Vanno al cinema stasera.", "direction": "to-source", "answers": ["van al cine esta noche", "esta noche van al cine", "van al cine esta tarde", "ellos van al cine esta noche", "ellas van al cine esta noche", "se van al cine esta noche"] },
+        { "type": "listen", "text": "Andiamo!", "answers": ["andiamo"] },
+        { "type": "listen", "text": "Domani vado a Milano in treno.", "answers": ["domani vado a Milano in treno"] }
+      ]
+    },
+    {
+      "id": "fare",
+      "title": "Fare: hacer",
+      "intro": "Fare significa \"hacer\": faccio, fai, fa, facciamo, fate, fanno. Aparece en muchas expresiones cotidianas: fare colazione (desayunar), fare la spesa (hacer la compra) y fa caldo (hace calor).",
+      "vocabulary": [
+        { "id": "u12-fare", "term": "fare", "translation": "hacer", "alternatives": ["realizar"], "notes": "Verbo irregular." },
+        { "id": "u12-faccio", "term": "faccio", "translation": "hago", "alternatives": ["yo hago", "estoy haciendo"], "notes": "io faccio" },
+        { "id": "u12-fai", "term": "fai", "translation": "haces", "alternatives": ["tú haces", "vos hacés", "estás haciendo"], "notes": "tu fai" },
+        { "id": "u12-fa", "term": "fa", "translation": "hace", "alternatives": ["él hace", "ella hace", "usted hace"], "notes": "lui, lei fa. Fa freddo = hace frío." },
+        { "id": "u12-facciamo", "term": "facciamo", "translation": "hacemos", "alternatives": ["nosotros hacemos", "hagamos"], "notes": "noi facciamo" },
+        { "id": "u12-fanno", "term": "fanno", "translation": "hacen", "alternatives": ["ellos hacen", "ellas hacen"], "notes": "loro fanno. Vosotros: voi fate." },
+        { "id": "u12-faccio-colazione", "term": "faccio colazione", "translation": "desayuno", "alternatives": ["yo desayuno", "estoy desayunando", "tomo el desayuno"], "notes": "Fare colazione = desayunar." },
+        { "id": "u12-fare-la-spesa", "term": "fare la spesa", "translation": "hacer la compra", "alternatives": ["hacer las compras", "hacer el mercado", "hacer el súper", "ir al súper", "comprar comida"], "notes": "Para comprar ropa y demás: fare shopping." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"faccio colazione\"?", "choices": ["desayuno", "hago café", "voy a la cafetería"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Completa: \"Loro ___ una pausa.\" (Ellos hacen una pausa.)", "choices": ["fa", "fanno", "fate", "facciamo"], "answer": 1 },
+        { "type": "translate", "prompt": "¿Qué haces?", "direction": "to-target", "answers": ["che cosa fai?", "cosa fai?", "che fai?", "che cosa stai facendo?", "cosa stai facendo?"] },
+        { "type": "translate", "prompt": "Hacemos la compra los sábados.", "direction": "to-target", "answers": ["facciamo la spesa il sabato", "noi facciamo la spesa il sabato", "il sabato facciamo la spesa"] },
+        { "type": "translate", "prompt": "Fa caldo.", "direction": "to-source", "answers": ["hace calor"] },
+        { "type": "translate", "prompt": "Che lavoro fai?", "direction": "to-source", "answers": ["¿en qué trabajas?", "¿qué trabajo haces?", "¿a qué te dedicas?", "¿de qué trabajas?", "¿cuál es tu trabajo?", "¿en qué trabajás?"] },
+        { "type": "listen", "text": "Faccio colazione al bar.", "answers": ["faccio colazione al bar"] },
+        { "type": "listen", "text": "Che tempo fa?", "answers": ["che tempo fa?"] }
+      ]
+    },
+    {
+      "id": "volere",
+      "title": "Volere: querer",
+      "intro": "Volere significa \"querer\": voglio, vuoi, vuole, vogliamo, volete, vogliono. \"Voglio\" puede sonar brusco al pedir algo, así que en tiendas y cafeterías di \"vorrei\" (quisiera, me gustaría).",
+      "vocabulary": [
+        { "id": "u12-volere", "term": "volere", "translation": "querer", "notes": "Verbo irregular." },
+        { "id": "u12-voglio", "term": "voglio", "translation": "quiero", "alternatives": ["yo quiero"], "notes": "io voglio" },
+        { "id": "u12-vuoi", "term": "vuoi", "translation": "quieres", "alternatives": ["tú quieres", "¿quieres?", "querés", "vos querés"], "notes": "tu vuoi. Vuoi un caffè? = ¿Quieres un café?" },
+        { "id": "u12-vuole", "term": "vuole", "translation": "quiere", "alternatives": ["él quiere", "ella quiere", "usted quiere"], "notes": "lui, lei vuole; también el formal Lei vuole (usted quiere)." },
+        { "id": "u12-vogliamo", "term": "vogliamo", "translation": "queremos", "alternatives": ["nosotros queremos"], "notes": "noi vogliamo" },
+        { "id": "u12-vogliono", "term": "vogliono", "translation": "quieren", "alternatives": ["ellos quieren", "ellas quieren"], "notes": "loro vogliono. Vosotros: voi volete." },
+        { "id": "u12-vorrei", "term": "vorrei", "translation": "quisiera", "alternatives": ["querría", "me gustaría"], "notes": "Forma cortés (condicional). Úsala en tiendas y cafeterías." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es la forma más cortés de pedir un café?", "choices": ["voglio un caffè", "vorrei un caffè", "vuoi un caffè"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Completa: \"I bambini ___ giocare.\" (Los niños quieren jugar.)", "choices": ["vuole", "vogliono", "voglio"], "answer": 1 },
+        { "type": "translate", "prompt": "Quisiera un café, por favor.", "direction": "to-target", "answers": ["vorrei un caffè, per favore", "vorrei un caffè, per piacere", "io vorrei un caffè, per favore"] },
+        { "type": "translate", "prompt": "¿Quieres un helado?", "direction": "to-target", "answers": ["vuoi un gelato?", "tu vuoi un gelato?", "vuole un gelato?"] },
+        { "type": "translate", "prompt": "Vogliamo andare al mare.", "direction": "to-source", "answers": ["queremos ir al mar", "queremos ir a la playa", "queremos ir a la costa"] },
+        { "type": "translate", "prompt": "Che cosa vuoi?", "direction": "to-source", "answers": ["¿qué quieres?", "¿qué querés?", "¿qué te gustaría?", "¿tú qué quieres?"] },
+        { "type": "listen", "text": "Vorrei due biglietti.", "answers": ["vorrei due biglietti", "vorrei 2 biglietti"] },
+        { "type": "listen", "text": "Voglio imparare l'italiano.", "answers": ["voglio imparare l'italiano"] }
+      ]
+    },
+    {
+      "id": "potere-dovere",
+      "title": "Potere y dovere: poder y deber",
+      "intro": "Potere (poder) y dovere (deber, tener que) van seguidos de un verbo en infinitivo, como en español: posso entrare? (¿puedo entrar?), devo andare (tengo que irme). Potere: posso, puoi, può, possiamo, potete, possono. Dovere: devo, devi, deve, dobbiamo, dovete, devono.",
+      "vocabulary": [
+        { "id": "u12-potere", "term": "potere", "translation": "poder", "alternatives": ["ser capaz de"], "notes": "Irregular: posso, puoi, può, possiamo, potete, possono." },
+        { "id": "u12-posso", "term": "posso", "translation": "puedo", "alternatives": ["yo puedo", "¿puedo?"], "notes": "Posso entrare? = ¿Puedo entrar? / ¿Se puede?" },
+        { "id": "u12-puoi", "term": "puoi", "translation": "puedes", "alternatives": ["tú puedes", "¿puedes?", "podés", "vos podés"], "notes": "tu puoi. Formal: Lei può." },
+        { "id": "u12-puo", "term": "può", "translation": "puede", "alternatives": ["él puede", "ella puede", "usted puede"], "notes": "Se escribe con ò. También es el formal (usted)." },
+        { "id": "u12-dovere", "term": "dovere", "translation": "deber", "alternatives": ["tener que"], "notes": "Irregular: devo, devi, deve, dobbiamo, dovete, devono. También significa deber dinero." },
+        { "id": "u12-devo", "term": "devo", "translation": "debo", "alternatives": ["tengo que", "yo debo", "necesito"], "notes": "io devo" },
+        { "id": "u12-deve", "term": "deve", "translation": "debe", "alternatives": ["tiene que", "él debe", "ella debe", "usted debe"], "notes": "lui, lei deve; también el formal Lei deve." },
+        { "id": "u12-dobbiamo", "term": "dobbiamo", "translation": "debemos", "alternatives": ["tenemos que", "necesitamos"], "notes": "noi dobbiamo" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué significa \"Posso entrare?\"?", "choices": ["¿Puedo entrar?", "Tengo que entrar.", "¿Quieres entrar?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Completa: \"Noi ___ studiare.\" (Tenemos que estudiar.)", "choices": ["devo", "dobbiamo", "devono"], "answer": 1 },
+        { "type": "translate", "prompt": "Tengo que irme.", "direction": "to-target", "answers": ["devo andare", "io devo andare", "devo andare via"] },
+        { "type": "translate", "prompt": "¿Puedes ayudarme?", "direction": "to-target", "answers": ["puoi aiutarmi?", "mi puoi aiutare?", "tu puoi aiutarmi?", "può aiutarmi?", "mi può aiutare?"] },
+        { "type": "translate", "prompt": "Dobbiamo partire domani.", "direction": "to-source", "answers": ["tenemos que irnos mañana", "tenemos que salir mañana", "tenemos que partir mañana", "debemos irnos mañana", "debemos salir mañana", "debemos partir mañana", "mañana tenemos que irnos", "mañana tenemos que salir"] },
+        { "type": "translate", "prompt": "Non posso venire stasera.", "direction": "to-source", "answers": ["no puedo venir esta noche", "no puedo ir esta noche", "esta noche no puedo venir", "esta noche no puedo ir", "no puedo venir esta tarde", "no puedo ir esta tarde"] },
+        { "type": "listen", "text": "Posso pagare con la carta?", "answers": ["posso pagare con la carta?"] },
+        { "type": "listen", "text": "Devo andare.", "answers": ["devo andare"] }
+      ]
+    }
+  ]
+}

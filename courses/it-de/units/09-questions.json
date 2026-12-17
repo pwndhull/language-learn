@@ -1,0 +1,80 @@
+{
+  "id": "09-questions",
+  "title": "Fragen und Wegbeschreibungen",
+  "description": "Frage nach wer, was, wo, wann, wie und warum und finde dich in der Stadt zurecht.",
+  "lessons": [
+    {
+      "id": "question-words",
+      "title": "Fragewörter",
+      "intro": "Fragewörter stehen meist am Anfang der Frage: Dove abiti? (Wo wohnst du?). In der gesprochenen Sprache hat eine Ja/Nein-Frage oft dieselbe Wortstellung wie ein Aussagesatz; nur die Stimme geht am Ende nach oben. Perché bedeutet sowohl „warum“ als auch „weil“.",
+      "vocabulary": [
+        { "id": "u09-chi", "term": "chi", "translation": "wer", "alternatives": ["wen", "wem"], "notes": "Fragewort. Chi è? = Wer ist da?" },
+        { "id": "u09-che-cosa", "term": "che cosa", "translation": "was", "notes": "Im Alltag oft verkürzt zu cosa oder che." },
+        { "id": "u09-dove", "term": "dove", "translation": "wo", "alternatives": ["wohin"], "notes": "Vor è wird es zu dov'è (wo ist)." },
+        { "id": "u09-quando", "term": "quando", "translation": "wann", "alternatives": ["wenn", "als"], "notes": "Fragewort und Konjunktion." },
+        { "id": "u09-come", "term": "come", "translation": "wie", "alternatives": ["so wie"], "notes": "Come stai? = Wie geht's dir? Auch „wie“ beim Vergleich: come te (wie du)." },
+        { "id": "u09-perche", "term": "perché", "translation": "warum", "alternatives": ["weil", "wieso", "weshalb"], "notes": "Bedeutet sowohl warum als auch weil. Geschrieben mit é." },
+        { "id": "u09-quanto", "term": "quanto", "translation": "wie viel", "alternatives": ["wie viele", "wieviel"], "notes": "Richtet sich nach dem Nomen: quanto, quanta, quanti, quante." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Welches Wort bedeutet „wann“?", "choices": ["dove", "quando", "chi", "come"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "„Perché“ bedeutet „warum“ und außerdem ...", "choices": ["weil", "wo", "wie viel"], "answer": 0 },
+        { "type": "translate", "prompt": "Wo ist Marco?", "direction": "to-target", "answers": ["dov'è Marco?", "dove è Marco?", "Marco dov'è?"] },
+        { "type": "translate", "prompt": "Chi è?", "direction": "to-source", "answers": ["wer ist das?", "wer ist da?", "wer ist es?", "wer ist er?", "wer ist sie?"] },
+        { "type": "translate", "prompt": "Wie geht's?", "direction": "to-target", "answers": ["come stai?", "come sta?", "tu come stai?", "lei come sta?"] },
+        { "type": "translate", "prompt": "Perché studi l'italiano?", "direction": "to-source", "answers": ["warum lernst du Italienisch?", "warum studierst du Italienisch?", "wieso lernst du Italienisch?", "weshalb lernst du Italienisch?"] },
+        { "type": "listen", "text": "Che cosa fai?", "answers": ["che cosa fai?"] },
+        { "type": "listen", "text": "Quando parte il treno?", "answers": ["quando parte il treno?"] }
+      ]
+    },
+    {
+      "id": "asking-the-way",
+      "title": "Nach dem Weg fragen",
+      "intro": "Mit „scusi“ sprichst du Fremde höflich an (Sie); unter Freunden sagt man „scusa“ (du). „Dov'è“ ist die Kurzform von „dove è“ (wo ist). „Sempre dritto“ heißt geradeaus; man hört auch „sempre diritto“.",
+      "vocabulary": [
+        { "id": "u09-scusi", "term": "scusi", "translation": "Entschuldigung", "alternatives": ["entschuldigen Sie", "Verzeihung"], "notes": "Formell. Informell: scusa." },
+        { "id": "u09-dov-e", "term": "dov'è...?", "translation": "wo ist ...?", "alternatives": ["wo befindet sich ...?"], "notes": "Kurzform von dove è. Plural: dove sono...?" },
+        { "id": "u09-a-destra", "term": "a destra", "translation": "rechts", "alternatives": ["nach rechts", "auf der rechten Seite"] },
+        { "id": "u09-a-sinistra", "term": "a sinistra", "translation": "links", "alternatives": ["nach links", "auf der linken Seite"] },
+        { "id": "u09-sempre-dritto", "term": "sempre dritto", "translation": "geradeaus", "alternatives": ["immer geradeaus"], "notes": "Auch: sempre diritto." },
+        { "id": "u09-vicino", "term": "vicino", "translation": "nah", "alternatives": ["in der Nähe", "nahe"], "notes": "Vicino a = in der Nähe von: vicino alla stazione." },
+        { "id": "u09-lontano", "term": "lontano", "translation": "weit", "alternatives": ["weit weg", "weit entfernt"], "notes": "È lontano? = Ist es weit?" },
+        { "id": "u09-giri-a-destra", "term": "giri a destra", "translation": "biegen Sie rechts ab", "alternatives": ["rechts abbiegen", "gehen Sie nach rechts"], "notes": "Höflichkeitsform von girare (abbiegen). Zu Freunden: gira a destra (bieg rechts ab)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wie sagt man „links“?", "choices": ["a destra", "a sinistra", "sempre dritto", "lontano"], "answer": 1 },
+        { "type": "translate", "prompt": "Entschuldigung, wo ist der Bahnhof?", "direction": "to-target", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?", "scusa, dov'è la stazione?", "scusa, dove è la stazione?", "mi scusi, dov'è la stazione?", "mi scusi, dove è la stazione?"] },
+        { "type": "translate", "prompt": "È lontano?", "direction": "to-source", "answers": ["ist es weit?", "ist es weit weg?", "ist das weit?", "ist das weit weg?"] },
+        { "type": "translate", "prompt": "Sempre dritto, poi a destra.", "direction": "to-source", "answers": ["geradeaus, dann rechts", "immer geradeaus, dann rechts", "geradeaus, dann nach rechts", "immer geradeaus, dann nach rechts", "gehen Sie geradeaus, dann rechts", "gehen Sie geradeaus, dann nach rechts"] },
+        { "type": "multiple-choice", "prompt": "Was bedeutet „vicino“?", "choices": ["weit", "nah", "links"], "answer": 1 },
+        { "type": "translate", "prompt": "Es ist in der Nähe des Bahnhofs.", "direction": "to-target", "answers": ["è vicino alla stazione"] },
+        { "type": "listen", "text": "Scusi, dov'è la stazione?", "answers": ["scusi, dov'è la stazione?", "scusi, dove è la stazione?"] },
+        { "type": "listen", "text": "Giri a sinistra.", "answers": ["giri a sinistra"] }
+      ]
+    },
+    {
+      "id": "useful-questions",
+      "title": "Nützliche Fragen",
+      "intro": "„C'è“ und „ci sono“ heißen beide „es gibt“: c'è steht vor einem Ding (Singular), ci sono vor mehreren (Plural). Mit steigender Stimme werden sie zu Fragen: C'è un bar? (Gibt es hier ein Café?). „A che ora?“ fragt, um wie viel Uhr etwas passiert.",
+      "vocabulary": [
+        { "id": "u09-c-e", "term": "c'è", "translation": "es gibt", "alternatives": ["da ist", "gibt es?"], "notes": "Vor einem Nomen im Singular. Kurzform von ci è. Plural: ci sono." },
+        { "id": "u09-ci-sono", "term": "ci sono", "translation": "es gibt", "alternatives": ["da sind", "gibt es?"], "notes": "Vor einem Nomen im Plural: ci sono due bagni." },
+        { "id": "u09-a-che-ora", "term": "a che ora?", "translation": "um wie viel Uhr?", "alternatives": ["um wieviel Uhr?", "wann?"] },
+        { "id": "u09-quanto-costa", "term": "quanto costa?", "translation": "wie viel kostet das?", "alternatives": ["was kostet das?", "wieviel kostet das?", "wie viel kostet es?"], "notes": "Für mehrere Dinge: quanto costano?" },
+        { "id": "u09-quanti-anni-hai", "term": "quanti anni hai?", "translation": "wie alt bist du?", "notes": "Wörtlich: wie viele Jahre hast du? Formell: quanti anni ha?" },
+        { "id": "u09-dove-sono-i-bagni", "term": "dove sono i bagni?", "translation": "wo sind die Toiletten?", "alternatives": ["wo ist die Toilette?", "wo ist das WC?", "wo ist das Klo?"] },
+        { "id": "u09-che-cosa-vuol-dire", "term": "che cosa vuol dire?", "translation": "was bedeutet das?", "alternatives": ["was heißt das?"], "notes": "Auch: cosa vuol dire?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wie fragt man: „Gibt es hier in der Nähe eine Apotheke?“", "choices": ["C'è una farmacia qui vicino?", "Ci sono una farmacia qui vicino?", "Dov'è una farmacia lontano?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Was bedeutet „ci sono“?", "choices": ["es gibt (ein Ding)", "es gibt (mehrere Dinge)", "wo sind"], "answer": 1 },
+        { "type": "translate", "prompt": "Um wie viel Uhr öffnet das Museum?", "direction": "to-target", "answers": ["a che ora apre il museo?", "il museo a che ora apre?"] },
+        { "type": "translate", "prompt": "Quanti anni hai?", "direction": "to-source", "answers": ["wie alt bist du?"] },
+        { "type": "translate", "prompt": "Ci sono due bagni.", "direction": "to-source", "answers": ["es gibt zwei Toiletten", "es gibt 2 Toiletten", "es gibt zwei Badezimmer", "es gibt 2 Badezimmer", "es gibt zwei Bäder", "es gibt 2 Bäder"] },
+        { "type": "translate", "prompt": "Wie viel kostet die Fahrkarte?", "direction": "to-target", "answers": ["quanto costa il biglietto?", "il biglietto quanto costa?"] },
+        { "type": "listen", "text": "Quanto costa?", "answers": ["quanto costa?"] },
+        { "type": "listen", "text": "Che cosa vuol dire?", "answers": ["che cosa vuol dire?"] }
+      ]
+    }
+  ]
+}

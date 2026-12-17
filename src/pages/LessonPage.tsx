@@ -1,25 +1,27 @@
 import { useEffect, useRef, useState } from "react";
 import type { Course, Lesson, Unit } from "../course/types";
-import { languageInfo } from "../course/languages";
 import { href } from "../router";
-import { useStoredState } from "../preferences";
+import { languageName, useT } from "../i18n";
+import { useSpeechRate } from "../preferences";
 import { SpeakButton } from "../components/SpeakButton";
 import { speak, speechSupported, stopSpeaking, voiceStatus, type VoiceStatus } from "../speech";
+import { lessonAfter, lessonKey, useProgress } from "../learn/progress";
+import { buildPractice, seededRng } from "../learn/session";
+import { Stars } from "../components/Stats";
 import { Credits } from "./Credits";
 
-const SLOW_RATE = 0.7;
-
-/**
- * Step 1 shows a lesson's content, with tap-to-listen pronunciation. Interactive
- * exercises and spaced repetition review are added in step 2 (the core learning loop).
- */
+/** A lesson's words with tap-to-listen pronunciation, and the way into practice. */
 export function LessonPage({ course, unit, lesson }: { course: Course; unit: Unit; lesson: Lesson }) {
-  const [slow, setSlow] = useStoredState("speech-slow", "0");
-  const rate = slow === "1" ? SLOW_RATE : 1;
+  const t = useT();
+  const progress = useProgress();
+  const [rate, slow, setSlow] = useSpeechRate();
   const [status, setStatus] = useState<VoiceStatus>("checking");
   const [playingIndex, setPlayingIndex] = useState<number | null>(null);
   const playRun = useRef(0);
-  const languageName = languageInfo(course.target).name;
+  const target = languageName(course.target, t.lang);
+  const record = progress.courses[course.id]?.lessons[lessonKey(unit.id, lesson.id)];
+  const after = lessonAfter(course, unit.id, lesson.id);
+  const questionCount = buildPractice(lesson, course, seededRng(1)).length;
 
   useEffect(() => {
     let live = true;
@@ -64,64 +66,79 @@ export function LessonPage({ course, unit, lesson }: { course: Course; unit: Uni
     if (playRun.current === run) setPlayingIndex(null);
   };
 
+  const practiceLink = (
+    <a className="button big" href={href.practice(course.id, unit.id, lesson.id)}>
+      {record ? t("lesson.practiceAgain") : t("lesson.practice")}
+    </a>
+  );
+
   return (
     <>
-      <a className="back" href={href.course(course.id)}>← {course.name}: {unit.title}</a>
+      <a className="back" href={href.course(course.id)}>← {unit.title}</a>
       <h1>{lesson.title}</h1>
+      {record && (
+        <p className="muted">
+          <Stars n={record.stars} label={t("course.stars", { n: record.stars })} /> {t("lesson.best", { pct: record.best })}
+        </p>
+      )}
       {lesson.intro && <p className="intro">{lesson.intro}</p>}
-      <h2>New words</h2>
+      <div className="practice-cta card">
+        {practiceLink}
+        <span className="muted">{t("lesson.practiceInfo", { n: questionCount, m: Math.max(1, Math.round(questionCount / 4)) })}</span>
+      </div>
+      <h2>{t("lesson.newWords")}</h2>
       {speechSupported() && lesson.vocabulary.length > 0 && (
         <div className="listen-bar">
           <button type="button" className="button" onClick={playAll} aria-pressed={playingIndex !== null}>
-            {playingIndex !== null ? "■ Stop" : "▶ Play all"}
+            {playingIndex !== null ? t("lesson.stop") : t("lesson.playAll")}
           </button>
           <label className="slow-toggle">
-            <input type="checkbox" checked={slow === "1"} onChange={(e) => setSlow(e.target.checked ? "1" : "0")} />
-            Slow
+            <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
+            {t("lesson.slow")}
           </label>
-          <span className="muted">Tap 🔊 to hear each one.</span>
+          <span className="muted">{t("lesson.tapToHear")}</span>
         </div>
       )}
-      <VoiceHelp status={status} languageName={languageName} />
-      <table className="vocab">
-        <thead>
-          <tr>
-            <th scope="col">{course.name}</th>
-            <th scope="col">Meaning</th>
-            <th scope="col">Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          {lesson.vocabulary.map((v, i) => (
-            <tr key={v.id} className={playingIndex === i ? "playing" : undefined}>
-              <td lang={course.target}>
-                <span className="term">
-                  <SpeakButton
-                    text={v.term}
-                    lang={course.target}
-                    rate={rate}
-                    label={`Listen: ${v.term}`}
-                    active={playingIndex === i}
-                  />
-                  <strong>{v.term}</strong>
-                </span>
-              </td>
-              <td lang={course.source}>{v.translation}</td>
-              <td className="muted">
-                {v.notes}
-                {v.attribution && (
-                  <small className="attribution">
-                    {v.sourceUrl ? <a href={v.sourceUrl} target="_blank" rel="noreferrer">{v.attribution}</a> : v.attribution}
-                  </small>
-                )}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <div className="card coming-soon">
-        <strong>Practice is coming soon.</strong> This lesson has {lesson.exercises.length} exercises ready; the
-        interactive practice mode is the next part we're building.
+      <VoiceHelp status={status} languageName={target} />
+      <ul className="vocab-list">
+        {lesson.vocabulary.map((v, i) => (
+          <li key={v.id} className={playingIndex === i ? "playing" : undefined}>
+            <SpeakButton
+              text={v.term}
+              lang={course.target}
+              rate={rate}
+              label={t("common.listen", { text: v.term })}
+              active={playingIndex === i}
+            />
+            <div className="vocab-text">
+              <strong lang={course.target}>{v.term}</strong>
+              <span lang={course.source}>
+                {v.translation}
+                {v.alternatives?.length ? <span className="muted"> · {v.alternatives.join(" · ")}</span> : null}
+              </span>
+              {v.notes && <span className="muted small">{v.notes}</span>}
+              {v.attribution && (
+                <small className="attribution">
+                  {v.sourceUrl ? (
+                    <a href={v.sourceUrl} target="_blank" rel="noreferrer">
+                      {v.attribution}
+                    </a>
+                  ) : (
+                    v.attribution
+                  )}
+                </small>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div className="actions">
+        {practiceLink}
+        {after && (
+          <a className="button secondary" href={href.lesson(course.id, after.unit.id, after.lesson.id)}>
+            {t("lesson.next")}: {after.lesson.title}
+          </a>
+        )}
       </div>
       <Credits credits={course.credits} />
     </>
@@ -130,33 +147,20 @@ export function LessonPage({ course, unit, lesson }: { course: Course; unit: Uni
 
 /** Explains what to do when this device can't speak the course language. */
 function VoiceHelp({ status, languageName }: { status: VoiceStatus; languageName: string }) {
-  if (status === "unsupported") {
-    return (
-      <p className="voice-help card">
-        This browser can't read text aloud. Try Chrome, Safari or Edge to hear pronunciation.
-      </p>
-    );
-  }
+  const t = useT();
+  if (status === "unsupported") return <p className="voice-help card">{t("voice.unsupported")}</p>;
   if (status !== "no-voice") return null;
+  const lang = languageName;
   return (
     <details className="voice-help card">
-      <summary>No {languageName} voice found on this device. Tap 🔊 to try anyway, or add one.</summary>
+      <summary>{t("voice.missing", { lang })}</summary>
       <ul>
-        <li>
-          <strong>Android:</strong> open Settings, search for "Text-to-speech", tap the gear next to Speech Services by
-          Google, choose Install voice data, then download {languageName}.
-        </li>
-        <li>
-          <strong>iPhone or iPad:</strong> Settings › Accessibility › Spoken Content › Voices, then add {languageName}.
-        </li>
-        <li>
-          <strong>Windows:</strong> Settings › Time &amp; language › Speech, then add {languageName} voices.
-        </li>
-        <li>
-          <strong>Mac:</strong> System Settings › Accessibility › Spoken Content › System voice › Manage voices.
-        </li>
+        <li>{t("voice.android", { lang })}</li>
+        <li>{t("voice.ios", { lang })}</li>
+        <li>{t("voice.windows", { lang })}</li>
+        <li>{t("voice.mac")}</li>
       </ul>
-      <p className="muted">Reload this page after adding a voice.</p>
+      <p className="muted">{t("voice.reload")}</p>
     </details>
   );
 }

@@ -1,0 +1,82 @@
+{
+  "id": "05-cafe",
+  "title": "Au café",
+  "description": "Commander des boissons et des en-cas dans un bar italien, et payer l'addition.",
+  "lessons": [
+    {
+      "id": "ordering-drinks",
+      "title": "Commander des boissons",
+      "intro": "En Italie, « un caffè » est un petit expresso, qu'on boit en général debout au comptoir d'un bar, en quelques gorgées. Beaucoup d'Italiens ne boivent le cappuccino que le matin, jamais après un repas. Pour commander poliment, commence par « vorrei » (je voudrais).",
+      "vocabulary": [
+        { "id": "u05-vorrei", "term": "vorrei", "translation": "je voudrais", "alternatives": ["j'aimerais"], "notes": "Forme polie de volere (vouloir). Le meilleur mot pour commander." },
+        { "id": "u05-un-caffe", "term": "un caffè", "translation": "un café", "alternatives": ["un expresso", "un espresso"], "notes": "Masculin. En Italie, un caffè est toujours un expresso." },
+        { "id": "u05-un-cappuccino", "term": "un cappuccino", "translation": "un cappuccino", "notes": "Masculin. Une boisson du matin pour la plupart des Italiens." },
+        { "id": "u05-un-te", "term": "un tè", "translation": "un thé", "notes": "Masculin. Attention à l'accent : tè." },
+        { "id": "u05-acqua-naturale", "term": "acqua naturale", "translation": "eau plate", "alternatives": ["eau minérale plate"], "notes": "Nom féminin : l'acqua (l'eau)." },
+        { "id": "u05-acqua-frizzante", "term": "acqua frizzante", "translation": "eau gazeuse", "alternatives": ["eau pétillante"], "notes": "Se dit aussi acqua gassata." },
+        { "id": "u05-un-bicchiere-di-vino", "term": "un bicchiere di vino", "translation": "un verre de vin", "notes": "bicchiere = verre (masculin). vino rosso = vin rouge, vino bianco = vin blanc." },
+        { "id": "u05-per-favore", "term": "per favore", "translation": "s'il vous plaît", "alternatives": ["s'il te plaît"], "notes": "Aussi : per piacere. Mets-le à la fin de ta commande." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment dit-on « je voudrais » ?", "choices": ["vorrei", "prego", "ecco"], "answer": 0 },
+        { "type": "translate", "prompt": "un cappuccino, s'il vous plaît", "direction": "to-target", "answers": ["un cappuccino per favore", "un cappuccino per piacere"] },
+        { "type": "translate", "prompt": "vorrei un caffè", "direction": "to-source", "answers": ["je voudrais un café", "je voudrais un expresso", "j'aimerais un café", "je voudrais un espresso"] },
+        { "type": "listen", "text": "Acqua frizzante, per favore.", "answers": ["acqua frizzante per favore"] },
+        { "type": "multiple-choice", "prompt": "Qu'est-ce que l'« acqua naturale » ?", "choices": ["de l'eau gazeuse", "de l'eau plate", "un verre de vin", "un thé"], "answer": 1 },
+        { "type": "translate", "prompt": "Je voudrais un verre de vin", "direction": "to-target", "answers": ["vorrei un bicchiere di vino"] },
+        { "type": "translate", "prompt": "un tè, per favore", "direction": "to-source", "answers": ["un thé s'il vous plaît", "un thé s'il te plaît", "un thé svp"] },
+        { "type": "listen", "text": "Vorrei un bicchiere di vino rosso.", "answers": ["vorrei un bicchiere di vino rosso"] }
+      ]
+    },
+    {
+      "id": "food-and-snacks",
+      "title": "À manger",
+      "intro": "Le petit-déjeuner italien typique au bar, c'est un cappuccino avec un cornetto, une viennoiserie proche du croissant, mais plus sucrée et souvent fourrée. La plupart des noms en -o sont masculins et prennent « un » ; la plupart des noms en -a sont féminins et prennent « una ».",
+      "vocabulary": [
+        { "id": "u05-un-cornetto", "term": "un cornetto", "translation": "un croissant", "alternatives": ["une viennoiserie"], "notes": "Masculin. Viennoiserie sucrée du petit-déjeuner. Cornetto alla crema = à la crème pâtissière." },
+        { "id": "u05-un-panino", "term": "un panino", "translation": "un sandwich", "alternatives": ["un petit pain"], "notes": "Masculin. Fait avec un petit pain croustillant. Pluriel : panini." },
+        { "id": "u05-un-tramezzino", "term": "un tramezzino", "translation": "un sandwich triangle", "alternatives": ["un sandwich en triangle", "un sandwich"], "notes": "Masculin. Pain de mie blanc coupé en triangles." },
+        { "id": "u05-una-spremuta", "term": "una spremuta", "translation": "un jus pressé", "alternatives": ["un jus frais", "un jus d'orange pressé", "une orange pressée"], "notes": "Féminin. Spremuta d'arancia = jus d'orange pressé." },
+        { "id": "u05-una-fetta-di-torta", "term": "una fetta di torta", "translation": "une part de gâteau", "alternatives": ["une tranche de gâteau", "un morceau de gâteau", "une part de tarte"], "notes": "fetta = tranche, part ; torta = gâteau. Les deux sont féminins." },
+        { "id": "u05-con", "term": "con", "translation": "avec", "notes": "Préposition. Un caffè con latte = un café avec du lait." },
+        { "id": "u05-senza", "term": "senza", "translation": "sans", "notes": "Préposition. Senza zucchero = sans sucre." },
+        { "id": "u05-per-me", "term": "per me", "translation": "pour moi", "notes": "Façon courante de commander : Per me un panino." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Quel mot veut dire « un croissant » ?", "choices": ["un panino", "un cornetto", "una spremuta"], "answer": 1 },
+        { "type": "translate", "prompt": "un cappuccino et un croissant", "direction": "to-target", "answers": ["un cappuccino e un cornetto"] },
+        { "type": "translate", "prompt": "un panino, per favore", "direction": "to-source", "answers": ["un sandwich s'il vous plaît", "un sandwich s'il te plaît", "un petit pain s'il vous plaît", "un sandwich svp"] },
+        { "type": "listen", "text": "Per me un cornetto alla crema.", "answers": ["per me un cornetto alla crema"] },
+        { "type": "multiple-choice", "prompt": "Choisis le bon article : « ___ spremuta »", "choices": ["un", "una", "uno"], "answer": 1 },
+        { "type": "translate", "prompt": "un café sans sucre", "direction": "to-target", "answers": ["un caffè senza zucchero"] },
+        { "type": "translate", "prompt": "una fetta di torta", "direction": "to-source", "answers": ["une part de gâteau", "une tranche de gâteau", "un morceau de gâteau", "une part de tarte"] },
+        { "type": "listen", "text": "Vorrei una spremuta d'arancia.", "answers": ["vorrei una spremuta d'arancia"] }
+      ]
+    },
+    {
+      "id": "paying-the-bill",
+      "title": "Payer l'addition",
+      "intro": "Pour demander l'addition, dis « il conto, per favore ». Dans beaucoup de bars, on paie d'abord à la caisse (la cassa), puis on montre son ticket au comptoir. Le mot euro ne change pas au pluriel : un euro, due euro.",
+      "vocabulary": [
+        { "id": "u05-il-conto", "term": "il conto", "translation": "l'addition", "alternatives": ["la note"], "notes": "Masculin. Il conto, per favore = l'addition, s'il vous plaît." },
+        { "id": "u05-quanto-costa", "term": "quanto costa?", "translation": "combien ça coûte ?", "alternatives": ["c'est combien ?", "ça coûte combien ?", "combien coûte-t-il ?"], "notes": "Pour plusieurs choses : quanto costano?" },
+        { "id": "u05-euro", "term": "euro", "translation": "euro", "alternatives": ["euros"], "notes": "Masculin, identique au pluriel : un euro, tre euro." },
+        { "id": "u05-la-cassa", "term": "la cassa", "translation": "la caisse", "notes": "Féminin. L'endroit où l'on paie." },
+        { "id": "u05-lo-scontrino", "term": "lo scontrino", "translation": "le ticket de caisse", "alternatives": ["le ticket", "le reçu"], "notes": "Masculin. Prend lo car il commence par s + consonne." },
+        { "id": "u05-ecco", "term": "ecco", "translation": "voici", "alternatives": ["voilà", "tenez", "tiens"], "notes": "Se dit quand on tend quelque chose. Ecco il conto = voici l'addition." },
+        { "id": "u05-prego", "term": "prego", "translation": "de rien", "alternatives": ["je vous en prie", "allez-y"], "notes": "La réponse habituelle à grazie. Le personnel le dit aussi pour « qu'est-ce que je vous sers ? »." },
+        { "id": "u05-posso-pagare-con-la-carta", "term": "posso pagare con la carta?", "translation": "je peux payer par carte ?", "alternatives": ["est-ce que je peux payer par carte ?", "puis-je payer par carte ?", "je peux payer avec la carte ?"], "notes": "posso = je peux, pagare = payer, la carta = la carte." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Comment demandes-tu « combien ça coûte ? »", "choices": ["quanto costa?", "che ore sono?", "come stai?"], "answer": 0 },
+        { "type": "translate", "prompt": "l'addition, s'il vous plaît", "direction": "to-target", "answers": ["il conto per favore", "il conto per piacere"] },
+        { "type": "translate", "prompt": "quanto costa un cappuccino?", "direction": "to-source", "answers": ["combien coûte un cappuccino ?", "c'est combien, un cappuccino ?", "ça coûte combien, un cappuccino ?", "un cappuccino coûte combien ?"] },
+        { "type": "listen", "text": "Sono due euro.", "answers": ["sono due euro", "sono 2 euro"] },
+        { "type": "multiple-choice", "prompt": "Qu'est-ce que « lo scontrino » ?", "choices": ["le ticket de caisse", "l'addition", "la caisse", "le pourboire"], "answer": 0 },
+        { "type": "translate", "prompt": "je peux payer par carte ?", "direction": "to-target", "answers": ["posso pagare con la carta?", "posso pagare con carta?", "posso pagare con la carta di credito?"] },
+        { "type": "translate", "prompt": "ecco il conto", "direction": "to-source", "answers": ["voici l'addition", "voilà l'addition", "voici la note", "voilà la note"] },
+        { "type": "listen", "text": "Prego, ecco lo scontrino.", "answers": ["prego ecco lo scontrino"] }
+      ]
+    }
+  ]
+}

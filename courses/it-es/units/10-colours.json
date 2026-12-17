@@ -1,0 +1,81 @@
+{
+  "id": "10-colours",
+  "title": "Colores y descripciones",
+  "description": "Nombra los colores, haz que los adjetivos concuerden con los sustantivos y describe cosas cotidianas.",
+  "lessons": [
+    {
+      "id": "colours",
+      "title": "Los colores",
+      "intro": "Como en español, en italiano los colores suelen ir después del sustantivo: una macchina rossa (un coche rojo). La mayoría cambian la terminación para concordar con el sustantivo, pero blu, rosa y viola nunca cambian: le borse blu (los bolsos azules).",
+      "vocabulary": [
+        { "id": "u10-rosso", "term": "rosso", "translation": "rojo", "notes": "Adjetivo: rosso, rossa, rossi, rosse." },
+        { "id": "u10-blu", "term": "blu", "translation": "azul", "alternatives": ["azul oscuro"], "notes": "Invariable: nunca cambia. El azul claro es azzurro." },
+        { "id": "u10-verde", "term": "verde", "translation": "verde", "notes": "Termina en -e: verde (singular), verdi (plural)." },
+        { "id": "u10-giallo", "term": "giallo", "translation": "amarillo", "notes": "giallo, gialla, gialli, gialle." },
+        { "id": "u10-bianco", "term": "bianco", "translation": "blanco", "notes": "Plural: bianchi, bianche." },
+        { "id": "u10-nero", "term": "nero", "translation": "negro", "notes": "nero, nera, neri, nere." },
+        { "id": "u10-rosa", "term": "rosa", "translation": "rosa", "alternatives": ["rosado"], "notes": "Invariable. También el sustantivo la rosa (la flor)." },
+        { "id": "u10-viola", "term": "viola", "translation": "morado", "alternatives": ["violeta", "lila", "púrpura"], "notes": "Invariable." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué palabra significa \"amarillo\"?", "choices": ["verde", "giallo", "rosso", "bianco"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "¿Cuál es correcto para \"los bolsos azules\"?", "choices": ["le borse blu", "le borse blue", "le borse blui"], "answer": 0 },
+        { "type": "translate", "prompt": "un coche rojo", "direction": "to-target", "answers": ["una macchina rossa", "un'auto rossa", "un'automobile rossa"] },
+        { "type": "translate", "prompt": "il gatto nero", "direction": "to-source", "answers": ["el gato negro"] },
+        { "type": "translate", "prompt": "el vino blanco", "direction": "to-target", "answers": ["il vino bianco"] },
+        { "type": "translate", "prompt": "Ho due camicie rosa.", "direction": "to-source", "answers": ["tengo dos camisas rosas", "tengo 2 camisas rosas", "tengo dos camisas rosa", "tengo 2 camisas rosa", "tengo dos camisas rosadas", "tengo 2 camisas rosadas", "yo tengo dos camisas rosas"] },
+        { "type": "listen", "text": "La casa è gialla.", "answers": ["la casa è gialla"] },
+        { "type": "listen", "text": "Il mare è blu.", "answers": ["il mare è blu"] }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "La concordancia de los adjetivos",
+      "intro": "Igual que en español, los adjetivos concuerdan con el sustantivo en género y número, pero el plural es distinto: no se añade -s. Los adjetivos en -o tienen cuatro formas: -o (masculino singular), -a (femenino singular), -i (masculino plural) y -e (femenino plural). Los adjetivos en -e solo tienen dos: -e en singular e -i en plural.",
+      "vocabulary": [
+        { "id": "u10-il-libro", "term": "il libro", "translation": "el libro", "notes": "Masculino. Plural: i libri." },
+        { "id": "u10-la-penna", "term": "la penna", "translation": "el bolígrafo", "alternatives": ["la pluma", "el boli", "la birome", "el lapicero", "el esfero"], "notes": "Femenino en italiano. Plural: le penne." },
+        { "id": "u10-la-mela", "term": "la mela", "translation": "la manzana", "notes": "Femenino. Plural: le mele." },
+        { "id": "u10-gli-occhi", "term": "gli occhi", "translation": "los ojos", "notes": "Masculino plural. Singular: l'occhio." },
+        { "id": "u10-le-scarpe", "term": "le scarpe", "translation": "los zapatos", "notes": "Femenino plural en italiano. Singular: la scarpa." },
+        { "id": "u10-la-macchina", "term": "la macchina", "translation": "el coche", "alternatives": ["el carro", "el auto", "el automóvil"], "notes": "Femenino en italiano. También l'auto." },
+        { "id": "u10-i-capelli", "term": "i capelli", "translation": "el pelo", "alternatives": ["el cabello", "los cabellos", "pelo", "cabello"], "notes": "Masculino plural: en italiano el pelo de la cabeza va en plural. Ho i capelli neri = Tengo el pelo negro." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Elige la terminación correcta: \"le scarpe ner_\" (los zapatos negros)", "choices": ["nero", "nera", "neri", "nere"], "answer": 3 },
+        { "type": "multiple-choice", "prompt": "Elige la terminación correcta: \"i libri ross_\" (los libros rojos)", "choices": ["rosso", "rossi", "rosse", "rossa"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "¿Cómo se dice \"ojos verdes\"?", "choices": ["occhi verdi", "occhi verde", "occhi verda"], "answer": 0 },
+        { "type": "translate", "prompt": "los bolígrafos amarillos", "direction": "to-target", "answers": ["le penne gialle"] },
+        { "type": "translate", "prompt": "Tengo el pelo negro.", "direction": "to-target", "answers": ["ho i capelli neri", "io ho i capelli neri"] },
+        { "type": "translate", "prompt": "Le mele sono verdi.", "direction": "to-source", "answers": ["las manzanas son verdes", "las manzanas están verdes"] },
+        { "type": "listen", "text": "Lei ha gli occhi verdi.", "answers": ["lei ha gli occhi verdi"] },
+        { "type": "listen", "text": "I libri sono bianchi.", "answers": ["i libri sono bianchi"] }
+      ]
+    },
+    {
+      "id": "describing-things",
+      "title": "Describir cosas",
+      "intro": "La mayoría de los adjetivos van después del sustantivo, pero algunos muy comunes, como bello, buono, grande y piccolo, también pueden ir delante, igual que en español: una bella giornata (un día precioso). Para decir \"muy\", pon molto delante del adjetivo: molto freddo (muy frío).",
+      "vocabulary": [
+        { "id": "u10-grande", "term": "grande", "translation": "grande", "alternatives": ["gran"], "notes": "Termina en -e: grande, grandi." },
+        { "id": "u10-piccolo", "term": "piccolo", "translation": "pequeño", "alternatives": ["chico", "chiquito"], "notes": "piccolo, piccola, piccoli, piccole." },
+        { "id": "u10-nuovo", "term": "nuovo", "translation": "nuevo", "notes": "nuovo, nuova, nuovi, nuove." },
+        { "id": "u10-vecchio", "term": "vecchio", "translation": "viejo", "alternatives": ["antiguo", "mayor"], "notes": "Para cosas y personas. Plural: vecchi, vecchie." },
+        { "id": "u10-bello", "term": "bello", "translation": "bonito", "alternatives": ["bello", "hermoso", "precioso", "guapo", "lindo"], "notes": "Delante de un sustantivo cambia como el artículo: un bel libro." },
+        { "id": "u10-buono", "term": "buono", "translation": "bueno", "alternatives": ["rico", "sabroso"], "notes": "Delante de un sustantivo masculino a menudo buon, como \"buen\": buon viaggio." },
+        { "id": "u10-caldo", "term": "caldo", "translation": "caliente", "alternatives": ["cálido", "caluroso"], "notes": "Fa caldo = hace calor (tiempo). Ojo: no es \"caldo\" (sopa)." },
+        { "id": "u10-freddo", "term": "freddo", "translation": "frío", "notes": "Fa freddo = hace frío (tiempo)." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es lo contrario de \"nuovo\"?", "choices": ["vecchio", "piccolo", "caldo", "bello"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Completa: \"Le case sono ___.\" (Las casas son pequeñas.)", "choices": ["piccoli", "piccole", "piccola"], "answer": 1 },
+        { "type": "translate", "prompt": "una casa grande", "direction": "to-target", "answers": ["una casa grande", "una grande casa"] },
+        { "type": "translate", "prompt": "El café está caliente.", "direction": "to-target", "answers": ["il caffè è caldo"] },
+        { "type": "translate", "prompt": "Fa freddo oggi.", "direction": "to-source", "answers": ["hace frío hoy", "hoy hace frío"] },
+        { "type": "translate", "prompt": "Questa pizza è molto buona.", "direction": "to-source", "answers": ["esta pizza está muy buena", "esta pizza es muy buena", "esta pizza está muy rica", "esta pizza está riquísima", "esta pizza está buenísima"] },
+        { "type": "listen", "text": "Che bella giornata!", "answers": ["che bella giornata"] },
+        { "type": "listen", "text": "Il mio telefono è nuovo.", "answers": ["il mio telefono è nuovo"] }
+      ]
+    }
+  ]
+}

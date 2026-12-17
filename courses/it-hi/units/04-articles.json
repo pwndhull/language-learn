@@ -1,0 +1,107 @@
+{
+  "id": "04-articles",
+  "title": "संज्ञा और उपपद (articles)",
+  "description": "पुल्लिंग और स्त्रीलिंग संज्ञाएँ, \"the\" और \"एक\" (a/an) के लिए शब्द, और बहुवचन कैसे बनाएँ।",
+  "lessons": [
+    {
+      "id": "gender",
+      "title": "पुल्लिंग और स्त्रीलिंग",
+      "intro": "हिंदी की तरह इतालवी में भी हर संज्ञा या तो पुल्लिंग होती है या स्त्रीलिंग, लेकिन लिंग हमेशा हिंदी जैसा नहीं होता: हिंदी में किताब स्त्रीलिंग है, पर libro पुल्लिंग। -o पर खत्म होने वाली ज़्यादातर संज्ञाएँ पुल्लिंग होती हैं (libro) और -a पर खत्म होने वाली ज़्यादातर स्त्रीलिंग (casa)। -e पर खत्म होने वाली संज्ञाएँ कुछ भी हो सकती हैं, इसलिए उन्हें उपपद के साथ याद करें: il cane, la notte।",
+      "vocabulary": [
+        { "id": "u04-libro", "term": "libro", "translation": "किताब", "alternatives": ["पुस्तक"], "notes": "संज्ञा, पुल्लिंग: il libro, i libri।" },
+        { "id": "u04-casa", "term": "casa", "translation": "घर", "alternatives": ["मकान"], "notes": "संज्ञा, स्त्रीलिंग: la casa, le case। A casa = घर पर।" },
+        { "id": "u04-ragazzo", "term": "ragazzo", "translation": "लड़का", "alternatives": ["नौजवान", "युवक", "बॉयफ्रेंड"], "notes": "संज्ञा, पुल्लिंग: il ragazzo, i ragazzi।" },
+        { "id": "u04-ragazza", "term": "ragazza", "translation": "लड़की", "alternatives": ["युवती", "गर्लफ्रेंड"], "notes": "संज्ञा, स्त्रीलिंग: la ragazza, le ragazze।" },
+        { "id": "u04-cane", "term": "cane", "translation": "कुत्ता", "notes": "संज्ञा, पुल्लिंग: il cane, i cani।" },
+        { "id": "u04-pane", "term": "pane", "translation": "ब्रेड", "alternatives": ["डबलरोटी", "रोटी", "पाव"], "notes": "संज्ञा, पुल्लिंग: il pane।" },
+        { "id": "u04-notte", "term": "notte", "translation": "रात", "alternatives": ["रात्रि"], "notes": "संज्ञा, स्त्रीलिंग: la notte, le notti।" },
+        { "id": "u04-chiave", "term": "chiave", "translation": "चाबी", "alternatives": ["चाभी", "कुंजी"], "notes": "संज्ञा, स्त्रीलिंग: la chiave, le chiavi।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "कौन-सी संज्ञा स्त्रीलिंग है?", "choices": ["libro", "casa", "cane", "ragazzo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "ये सभी संज्ञाएँ -e पर खत्म होती हैं। इनमें से पुल्लिंग कौन-सी है?", "choices": ["notte", "chiave", "pane"], "answer": 2 },
+        { "type": "translate", "prompt": "il ragazzo e la ragazza", "direction": "to-source", "answers": ["लड़का और लड़की"] },
+        { "type": "translate", "prompt": "घर (the के साथ)", "direction": "to-target", "answers": ["la casa"] },
+        { "type": "listen", "text": "il libro", "answers": ["il libro"] },
+        { "type": "translate", "prompt": "कुत्ता (the के साथ)", "direction": "to-target", "answers": ["il cane"] },
+        { "type": "translate", "prompt": "la chiave", "direction": "to-source", "answers": ["चाबी", "चाभी", "कुंजी"] },
+        { "type": "listen", "text": "La ragazza ha la chiave.", "answers": ["La ragazza ha la chiave."] }
+      ]
+    },
+    {
+      "id": "definite-articles",
+      "title": "The: il, la, l', lo",
+      "intro": "हिंदी में \"the\" जैसा कोई शब्द नहीं है, लेकिन इतालवी में संज्ञा से पहले लगभग हमेशा \"the\" वाला उपपद आता है। पुल्लिंग संज्ञाओं के साथ il लगता है, लेकिन s + व्यंजन (lo studente) या z (lo zaino) से पहले lo। स्त्रीलिंग संज्ञाओं के साथ la लगता है। स्वर से पहले lo और la दोनों छोटे होकर l' बन जाते हैं: l'amico, l'acqua।",
+      "vocabulary": [
+        { "id": "u04-il-treno", "term": "il treno", "translation": "ट्रेन", "alternatives": ["रेलगाड़ी", "रेल"], "notes": "संज्ञा, पुल्लिंग: il treno, i treni।" },
+        { "id": "u04-la-pizza", "term": "la pizza", "translation": "पिज़्ज़ा", "alternatives": ["पिज्जा"], "notes": "संज्ञा, स्त्रीलिंग: la pizza, le pizze।" },
+        { "id": "u04-il-gelato", "term": "il gelato", "translation": "आइसक्रीम", "alternatives": ["आइस क्रीम", "जेलाटो"], "notes": "संज्ञा, पुल्लिंग: il gelato, i gelati।" },
+        { "id": "u04-l-amico", "term": "l'amico", "translation": "दोस्त", "alternatives": ["मित्र", "यार"], "notes": "संज्ञा, पुल्लिंग: l'amico, gli amici। l' क्योंकि amico स्वर से शुरू होता है।" },
+        { "id": "u04-l-amica", "term": "l'amica", "translation": "दोस्त", "alternatives": ["सहेली", "मित्र"], "notes": "संज्ञा, स्त्रीलिंग (महिला दोस्त): l'amica, le amiche।" },
+        { "id": "u04-l-acqua", "term": "l'acqua", "translation": "पानी", "alternatives": ["जल"], "notes": "संज्ञा, स्त्रीलिंग: l'acqua।" },
+        { "id": "u04-lo-studente", "term": "lo studente", "translation": "छात्र", "alternatives": ["विद्यार्थी", "स्टूडेंट"], "notes": "संज्ञा, पुल्लिंग: lo studente, gli studenti। s + व्यंजन की वजह से lo। छात्रा को la studentessa कहते हैं।" },
+        { "id": "u04-lo-zaino", "term": "lo zaino", "translation": "बस्ता", "alternatives": ["बैकपैक", "स्कूल बैग", "पिट्ठू बैग", "बैग"], "notes": "संज्ञा, पुल्लिंग: lo zaino, gli zaini। z की वजह से lo।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"studente\" के साथ कौन-सा उपपद लगेगा?", "choices": ["il", "lo", "la", "l'"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"acqua\" के साथ कौन-सा उपपद लगेगा?", "choices": ["la", "l'", "lo"], "answer": 1 },
+        { "type": "translate", "prompt": "ट्रेन (the के साथ)", "direction": "to-target", "answers": ["il treno"] },
+        { "type": "translate", "prompt": "lo zaino", "direction": "to-source", "answers": ["बस्ता", "बैकपैक", "स्कूल बैग", "पिट्ठू बैग", "बैग"] },
+        { "type": "listen", "text": "l'amico e l'amica", "answers": ["l'amico e l'amica"] },
+        { "type": "translate", "prompt": "आइसक्रीम और पिज़्ज़ा (the के साथ)", "direction": "to-target", "answers": ["il gelato e la pizza"] },
+        { "type": "translate", "prompt": "Lo studente ha fame.", "direction": "to-source", "answers": ["छात्र को भूख लगी है", "विद्यार्थी को भूख लगी है", "स्टूडेंट को भूख लगी है", "छात्र भूखा है", "विद्यार्थी भूखा है"] },
+        { "type": "listen", "text": "Dov'è lo zaino?", "answers": ["Dov'è lo zaino?", "Dove è lo zaino?"] }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "बहुवचन: i, gli, le",
+      "intro": "बहुवचन बनाने के लिए -o और -e बदलकर -i हो जाते हैं, और -a बदलकर -e: libro, libri; cane, cani; casa, case। il बदलकर i हो जाता है, lo और पुल्लिंग l' बदलकर gli, और la और स्त्रीलिंग l' बदलकर le: i libri, gli studenti, le amiche।",
+      "vocabulary": [
+        { "id": "u04-i-libri", "term": "i libri", "translation": "किताबें", "alternatives": ["पुस्तकें"], "notes": "il libro का बहुवचन।" },
+        { "id": "u04-le-case", "term": "le case", "translation": "घर (बहुवचन)", "alternatives": ["घर", "मकान"], "notes": "la casa का बहुवचन।" },
+        { "id": "u04-i-cani", "term": "i cani", "translation": "कुत्ते", "notes": "il cane का बहुवचन: -e बदलकर -i।" },
+        { "id": "u04-le-chiavi", "term": "le chiavi", "translation": "चाबियाँ", "alternatives": ["चाबियां", "चाभियाँ", "कुंजियाँ"], "notes": "la chiave का बहुवचन। -e वाली स्त्रीलिंग संज्ञाएँ भी -i पर खत्म होती हैं।" },
+        { "id": "u04-gli-amici", "term": "gli amici", "translation": "दोस्त (बहुवचन)", "alternatives": ["दोस्त", "मित्र", "दोस्त लोग"], "notes": "l'amico का बहुवचन। लड़के-लड़कियों के मिले-जुले समूह के लिए भी।" },
+        { "id": "u04-le-amiche", "term": "le amiche", "translation": "सहेलियाँ", "alternatives": ["सहेलियां", "दोस्त", "दोस्त (बहुवचन)"], "notes": "l'amica का बहुवचन। h की वजह से \"क\" वाली कड़ी आवाज़ बनी रहती है।" },
+        { "id": "u04-gli-studenti", "term": "gli studenti", "translation": "छात्र (बहुवचन)", "alternatives": ["छात्र", "विद्यार्थी", "स्टूडेंट्स"], "notes": "lo studente का बहुवचन।" },
+        { "id": "u04-gli-zaini", "term": "gli zaini", "translation": "बस्ते", "alternatives": ["बैकपैक", "स्कूल बैग", "बैग"], "notes": "lo zaino का बहुवचन।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"il ragazzo\" का बहुवचन क्या है?", "choices": ["i ragazzi", "gli ragazzi", "le ragazze", "i ragazzo"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "\"lo studente\" का बहुवचन क्या है?", "choices": ["i studenti", "gli studenti", "le studenti"], "answer": 1 },
+        { "type": "translate", "prompt": "घर (बहुवचन, the के साथ)", "direction": "to-target", "answers": ["le case"] },
+        { "type": "translate", "prompt": "le chiavi", "direction": "to-source", "answers": ["चाबियाँ", "चाबियां", "चाभियाँ", "चाभियां", "कुंजियाँ"] },
+        { "type": "listen", "text": "gli amici e le amiche", "answers": ["gli amici e le amiche"] },
+        { "type": "translate", "prompt": "कुत्तों को भूख लगी है।", "direction": "to-target", "answers": ["i cani hanno fame"] },
+        { "type": "translate", "prompt": "Ci sono tre pizze e due gelati.", "direction": "to-source", "answers": ["तीन पिज़्ज़ा और दो आइसक्रीम हैं", "तीन पिज्जा और दो आइसक्रीम हैं", "तीन पिज़्ज़ा और दो आइस क्रीम हैं", "वहाँ तीन पिज़्ज़ा और दो आइसक्रीम हैं", "3 पिज़्ज़ा और 2 आइसक्रीम हैं", "3 पिज्जा और 2 आइसक्रीम हैं"] },
+        { "type": "listen", "text": "Dove sono le chiavi?", "answers": ["Dove sono le chiavi?"] }
+      ]
+    },
+    {
+      "id": "indefinite-articles",
+      "title": "एक (a/an): un, una, uno, un'",
+      "intro": "\"एक\" (a/an) के लिए पुल्लिंग संज्ञाओं के साथ un लगता है, पर s + व्यंजन या z से पहले uno: uno studente, uno zaino। स्त्रीलिंग संज्ञाओं के साथ una लगता है, जो स्वर से पहले un' बन जाता है: un'amica। पुल्लिंग un के साथ कभी apostrophe नहीं लगता: un amico।",
+      "vocabulary": [
+        { "id": "u04-un-caffe", "term": "un caffè", "translation": "एक कॉफ़ी", "alternatives": ["एक कॉफी", "एक एस्प्रेसो"], "notes": "संज्ञा, पुल्लिंग: il caffè, i caffè (बहुवचन में कोई बदलाव नहीं)। इटली में un caffè का मतलब एस्प्रेसो होता है।" },
+        { "id": "u04-una-birra", "term": "una birra", "translation": "एक बियर", "alternatives": ["एक बीयर"], "notes": "संज्ञा, स्त्रीलिंग: la birra, le birre।" },
+        { "id": "u04-un-amico", "term": "un amico", "translation": "एक दोस्त", "alternatives": ["एक मित्र"], "notes": "कोई apostrophe नहीं: पुल्लिंग un स्वर से पहले भी un ही रहता है।" },
+        { "id": "u04-un-amica", "term": "un'amica", "translation": "एक दोस्त", "alternatives": ["एक सहेली", "एक मित्र"], "notes": "महिला दोस्त। apostrophe इसलिए, क्योंकि स्वर से पहले una का a हट जाता है।" },
+        { "id": "u04-uno-studente", "term": "uno studente", "translation": "एक छात्र", "alternatives": ["एक विद्यार्थी", "एक स्टूडेंट"], "notes": "s + व्यंजन से पहले uno।" },
+        { "id": "u04-uno-zaino", "term": "uno zaino", "translation": "एक बस्ता", "alternatives": ["एक बैकपैक", "एक स्कूल बैग", "एक बैग"], "notes": "z से पहले uno।" },
+        { "id": "u04-una-mela", "term": "una mela", "translation": "एक सेब", "notes": "संज्ञा, स्त्रीलिंग: la mela, le mele।" },
+        { "id": "u04-un-arancia", "term": "un'arancia", "translation": "एक संतरा", "alternatives": ["एक नारंगी"], "notes": "संज्ञा, स्त्रीलिंग: l'arancia, le arance।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"एक बस्ता\" के लिए सही कौन-सा है?", "choices": ["un zaino", "uno zaino", "una zaino"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "\"एक सहेली\" (महिला दोस्त) के लिए सही कौन-सा है?", "choices": ["un amica", "un'amica", "uno amica"], "answer": 1 },
+        { "type": "translate", "prompt": "एक कॉफ़ी, कृपया", "direction": "to-target", "answers": ["un caffè, per favore", "un caffè, per piacere", "un caffè, per cortesia"] },
+        { "type": "translate", "prompt": "una birra e una mela", "direction": "to-source", "answers": ["एक बियर और एक सेब", "एक बीयर और एक सेब"] },
+        { "type": "listen", "text": "un amico e un'amica", "answers": ["un amico e un'amica"] },
+        { "type": "translate", "prompt": "यहाँ एक छात्र है।", "direction": "to-target", "answers": ["c'è uno studente qui", "qui c'è uno studente"] },
+        { "type": "translate", "prompt": "Ho un'arancia.", "direction": "to-source", "answers": ["मेरे पास एक संतरा है", "मेरे पास एक नारंगी है"] },
+        { "type": "listen", "text": "Una birra e un caffè, per favore.", "answers": ["Una birra e un caffè, per favore."] }
+      ]
+    }
+  ]
+}

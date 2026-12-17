@@ -1,0 +1,107 @@
+{
+  "id": "03-essere-avere",
+  "title": "होना और पास होना",
+  "description": "कर्ता सर्वनाम, essere (होना) और avere (पास होना) क्रियाएँ, और \"... है\" / \"... हैं\" (c'è, ci sono) कैसे कहें।",
+  "lessons": [
+    {
+      "id": "subject-pronouns",
+      "title": "मैं, तुम, वह...",
+      "intro": "इतालवी में कर्ता सर्वनाम अक्सर छोड़ दिया जाता है, क्योंकि क्रिया का अंत ही बता देता है कि कौन है: अकेले sono का मतलब \"मैं हूँ\" है, जैसे हिंदी में \"हूँ\" से ही पता चल जाता है। दोस्तों के साथ tu (तुम) और अनजान लोगों के साथ विनम्रता से Lei (आप) इस्तेमाल करें, जो अक्सर बड़े L से लिखा जाता है। Lei के साथ क्रिया वही लगती है जो lei (वह, स्त्री) के साथ। हिंदी के \"वह\" के उलट, इतालवी में पुरुष के लिए lui और स्त्री के लिए lei है।",
+      "vocabulary": [
+        { "id": "u03-io", "term": "io", "translation": "मैं", "notes": "सर्वनाम। वाक्य की शुरुआत के अलावा बड़े अक्षर से नहीं लिखा जाता।" },
+        { "id": "u03-tu", "term": "tu", "translation": "तुम", "alternatives": ["तू"], "notes": "सर्वनाम, अनौपचारिक एकवचन: दोस्त, परिवार, बच्चे।" },
+        { "id": "u03-lui", "term": "lui", "translation": "वह (पुरुष)", "alternatives": ["वह", "वो"], "notes": "सर्वनाम, पुरुष के लिए।" },
+        { "id": "u03-lei", "term": "lei", "translation": "वह (स्त्री)", "alternatives": ["वह", "वो"], "notes": "सर्वनाम, स्त्री के लिए। बड़े L के साथ Lei औपचारिक \"आप\" है।" },
+        { "id": "u03-lei-formal", "term": "Lei", "translation": "आप", "notes": "सर्वनाम, औपचारिक एकवचन। lei (वह, स्त्री) वाला ही क्रिया रूप लेता है: Lei è, Lei ha।" },
+        { "id": "u03-noi", "term": "noi", "translation": "हम", "notes": "सर्वनाम।" },
+        { "id": "u03-voi", "term": "voi", "translation": "तुम लोग", "alternatives": ["तुम सब", "आप लोग", "आप सब"], "notes": "सर्वनाम, बहुवचन: दो या ज़्यादा लोगों से बात करते समय।" },
+        { "id": "u03-loro", "term": "loro", "translation": "वे", "alternatives": ["वो", "वे लोग", "वो लोग"], "notes": "सर्वनाम, किसी भी लिंग के लोगों के लिए।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"हम\" के लिए कौन-सा सर्वनाम है?", "choices": ["voi", "noi", "loro", "lui"], "answer": 1 },
+        { "type": "translate", "prompt": "वे", "direction": "to-target", "answers": ["loro"] },
+        { "type": "translate", "prompt": "lui", "direction": "to-source", "answers": ["वह", "वो", "वह (पुरुष)"] },
+        { "type": "multiple-choice", "prompt": "आप किसी अनजान दुकान सहायक से बात कर रहे हैं। \"तुम/आप\" के लिए कौन-सा शब्द इस्तेमाल करेंगे?", "choices": ["tu", "Lei", "voi"], "answer": 1 },
+        { "type": "listen", "text": "io, tu, lui, lei", "answers": ["io, tu, lui, lei"] },
+        { "type": "translate", "prompt": "noi", "direction": "to-source", "answers": ["हम"] },
+        { "type": "multiple-choice", "prompt": "एक साथ दो दोस्तों से बात करते समय कौन-सा सर्वनाम इस्तेमाल करेंगे?", "choices": ["tu", "voi", "loro"], "answer": 1 },
+        { "type": "listen", "text": "noi, voi, loro", "answers": ["noi, voi, loro"] }
+      ]
+    },
+    {
+      "id": "essere",
+      "title": "Essere: होना",
+      "intro": "Essere (होना) अनियमित है: sono, sei, è, siamo, siete, sono। accent पर ध्यान दें: è का मतलब \"है\" है, जबकि बिना accent वाले e का मतलब \"और\" है। Sono का मतलब \"मैं हूँ\" भी है और \"वे हैं\" भी।",
+      "vocabulary": [
+        { "id": "u03-io-sono", "term": "io sono", "translation": "मैं हूँ", "alternatives": ["मैं हूं"], "notes": "essere क्रिया। अक्सर सिर्फ़: sono।" },
+        { "id": "u03-tu-sei", "term": "tu sei", "translation": "तुम हो", "alternatives": ["तू है"], "notes": "essere क्रिया, अनौपचारिक एकवचन।" },
+        { "id": "u03-lui-e", "term": "lui è", "translation": "वह है", "alternatives": ["वो है"], "notes": "essere क्रिया। lei è = वह (स्त्री) है, Lei è = आप हैं (औपचारिक)। हमेशा accent के साथ।" },
+        { "id": "u03-noi-siamo", "term": "noi siamo", "translation": "हम हैं", "alternatives": ["हम लोग हैं"], "notes": "essere क्रिया।" },
+        { "id": "u03-voi-siete", "term": "voi siete", "translation": "तुम लोग हो", "alternatives": ["तुम सब हो", "आप लोग हैं", "आप सब हैं"], "notes": "essere क्रिया, बहुवचन \"तुम\"।" },
+        { "id": "u03-loro-sono", "term": "loro sono", "translation": "वे हैं", "alternatives": ["वो हैं", "वे लोग हैं"], "notes": "essere क्रिया। io sono जैसा ही रूप।" },
+        { "id": "u03-italiano", "term": "italiano", "translation": "इतालवी", "alternatives": ["इटैलियन", "इटली का", "इतालवी भाषा"], "notes": "विशेषण: italiano, italiana, italiani, italiane। इतालवी में बड़े अक्षर से नहीं लिखा जाता।" },
+        { "id": "u03-stanco", "term": "stanco", "translation": "थका हुआ", "alternatives": ["थका", "थकी हुई", "थकी", "थका-हारा"], "notes": "विशेषण, हिंदी के \"थका/थकी/थके\" की तरह बदलता है: stanco, stanca, stanchi, stanche।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "खाली जगह भरें: Noi ___ italiani. (हम इतालवी हैं।)", "choices": ["siete", "siamo", "sono", "sei"], "answer": 1 },
+        { "type": "translate", "prompt": "मैं थका हुआ / थकी हुई हूँ।", "direction": "to-target", "answers": ["sono stanco", "sono stanca", "io sono stanco", "io sono stanca"] },
+        { "type": "translate", "prompt": "Lei è italiana.", "direction": "to-source", "answers": ["वह इतालवी है", "वो इतालवी है", "आप इतालवी हैं", "वह इटैलियन है", "वो इटैलियन है", "आप इटैलियन हैं"] },
+        { "type": "listen", "text": "Siete stanchi?", "answers": ["Siete stanchi?"] },
+        { "type": "translate", "prompt": "हम इतालवी हैं।", "direction": "to-target", "answers": ["siamo italiani", "noi siamo italiani", "siamo italiane", "noi siamo italiane"] },
+        { "type": "multiple-choice", "prompt": "बिना accent वाले \"e\" का क्या मतलब है?", "choices": ["है", "और", "तुम हो"], "answer": 1 },
+        { "type": "translate", "prompt": "Tu sei stanco?", "direction": "to-source", "answers": ["क्या तुम थके हुए हो?", "तुम थके हुए हो?", "क्या तुम थके हो?", "तुम थके हो?", "क्या तुम थक गए हो?", "तुम थक गए हो?", "क्या तू थका हुआ है?"] },
+        { "type": "listen", "text": "Luca e Sara sono italiani.", "answers": ["Luca e Sara sono italiani."] }
+      ]
+    },
+    {
+      "id": "avere",
+      "title": "Avere: पास होना",
+      "intro": "Avere (पास होना, रखना) भी अनियमित है: ho, hai, ha, abbiamo, avete, hanno। h कभी नहीं बोला जाता; यह सिर्फ़ ho (मेरे पास है) को o (या) से, और ha (उसके पास है) को a (को, पर) से अलग करता है। उम्र, भूख और प्यास के लिए इतालवी avere इस्तेमाल करता है: ho fame = मुझे भूख लगी है (शब्दशः \"मेरे पास भूख है\")।",
+      "vocabulary": [
+        { "id": "u03-io-ho", "term": "io ho", "translation": "मेरे पास है", "alternatives": ["मेरे पास हैं"], "notes": "avere क्रिया। h नहीं बोला जाता। अक्सर सिर्फ़: ho।" },
+        { "id": "u03-tu-hai", "term": "tu hai", "translation": "तुम्हारे पास है", "alternatives": ["तुम्हारे पास हैं", "तेरे पास है"], "notes": "avere क्रिया, अनौपचारिक एकवचन।" },
+        { "id": "u03-lui-ha", "term": "lui ha", "translation": "उसके पास है", "alternatives": ["उसके पास हैं"], "notes": "avere क्रिया। lei ha = उसके (स्त्री) पास है, Lei ha = आपके पास है (औपचारिक)।" },
+        { "id": "u03-noi-abbiamo", "term": "noi abbiamo", "translation": "हमारे पास है", "alternatives": ["हमारे पास हैं"], "notes": "avere क्रिया। दोहरा b।" },
+        { "id": "u03-voi-avete", "term": "voi avete", "translation": "तुम लोगों के पास है", "alternatives": ["तुम सबके पास है", "आप लोगों के पास है", "तुम लोगों के पास हैं"], "notes": "avere क्रिया, बहुवचन \"तुम\"।" },
+        { "id": "u03-loro-hanno", "term": "loro hanno", "translation": "उनके पास है", "alternatives": ["उनके पास हैं"], "notes": "avere क्रिया। दोहरा n।" },
+        { "id": "u03-avere-fame", "term": "avere fame", "translation": "भूख लगना", "alternatives": ["भूखा होना", "भूखी होना"], "notes": "शब्दशः \"भूख रखना\": ho fame = मुझे भूख लगी है।" },
+        { "id": "u03-avere-sete", "term": "avere sete", "translation": "प्यास लगना", "alternatives": ["प्यासा होना", "प्यासी होना"], "notes": "शब्दशः \"प्यास रखना\": ho sete = मुझे प्यास लगी है।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "खाली जगह भरें: Loro ___ fame. (उन्हें भूख लगी है।)", "choices": ["hanno", "avete", "abbiamo", "ha"], "answer": 0 },
+        { "type": "translate", "prompt": "मुझे भूख लगी है।", "direction": "to-target", "answers": ["ho fame", "io ho fame"] },
+        { "type": "translate", "prompt": "Hai sete?", "direction": "to-source", "answers": ["क्या तुम्हें प्यास लगी है?", "तुम्हें प्यास लगी है?", "क्या तुम्हें प्यास लगी?", "क्या तुम प्यासे हो?", "तुम प्यासे हो?", "क्या तुम प्यासी हो?", "तुम प्यासी हो?", "क्या तुझे प्यास लगी है?"] },
+        { "type": "listen", "text": "Abbiamo fame.", "answers": ["Abbiamo fame."] },
+        { "type": "translate", "prompt": "उन्हें प्यास लगी है।", "direction": "to-target", "answers": ["hanno sete", "loro hanno sete"] },
+        { "type": "multiple-choice", "prompt": "लोगों के समूह से \"तुम लोगों के पास है\" कैसे कहेंगे?", "choices": ["hai", "avete", "hanno"], "answer": 1 },
+        { "type": "translate", "prompt": "Marco ha vent'anni.", "direction": "to-source", "answers": ["मार्को बीस साल का है", "मार्को की उम्र बीस साल है", "मार्को 20 साल का है", "मार्को की उम्र 20 साल है", "Marco बीस साल का है", "Marco की उम्र बीस साल है", "Marco 20 साल का है", "Marco की उम्र 20 साल है"] },
+        { "type": "listen", "text": "Ho sete, e tu?", "answers": ["Ho sete, e tu?"] }
+      ]
+    },
+    {
+      "id": "ce-ci-sono",
+      "title": "... है, ... हैं",
+      "intro": "किसी जगह पर कुछ होने की बात कहने के लिए एक चीज़ के साथ c'è (है) और एक से ज़्यादा के साथ ci sono (हैं) इस्तेमाल करें: c'è un bar (एक कैफ़े है), ci sono due bar (दो कैफ़े हैं)। कोई चीज़ कहाँ है, यह पूछने के लिए dov'è कहें, जो dove è का छोटा रूप है।",
+      "vocabulary": [
+        { "id": "u03-c-e", "term": "c'è", "translation": "है", "alternatives": ["मौजूद है", "क्या है"], "notes": "ci è का छोटा रूप। एक चीज़ के लिए: c'è un bar = एक कैफ़े है।" },
+        { "id": "u03-ci-sono", "term": "ci sono", "translation": "हैं", "alternatives": ["मौजूद हैं", "क्या हैं"], "notes": "एक से ज़्यादा चीज़ों के लिए।" },
+        { "id": "u03-non-c-e", "term": "non c'è", "translation": "नहीं है", "alternatives": ["मौजूद नहीं है", "कोई नहीं है"], "notes": "नकारात्मक बनाने के लिए क्रिया से पहले non लगाएँ: non ci sono = नहीं हैं।" },
+        { "id": "u03-qui", "term": "qui", "translation": "यहाँ", "alternatives": ["यहां", "इधर"], "notes": "क्रिया-विशेषण। Qua का मतलब भी यहाँ है।" },
+        { "id": "u03-dove", "term": "dove", "translation": "कहाँ", "alternatives": ["कहां", "किधर"], "notes": "प्रश्नवाचक शब्द। dove + è मिलकर dov'è बनता है।" },
+        { "id": "u03-dov-e-il-bagno", "term": "Dov'è il bagno?", "translation": "बाथरूम कहाँ है?", "alternatives": ["बाथरूम कहां है?", "टॉयलेट कहाँ है?", "शौचालय कहाँ है?", "वॉशरूम कहाँ है?"], "notes": "il bagno = बाथरूम, शौचालय।" },
+        { "id": "u03-un-bar", "term": "un bar", "translation": "एक कैफ़े", "alternatives": ["एक कैफे", "कैफ़े", "एक बार", "एक कॉफ़ी बार"], "notes": "संज्ञा, पुल्लिंग। इटली का bar ज़्यादातर कैफ़े होता है। बहुवचन: i bar (कोई बदलाव नहीं)।" },
+        { "id": "u03-una-farmacia", "term": "una farmacia", "translation": "एक दवा की दुकान", "alternatives": ["दवा की दुकान", "एक फ़ार्मेसी", "फ़ार्मेसी", "एक केमिस्ट", "एक मेडिकल स्टोर", "मेडिकल स्टोर"], "notes": "संज्ञा, स्त्रीलिंग: la farmacia, le farmacie।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "खाली जगह भरें: ___ due bar qui. (यहाँ दो कैफ़े हैं।)", "choices": ["C'è", "Ci sono", "Dov'è"], "answer": 1 },
+        { "type": "translate", "prompt": "यहाँ एक दवा की दुकान है।", "direction": "to-target", "answers": ["c'è una farmacia qui", "qui c'è una farmacia"] },
+        { "type": "translate", "prompt": "Ci sono tre bar.", "direction": "to-source", "answers": ["तीन कैफ़े हैं", "तीन कैफे हैं", "तीन बार हैं", "वहाँ तीन कैफ़े हैं", "3 कैफ़े हैं", "3 कैफे हैं", "3 बार हैं"] },
+        { "type": "listen", "text": "Dov'è il bagno?", "answers": ["Dov'è il bagno?", "Dove è il bagno?"] },
+        { "type": "translate", "prompt": "बाथरूम कहाँ है?", "direction": "to-target", "answers": ["dov'è il bagno?", "dove è il bagno?"] },
+        { "type": "multiple-choice", "prompt": "\"non c'è\" का क्या मतलब है?", "choices": ["है", "नहीं है", "कहाँ है"], "answer": 1 },
+        { "type": "translate", "prompt": "C'è un bar qui?", "direction": "to-source", "answers": ["क्या यहाँ कोई कैफ़े है?", "क्या यहाँ एक कैफ़े है?", "यहाँ कोई कैफ़े है?", "यहाँ एक कैफ़े है?", "क्या यहाँ कोई कैफे है?", "क्या यहाँ एक कैफे है?", "क्या यहां कोई कैफ़े है?", "क्या यहाँ कोई बार है?"] },
+        { "type": "listen", "text": "Qui non c'è una farmacia.", "answers": ["Qui non c'è una farmacia."] }
+      ]
+    }
+  ]
+}

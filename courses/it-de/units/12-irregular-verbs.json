@@ -1,0 +1,105 @@
+{
+  "id": "12-irregular-verbs",
+  "title": "Wichtige unregelmäßige Verben",
+  "description": "Verwende andare, fare, volere, potere und dovere im Präsens.",
+  "lessons": [
+    {
+      "id": "andare",
+      "title": "Andare: gehen",
+      "intro": "Andare (gehen, auch fahren) ist unregelmäßig: vado, vai, va, andiamo, andate, vanno. Man benutzt a bei Städten (vado a Roma) und in bei Ländern und vielen Orten (vado in Italia, vado in banca). Andare gilt für jede Fortbewegung, zu Fuß wie mit Zug oder Auto. Italiener lassen io, tu usw. meist weg, weil die Verbendung schon zeigt, wer gemeint ist.",
+      "vocabulary": [
+        { "id": "u12-andare", "term": "andare", "translation": "gehen", "alternatives": ["fahren"], "notes": "Unregelmäßiges Verb." },
+        { "id": "u12-vado", "term": "vado", "translation": "ich gehe", "alternatives": ["ich fahre"], "notes": "io vado" },
+        { "id": "u12-vai", "term": "vai", "translation": "du gehst", "alternatives": ["du fährst"], "notes": "tu vai (informell, Singular)" },
+        { "id": "u12-va", "term": "va", "translation": "er geht", "alternatives": ["sie geht", "es geht", "Sie gehen", "er fährt", "sie fährt"], "notes": "lui, lei va; auch Höflichkeitsform Lei va (Sie gehen)." },
+        { "id": "u12-andiamo", "term": "andiamo", "translation": "wir gehen", "alternatives": ["wir fahren", "gehen wir", "lass uns gehen", "los geht's"], "notes": "noi andiamo. Andiamo! = Gehen wir! / Los!" },
+        { "id": "u12-andate", "term": "andate", "translation": "ihr geht", "alternatives": ["ihr fahrt"], "notes": "voi andate (ihr, Plural)" },
+        { "id": "u12-vanno", "term": "vanno", "translation": "sie gehen", "alternatives": ["sie fahren"], "notes": "loro vanno" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Welche Form bedeutet „ich gehe“?", "choices": ["vado", "vai", "va", "vanno"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Ergänze: „Marco ___ in banca.“ (Marco geht zur Bank.)", "choices": ["vado", "va", "andiamo"], "answer": 1 },
+        { "type": "translate", "prompt": "Ich fahre nach Rom.", "direction": "to-target", "answers": ["vado a Roma", "io vado a Roma"] },
+        { "type": "translate", "prompt": "Wir fahren nach Italien.", "direction": "to-target", "answers": ["andiamo in Italia", "noi andiamo in Italia"] },
+        { "type": "translate", "prompt": "Dove vai?", "direction": "to-source", "answers": ["wohin gehst du?", "wo gehst du hin?", "wohin fährst du?", "wo fährst du hin?"] },
+        { "type": "translate", "prompt": "Vanno al cinema stasera.", "direction": "to-source", "answers": ["sie gehen heute Abend ins Kino", "heute Abend gehen sie ins Kino"] },
+        { "type": "listen", "text": "Andiamo!", "answers": ["andiamo"] },
+        { "type": "listen", "text": "Domani vado a Milano in treno.", "answers": ["domani vado a Milano in treno"] }
+      ]
+    },
+    {
+      "id": "fare",
+      "title": "Fare: machen, tun",
+      "intro": "Fare bedeutet „machen“ oder „tun“: faccio, fai, fa, facciamo, fate, fanno. Es steckt in vielen Alltagsausdrücken: fare colazione (frühstücken), fare la spesa (Lebensmittel einkaufen) und fa caldo (es ist heiß).",
+      "vocabulary": [
+        { "id": "u12-fare", "term": "fare", "translation": "machen", "alternatives": ["tun"], "notes": "Unregelmäßiges Verb." },
+        { "id": "u12-faccio", "term": "faccio", "translation": "ich mache", "alternatives": ["ich tue"], "notes": "io faccio" },
+        { "id": "u12-fai", "term": "fai", "translation": "du machst", "alternatives": ["du tust"], "notes": "tu fai" },
+        { "id": "u12-fa", "term": "fa", "translation": "er macht", "alternatives": ["sie macht", "es macht", "er tut", "sie tut"], "notes": "lui, lei fa. Fa freddo = es ist kalt." },
+        { "id": "u12-facciamo", "term": "facciamo", "translation": "wir machen", "alternatives": ["wir tun", "machen wir", "lass uns machen"], "notes": "noi facciamo" },
+        { "id": "u12-fanno", "term": "fanno", "translation": "sie machen", "alternatives": ["sie tun"], "notes": "loro fanno. Für ihr: voi fate." },
+        { "id": "u12-faccio-colazione", "term": "faccio colazione", "translation": "ich frühstücke", "alternatives": ["ich esse Frühstück"], "notes": "Fare colazione = frühstücken." },
+        { "id": "u12-fare-la-spesa", "term": "fare la spesa", "translation": "Lebensmittel einkaufen", "alternatives": ["einkaufen", "einkaufen gehen", "den Einkauf machen"], "notes": "Für Kleidung usw.: fare shopping." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Was bedeutet „faccio colazione“?", "choices": ["ich frühstücke", "ich koche Kaffee", "ich gehe ins Café"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Ergänze: „Loro ___ una pausa.“ (Sie machen eine Pause.)", "choices": ["fa", "fanno", "fate", "facciamo"], "answer": 1 },
+        { "type": "translate", "prompt": "Was machst du?", "direction": "to-target", "answers": ["che cosa fai?", "cosa fai?", "che fai?", "che cosa stai facendo?", "cosa stai facendo?"] },
+        { "type": "translate", "prompt": "Wir kaufen samstags ein.", "direction": "to-target", "answers": ["facciamo la spesa il sabato", "noi facciamo la spesa il sabato", "il sabato facciamo la spesa"] },
+        { "type": "translate", "prompt": "Fa caldo.", "direction": "to-source", "answers": ["es ist heiß", "es ist warm"] },
+        { "type": "translate", "prompt": "Che lavoro fai?", "direction": "to-source", "answers": ["was arbeitest du?", "was machst du beruflich?", "was bist du von Beruf?", "was ist dein Beruf?"] },
+        { "type": "listen", "text": "Faccio colazione al bar.", "answers": ["faccio colazione al bar"] },
+        { "type": "listen", "text": "Che tempo fa?", "answers": ["che tempo fa?"] }
+      ]
+    },
+    {
+      "id": "volere",
+      "title": "Volere: wollen",
+      "intro": "Volere bedeutet „wollen“: voglio, vuoi, vuole, vogliamo, volete, vogliono. „Voglio“ klingt beim Bestellen genauso direkt wie „ich will“, darum sagt man in Geschäften und Cafés „vorrei“ (ich möchte).",
+      "vocabulary": [
+        { "id": "u12-volere", "term": "volere", "translation": "wollen", "notes": "Unregelmäßiges Verb." },
+        { "id": "u12-voglio", "term": "voglio", "translation": "ich will", "notes": "io voglio" },
+        { "id": "u12-vuoi", "term": "vuoi", "translation": "du willst", "alternatives": ["willst du?", "möchtest du?"], "notes": "tu vuoi. Vuoi un caffè? = Willst du einen Kaffee?" },
+        { "id": "u12-vuole", "term": "vuole", "translation": "er will", "alternatives": ["sie will", "es will", "Sie wollen"], "notes": "lui, lei vuole; auch Höflichkeitsform Lei vuole (Sie wollen)." },
+        { "id": "u12-vogliamo", "term": "vogliamo", "translation": "wir wollen", "notes": "noi vogliamo" },
+        { "id": "u12-vogliono", "term": "vogliono", "translation": "sie wollen", "notes": "loro vogliono. Für ihr: voi volete." },
+        { "id": "u12-vorrei", "term": "vorrei", "translation": "ich möchte", "alternatives": ["ich hätte gern", "ich hätte gerne", "ich würde gern"], "notes": "Höfliche Form (Konditional). Benutze sie in Geschäften und Cafés." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Wie bestellt man am höflichsten einen Kaffee?", "choices": ["voglio un caffè", "vorrei un caffè", "vuoi un caffè"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Ergänze: „I bambini ___ giocare.“ (Die Kinder wollen spielen.)", "choices": ["vuole", "vogliono", "voglio"], "answer": 1 },
+        { "type": "translate", "prompt": "Ich möchte einen Kaffee, bitte.", "direction": "to-target", "answers": ["vorrei un caffè, per favore", "vorrei un caffè, per piacere", "io vorrei un caffè, per favore"] },
+        { "type": "translate", "prompt": "Willst du ein Eis?", "direction": "to-target", "answers": ["vuoi un gelato?", "tu vuoi un gelato?", "vuole un gelato?"] },
+        { "type": "translate", "prompt": "Vogliamo andare al mare.", "direction": "to-source", "answers": ["wir wollen ans Meer", "wir wollen ans Meer fahren", "wir wollen ans Meer gehen", "wir wollen an den Strand", "wir wollen an den Strand gehen"] },
+        { "type": "translate", "prompt": "Che cosa vuoi?", "direction": "to-source", "answers": ["was willst du?", "was möchtest du?"] },
+        { "type": "listen", "text": "Vorrei due biglietti.", "answers": ["vorrei due biglietti", "vorrei 2 biglietti"] },
+        { "type": "listen", "text": "Voglio imparare l'italiano.", "answers": ["voglio imparare l'italiano"] }
+      ]
+    },
+    {
+      "id": "potere-dovere",
+      "title": "Potere und dovere: können und müssen",
+      "intro": "Auf potere (können, dürfen) und dovere (müssen) folgt wie im Deutschen ein Verb in der Grundform: posso entrare? (darf ich reinkommen?), devo andare (ich muss gehen). Potere: posso, puoi, può, possiamo, potete, possono. Dovere: devo, devi, deve, dobbiamo, dovete, devono.",
+      "vocabulary": [
+        { "id": "u12-potere", "term": "potere", "translation": "können", "alternatives": ["dürfen"], "notes": "Unregelmäßig: posso, puoi, può, possiamo, potete, possono." },
+        { "id": "u12-posso", "term": "posso", "translation": "ich kann", "alternatives": ["kann ich?", "darf ich?", "ich darf"], "notes": "Posso entrare? = Darf ich reinkommen?" },
+        { "id": "u12-puoi", "term": "puoi", "translation": "du kannst", "alternatives": ["kannst du?"], "notes": "tu puoi. Formell: Lei può." },
+        { "id": "u12-puo", "term": "può", "translation": "er kann", "alternatives": ["sie kann", "es kann", "Sie können"], "notes": "Mit ò geschrieben. Auch Höflichkeitsform (Sie können)." },
+        { "id": "u12-dovere", "term": "dovere", "translation": "müssen", "alternatives": ["sollen"], "notes": "Unregelmäßig: devo, devi, deve, dobbiamo, dovete, devono. Bedeutet auch schulden." },
+        { "id": "u12-devo", "term": "devo", "translation": "ich muss", "alternatives": ["ich soll"], "notes": "io devo" },
+        { "id": "u12-deve", "term": "deve", "translation": "er muss", "alternatives": ["sie muss", "Sie müssen"], "notes": "lui, lei deve; auch Höflichkeitsform Lei deve." },
+        { "id": "u12-dobbiamo", "term": "dobbiamo", "translation": "wir müssen", "alternatives": ["wir sollen"], "notes": "noi dobbiamo" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Was bedeutet „Posso entrare?“", "choices": ["Darf ich reinkommen?", "Ich muss hineingehen.", "Willst du reinkommen?"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "Ergänze: „Noi ___ studiare.“ (Wir müssen lernen.)", "choices": ["devo", "dobbiamo", "devono"], "answer": 1 },
+        { "type": "translate", "prompt": "Ich muss gehen.", "direction": "to-target", "answers": ["devo andare", "io devo andare", "devo andare via"] },
+        { "type": "translate", "prompt": "Kannst du mir helfen?", "direction": "to-target", "answers": ["puoi aiutarmi?", "mi puoi aiutare?", "tu puoi aiutarmi?", "può aiutarmi?", "mi può aiutare?"] },
+        { "type": "translate", "prompt": "Dobbiamo partire domani.", "direction": "to-source", "answers": ["wir müssen morgen abreisen", "wir müssen morgen abfahren", "wir müssen morgen los", "wir müssen morgen losfahren", "morgen müssen wir abreisen"] },
+        { "type": "translate", "prompt": "Non posso venire stasera.", "direction": "to-source", "answers": ["ich kann heute Abend nicht kommen", "heute Abend kann ich nicht kommen"] },
+        { "type": "listen", "text": "Posso pagare con la carta?", "answers": ["posso pagare con la carta?"] },
+        { "type": "listen", "text": "Devo andare.", "answers": ["devo andare"] }
+      ]
+    }
+  ]
+}

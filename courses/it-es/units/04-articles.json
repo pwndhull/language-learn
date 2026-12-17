@@ -1,0 +1,107 @@
+{
+  "id": "04-articles",
+  "title": "Sustantivos y artículos",
+  "description": "Sustantivos masculinos y femeninos, las palabras para \"el/la\" y \"un/una\", y cómo formar el plural.",
+  "lessons": [
+    {
+      "id": "gender",
+      "title": "Masculino y femenino",
+      "intro": "Como en español, todo sustantivo italiano es masculino o femenino. La mayoría de los que terminan en -o son masculinos (libro) y la mayoría de los que terminan en -a son femeninos (casa). Los que terminan en -e pueden ser de cualquiera de los dos, así que apréndelos junto con su artículo: il cane, la notte. A veces el género no coincide con el español, por eso conviene fijarse en el artículo.",
+      "vocabulary": [
+        { "id": "u04-libro", "term": "libro", "translation": "libro", "notes": "Sustantivo masculino: il libro, i libri." },
+        { "id": "u04-casa", "term": "casa", "translation": "casa", "alternatives": ["hogar"], "notes": "Sustantivo femenino: la casa, le case. A casa = en casa." },
+        { "id": "u04-ragazzo", "term": "ragazzo", "translation": "chico", "alternatives": ["muchacho", "joven", "novio"], "notes": "Sustantivo masculino: il ragazzo, i ragazzi." },
+        { "id": "u04-ragazza", "term": "ragazza", "translation": "chica", "alternatives": ["muchacha", "joven", "novia"], "notes": "Sustantivo femenino: la ragazza, le ragazze." },
+        { "id": "u04-cane", "term": "cane", "translation": "perro", "notes": "Sustantivo masculino: il cane, i cani." },
+        { "id": "u04-pane", "term": "pane", "translation": "pan", "notes": "Sustantivo masculino: il pane." },
+        { "id": "u04-notte", "term": "notte", "translation": "noche", "notes": "Sustantivo femenino: la notte, le notti." },
+        { "id": "u04-chiave", "term": "chiave", "translation": "llave", "alternatives": ["clave"], "notes": "Sustantivo femenino: la chiave, le chiavi." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué sustantivo es femenino?", "choices": ["libro", "casa", "cane", "ragazzo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Todos estos sustantivos terminan en -e. ¿Cuál es masculino?", "choices": ["notte", "chiave", "pane"], "answer": 2 },
+        { "type": "translate", "prompt": "il ragazzo e la ragazza", "direction": "to-source", "answers": ["el chico y la chica", "el muchacho y la muchacha"] },
+        { "type": "translate", "prompt": "la casa", "direction": "to-target", "answers": ["la casa"] },
+        { "type": "listen", "text": "il libro", "answers": ["il libro"] },
+        { "type": "translate", "prompt": "el perro", "direction": "to-target", "answers": ["il cane"] },
+        { "type": "translate", "prompt": "la chiave", "direction": "to-source", "answers": ["la llave"] },
+        { "type": "listen", "text": "La ragazza ha la chiave.", "answers": ["La ragazza ha la chiave."] }
+      ]
+    },
+    {
+      "id": "definite-articles",
+      "title": "El, la: il, la, l', lo",
+      "intro": "Los sustantivos masculinos llevan il, pero lo delante de s + consonante (lo studente) o de z (lo zaino). Los femeninos llevan la. Delante de vocal, lo y la se acortan a l': l'amico, l'acqua.",
+      "vocabulary": [
+        { "id": "u04-il-treno", "term": "il treno", "translation": "el tren", "notes": "Sustantivo masculino: il treno, i treni." },
+        { "id": "u04-la-pizza", "term": "la pizza", "translation": "la pizza", "notes": "Sustantivo femenino: la pizza, le pizze." },
+        { "id": "u04-il-gelato", "term": "il gelato", "translation": "el helado", "notes": "Sustantivo masculino: il gelato, i gelati." },
+        { "id": "u04-l-amico", "term": "l'amico", "translation": "el amigo", "notes": "Sustantivo masculino: l'amico, gli amici. l' porque amico empieza por vocal." },
+        { "id": "u04-l-amica", "term": "l'amica", "translation": "la amiga", "notes": "Sustantivo femenino: l'amica, le amiche." },
+        { "id": "u04-l-acqua", "term": "l'acqua", "translation": "el agua", "alternatives": ["agua"], "notes": "Sustantivo femenino: l'acqua. En español se dice \"el agua\", pero en italiano es la (l')." },
+        { "id": "u04-lo-studente", "term": "lo studente", "translation": "el estudiante", "alternatives": ["el alumno"], "notes": "Sustantivo masculino: lo studente, gli studenti. Lo por s + consonante. Una estudiante es la studentessa." },
+        { "id": "u04-lo-zaino", "term": "lo zaino", "translation": "la mochila", "notes": "Sustantivo masculino: lo zaino, gli zaini. Lo por la z. Ojo: masculino en italiano, femenino en español." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Qué artículo va con \"studente\"?", "choices": ["il", "lo", "la", "l'"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "¿Qué artículo va con \"acqua\"?", "choices": ["la", "l'", "lo"], "answer": 1 },
+        { "type": "translate", "prompt": "el tren", "direction": "to-target", "answers": ["il treno"] },
+        { "type": "translate", "prompt": "lo zaino", "direction": "to-source", "answers": ["la mochila"] },
+        { "type": "listen", "text": "l'amico e l'amica", "answers": ["l'amico e l'amica"] },
+        { "type": "translate", "prompt": "el helado y la pizza", "direction": "to-target", "answers": ["il gelato e la pizza"] },
+        { "type": "translate", "prompt": "Lo studente ha fame.", "direction": "to-source", "answers": ["el estudiante tiene hambre", "el alumno tiene hambre"] },
+        { "type": "listen", "text": "Dov'è lo zaino?", "answers": ["Dov'è lo zaino?", "Dove è lo zaino?"] }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "Plurales: i, gli, le",
+      "intro": "El plural no se forma con -s: -o y -e pasan a -i, y -a pasa a -e: libro, libri; cane, cani; casa, case. Il pasa a i, lo y l' masculino pasan a gli, y la y l' femenino pasan a le: i libri, gli studenti, le amiche.",
+      "vocabulary": [
+        { "id": "u04-i-libri", "term": "i libri", "translation": "los libros", "notes": "Plural de il libro." },
+        { "id": "u04-le-case", "term": "le case", "translation": "las casas", "alternatives": ["los hogares"], "notes": "Plural de la casa." },
+        { "id": "u04-i-cani", "term": "i cani", "translation": "los perros", "notes": "Plural de il cane: -e pasa a -i." },
+        { "id": "u04-le-chiavi", "term": "le chiavi", "translation": "las llaves", "notes": "Plural de la chiave. Los femeninos en -e también terminan en -i." },
+        { "id": "u04-gli-amici", "term": "gli amici", "translation": "los amigos", "notes": "Plural de l'amico. También para un grupo mixto de amigos, como en español." },
+        { "id": "u04-le-amiche", "term": "le amiche", "translation": "las amigas", "notes": "Plural de l'amica. La h mantiene el sonido duro de k." },
+        { "id": "u04-gli-studenti", "term": "gli studenti", "translation": "los estudiantes", "alternatives": ["los alumnos"], "notes": "Plural de lo studente." },
+        { "id": "u04-gli-zaini", "term": "gli zaini", "translation": "las mochilas", "notes": "Plural de lo zaino." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es el plural de \"il ragazzo\"?", "choices": ["i ragazzi", "gli ragazzi", "le ragazze", "i ragazzo"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "¿Cuál es el plural de \"lo studente\"?", "choices": ["i studenti", "gli studenti", "le studenti"], "answer": 1 },
+        { "type": "translate", "prompt": "las casas", "direction": "to-target", "answers": ["le case"] },
+        { "type": "translate", "prompt": "le chiavi", "direction": "to-source", "answers": ["las llaves"] },
+        { "type": "listen", "text": "gli amici e le amiche", "answers": ["gli amici e le amiche"] },
+        { "type": "translate", "prompt": "Los perros tienen hambre.", "direction": "to-target", "answers": ["i cani hanno fame"] },
+        { "type": "translate", "prompt": "Ci sono tre pizze e due gelati.", "direction": "to-source", "answers": ["hay tres pizzas y dos helados", "hay 3 pizzas y 2 helados"] },
+        { "type": "listen", "text": "Dove sono le chiavi?", "answers": ["Dove sono le chiavi?"] }
+      ]
+    },
+    {
+      "id": "indefinite-articles",
+      "title": "Un, una: un, una, uno, un'",
+      "intro": "Para \"un\" o \"una\", los sustantivos masculinos llevan un, o uno delante de s + consonante o de z: uno studente, uno zaino. Los femeninos llevan una, que se convierte en un' delante de vocal: un'amica. El masculino un nunca lleva apóstrofo: un amico.",
+      "vocabulary": [
+        { "id": "u04-un-caffe", "term": "un caffè", "translation": "un café", "alternatives": ["un expreso", "un espresso", "un café solo"], "notes": "Sustantivo masculino: il caffè, i caffè (no cambia en plural). En Italia un caffè es un expreso." },
+        { "id": "u04-una-birra", "term": "una birra", "translation": "una cerveza", "notes": "Sustantivo femenino: la birra, le birre." },
+        { "id": "u04-un-amico", "term": "un amico", "translation": "un amigo", "notes": "Sin apóstrofo: el masculino un no cambia delante de vocal." },
+        { "id": "u04-un-amica", "term": "un'amica", "translation": "una amiga", "notes": "Con apóstrofo, porque una pierde la a delante de vocal." },
+        { "id": "u04-uno-studente", "term": "uno studente", "translation": "un estudiante", "alternatives": ["un alumno"], "notes": "Uno delante de s + consonante." },
+        { "id": "u04-uno-zaino", "term": "uno zaino", "translation": "una mochila", "notes": "Uno delante de z." },
+        { "id": "u04-una-mela", "term": "una mela", "translation": "una manzana", "notes": "Sustantivo femenino: la mela, le mele." },
+        { "id": "u04-un-arancia", "term": "un'arancia", "translation": "una naranja", "notes": "Sustantivo femenino: l'arancia, le arance." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "¿Cuál es correcto para \"una mochila\"?", "choices": ["un zaino", "uno zaino", "una zaino"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "¿Cuál es correcto para \"una amiga\"?", "choices": ["un amica", "un'amica", "uno amica"], "answer": 1 },
+        { "type": "translate", "prompt": "un café, por favor", "direction": "to-target", "answers": ["un caffè, per favore", "un caffè, per piacere", "un caffè, per cortesia"] },
+        { "type": "translate", "prompt": "una birra e una mela", "direction": "to-source", "answers": ["una cerveza y una manzana"] },
+        { "type": "listen", "text": "un amico e un'amica", "answers": ["un amico e un'amica"] },
+        { "type": "translate", "prompt": "Aquí hay un estudiante.", "direction": "to-target", "answers": ["c'è uno studente qui", "qui c'è uno studente"] },
+        { "type": "translate", "prompt": "Ho un'arancia.", "direction": "to-source", "answers": ["tengo una naranja", "yo tengo una naranja"] },
+        { "type": "listen", "text": "Una birra e un caffè, per favore.", "answers": ["Una birra e un caffè, per favore."] }
+      ]
+    }
+  ]
+}

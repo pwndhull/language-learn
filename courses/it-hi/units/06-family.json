@@ -1,0 +1,82 @@
+{
+  "id": "06-family",
+  "title": "परिवार",
+  "description": "अपने परिवार के लोगों के नाम लें, बताएँ कि वे किसके हैं, और उनका वर्णन करें।",
+  "lessons": [
+    {
+      "id": "family-members",
+      "title": "परिवार के सदस्य",
+      "intro": "परिवार के कई शब्दों का अंत बदलता है: पुरुष के लिए -o और स्त्री के लिए -a, जैसे figlio (बेटा) और figlia (बेटी), nonno और nonna। हिंदी के उलट, इतालवी में दादा और नाना (और दादी और नानी) के लिए एक ही शब्द है। पुल्लिंग बहुवचन मिले-जुले समूह के लिए भी चलता है: i figli का मतलब बेटे और बेटियाँ दोनों हो सकता है, i nonni का मतलब दादा-दादी या नाना-नानी।",
+      "vocabulary": [
+        { "id": "u06-madre", "term": "madre", "translation": "माँ", "alternatives": ["मां", "माता", "मम्मी"], "notes": "स्त्रीलिंग संज्ञा (la madre)। अनौपचारिक: mamma = मम्मी।" },
+        { "id": "u06-padre", "term": "padre", "translation": "पिता", "alternatives": ["पिताजी", "पापा", "बाप"], "notes": "पुल्लिंग संज्ञा (il padre)। अनौपचारिक: papà = पापा।" },
+        { "id": "u06-fratello", "term": "fratello", "translation": "भाई", "notes": "पुल्लिंग। बहुवचन fratelli का मतलब भाई, या भाई-बहन हो सकता है।" },
+        { "id": "u06-sorella", "term": "sorella", "translation": "बहन", "notes": "स्त्रीलिंग। बहुवचन: sorelle।" },
+        { "id": "u06-figlio", "term": "figlio", "translation": "बेटा", "alternatives": ["पुत्र"], "notes": "पुल्लिंग। बहुवचन figli = बेटे, या बच्चे (संतान)।" },
+        { "id": "u06-figlia", "term": "figlia", "translation": "बेटी", "alternatives": ["पुत्री"], "notes": "स्त्रीलिंग। बहुवचन: figlie।" },
+        { "id": "u06-nonno", "term": "nonno", "translation": "दादा", "alternatives": ["नाना", "दादाजी", "नानाजी"], "notes": "पुल्लिंग। दादा और नाना दोनों। I nonni = दादा-दादी या नाना-नानी।" },
+        { "id": "u06-nonna", "term": "nonna", "translation": "दादी", "alternatives": ["नानी", "दादीजी", "नानीजी"], "notes": "स्त्रीलिंग। दादी और नानी दोनों। बहुवचन: nonne।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"बहन\" के लिए कौन-सा शब्द है?", "choices": ["fratello", "sorella", "figlia", "nonna"], "answer": 1 },
+        { "type": "translate", "prompt": "il padre e la madre", "direction": "to-source", "answers": ["पिता और माँ", "पिता और मां", "पिता और माता", "पिताजी और माँ", "पापा और मम्मी"] },
+        { "type": "translate", "prompt": "एक भाई और एक बहन", "direction": "to-target", "answers": ["un fratello e una sorella"] },
+        { "type": "listen", "text": "Il nonno e la nonna.", "answers": ["il nonno e la nonna"] },
+        { "type": "multiple-choice", "prompt": "\"figlio\" का क्या मतलब है?", "choices": ["बेटी", "बेटा", "पिता", "पोता"], "answer": 1 },
+        { "type": "translate", "prompt": "दादा-दादी / नाना-नानी (the के साथ)", "direction": "to-target", "answers": ["i nonni"] },
+        { "type": "translate", "prompt": "ho una figlia e un figlio", "direction": "to-source", "answers": ["मेरी एक बेटी और एक बेटा है", "मेरे एक बेटी और एक बेटा है", "मेरी एक बेटी है और एक बेटा", "मेरे पास एक बेटी और एक बेटा है"] },
+        { "type": "listen", "text": "Ho due fratelli.", "answers": ["ho due fratelli", "ho 2 fratelli"] }
+      ]
+    },
+    {
+      "id": "my-family",
+      "title": "मेरा परिवार",
+      "intro": "एक अकेले रिश्तेदार के साथ उपपद नहीं लगाया जाता: mio padre, mia sorella, tuo fratello। बहुवचन में उपपद वापस आ जाता है: i miei genitori, le mie sorelle। Suo और sua का मतलब \"उसका / उसकी\" है, और ये रिश्तेदार के लिंग से मेल खाते हैं, मालिक से नहीं, बिल्कुल हिंदी की तरह: sua madre = उसकी माँ, चाहे वह किसी लड़के की माँ हो या लड़की की।",
+      "vocabulary": [
+        { "id": "u06-mio-padre", "term": "mio padre", "translation": "मेरे पिता", "alternatives": ["मेरे पिताजी", "मेरे पापा"], "notes": "mio = मेरा (पुल्लिंग)। एक अकेले रिश्तेदार के साथ उपपद नहीं लगता।" },
+        { "id": "u06-mia-madre", "term": "mia madre", "translation": "मेरी माँ", "alternatives": ["मेरी मां", "मेरी माता", "मेरी मम्मी"], "notes": "mia = मेरी (स्त्रीलिंग)। लेकिन mamma के साथ उपपद रहता है: la mia mamma।" },
+        { "id": "u06-tuo-fratello", "term": "tuo fratello", "translation": "तुम्हारा भाई", "alternatives": ["तेरा भाई"], "notes": "tuo = तुम्हारा (अनौपचारिक, पुल्लिंग)।" },
+        { "id": "u06-tua-sorella", "term": "tua sorella", "translation": "तुम्हारी बहन", "alternatives": ["तेरी बहन"], "notes": "tua = तुम्हारी (अनौपचारिक, स्त्रीलिंग)।" },
+        { "id": "u06-suo-marito", "term": "suo marito", "translation": "उसका पति", "alternatives": ["उसके पति", "आपके पति"], "notes": "marito = पति। suo, marito से मेल खाता है, मालिक से नहीं। बड़े S वाला Suo = औपचारिक \"आपका\"।" },
+        { "id": "u06-sua-moglie", "term": "sua moglie", "translation": "उसकी पत्नी", "alternatives": ["उसकी बीवी", "आपकी पत्नी"], "notes": "moglie = पत्नी (स्त्रीलिंग, बहुवचन mogli)। sua, moglie से मेल खाता है।" },
+        { "id": "u06-i-miei-genitori", "term": "i miei genitori", "translation": "मेरे माता-पिता", "alternatives": ["मेरे माता पिता", "मेरे मम्मी-पापा", "मेरे माँ-बाप"], "notes": "बहुवचन, इसलिए उपपद रहता है: i miei (पुल्लिंग), le mie (स्त्रीलिंग)।" },
+        { "id": "u06-la-mia-famiglia", "term": "la mia famiglia", "translation": "मेरा परिवार", "alternatives": ["मेरी फ़ैमिली"], "notes": "famiglia कोई एक रिश्तेदार नहीं है, इसलिए उपपद रहता है।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"मेरी माँ\" कैसे कहते हैं?", "choices": ["la mia madre", "mia madre", "mio madre"], "answer": 1 },
+        { "type": "translate", "prompt": "मेरे पिता", "direction": "to-target", "answers": ["mio padre"] },
+        { "type": "translate", "prompt": "tua sorella", "direction": "to-source", "answers": ["तुम्हारी बहन", "तेरी बहन"] },
+        { "type": "multiple-choice", "prompt": "खाली जगह भरें: \"___ genitori\" (मेरे माता-पिता)", "choices": ["i miei", "mie", "miei"], "answer": 0 },
+        { "type": "listen", "text": "Sua moglie è italiana.", "answers": ["sua moglie è italiana"] },
+        { "type": "translate", "prompt": "तुम्हारा भाई और मेरी बहन", "direction": "to-target", "answers": ["tuo fratello e mia sorella"] },
+        { "type": "translate", "prompt": "suo marito si chiama Marco", "direction": "to-source", "answers": ["उसके पति का नाम मार्को है", "उसके पति का नाम Marco है", "उसके पति को मार्को कहते हैं", "उसके पति को Marco कहते हैं"] },
+        { "type": "listen", "text": "La mia famiglia è piccola.", "answers": ["la mia famiglia è piccola"] }
+      ]
+    },
+    {
+      "id": "describing-people",
+      "title": "लोगों का वर्णन करना",
+      "intro": "हिंदी की तरह इतालवी विशेषण भी व्यक्ति के लिंग से मेल खाते हैं: पुरुष के लिए alto (लंबा), स्त्री के लिए alta (लंबी)। -e पर खत्म होने वाले विशेषण, जैसे giovane, दोनों के लिए एक जैसे रहते हैं। किसी का वर्णन करने के लिए è (है) इस्तेमाल करें: mio padre è alto (मेरे पिता लंबे हैं)।",
+      "vocabulary": [
+        { "id": "u06-alto", "term": "alto", "translation": "लंबा", "alternatives": ["ऊँचा", "ऊंचा"], "notes": "विशेषण। स्त्रीलिंग: alta। बहुवचन: alti, alte।" },
+        { "id": "u06-basso", "term": "basso", "translation": "नाटा", "alternatives": ["छोटे कद का", "छोटा", "ठिगना", "नीचा"], "notes": "विशेषण, कद के लिए। स्त्रीलिंग: bassa।" },
+        { "id": "u06-simpatico", "term": "simpatico", "translation": "मिलनसार", "alternatives": ["अच्छा", "प्यारा", "खुशमिज़ाज", "दोस्ताना"], "notes": "अंग्रेज़ी \"sympathetic\" (सहानुभूति रखने वाला) नहीं। स्त्रीलिंग: simpatica। बहुवचन: simpatici, simpatiche।" },
+        { "id": "u06-giovane", "term": "giovane", "translation": "जवान", "alternatives": ["युवा", "नौजवान", "कम उम्र का"], "notes": "पुल्लिंग और स्त्रीलिंग में एक जैसा। बहुवचन: giovani।" },
+        { "id": "u06-anziano", "term": "anziano", "translation": "बुज़ुर्ग", "alternatives": ["बुजुर्ग", "बूढ़ा", "वृद्ध"], "notes": "बड़ी उम्र के लोगों के लिए विनम्र शब्द। स्त्रीलिंग: anziana।" },
+        { "id": "u06-e-verb", "term": "è", "translation": "है", "alternatives": ["वह है", "वो है", "यह है"], "notes": "essere (होना) से। accent के साथ इसका मतलब \"है\"; बिना accent वाले e का मतलब \"और\"।" },
+        { "id": "u06-sono", "term": "sono", "translation": "हैं", "alternatives": ["वे हैं", "मैं हूँ", "हूँ"], "notes": "essere से: io sono = मैं हूँ, loro sono = वे हैं।" },
+        { "id": "u06-molto", "term": "molto", "translation": "बहुत", "alternatives": ["काफ़ी", "बहुत ज़्यादा"], "notes": "विशेषण से पहले इसका मतलब \"बहुत\" है और यह कभी नहीं बदलता: molto alta।" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "\"simpatico\" का क्या मतलब है?", "choices": ["मिलनसार", "सहानुभूति रखने वाला", "थका हुआ", "नाटा"], "answer": 0 },
+        { "type": "translate", "prompt": "मेरी बहन लंबी है", "direction": "to-target", "answers": ["mia sorella è alta"] },
+        { "type": "translate", "prompt": "mio nonno è anziano", "direction": "to-source", "answers": ["मेरे दादा बुज़ुर्ग हैं", "मेरे दादा बुजुर्ग हैं", "मेरे दादा बूढ़े हैं", "मेरे नाना बुज़ुर्ग हैं", "मेरे नाना बुजुर्ग हैं", "मेरे नाना बूढ़े हैं", "मेरे दादाजी बुज़ुर्ग हैं", "मेरे दादाजी बूढ़े हैं", "मेरे नानाजी बुज़ुर्ग हैं", "मेरे नानाजी बूढ़े हैं"] },
+        { "type": "listen", "text": "Mia madre è molto simpatica.", "answers": ["mia madre è molto simpatica"] },
+        { "type": "multiple-choice", "prompt": "सही रूप चुनें: \"Mia figlia è ___\" (लंबी)", "choices": ["alto", "alta", "alti"], "answer": 1 },
+        { "type": "translate", "prompt": "मेरा भाई जवान है", "direction": "to-target", "answers": ["mio fratello è giovane"] },
+        { "type": "translate", "prompt": "i miei genitori sono simpatici", "direction": "to-source", "answers": ["मेरे माता-पिता मिलनसार हैं", "मेरे माता पिता मिलनसार हैं", "मेरे माता-पिता अच्छे हैं", "मेरे माता पिता अच्छे हैं", "मेरे माता-पिता प्यारे हैं", "मेरे माता-पिता खुशमिज़ाज हैं", "मेरे मम्मी-पापा अच्छे हैं", "मेरे मम्मी-पापा मिलनसार हैं", "मेरे माँ-बाप अच्छे हैं"] },
+        { "type": "listen", "text": "Suo padre è basso.", "answers": ["suo padre è basso"] }
+      ]
+    }
+  ]
+}

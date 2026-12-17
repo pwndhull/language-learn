@@ -5,18 +5,30 @@ Italian) is an open source language learning platform. It starts with Italian
 for English speakers and is built so anyone can add a new language by writing
 content files, without touching code.
 
-## Status
+Try it: **https://pwndhull.github.io/language-learn/**
 
-Early days. What works today:
+## What you get
 
-- A web app (phone and desktop) where you pick the language you speak and the one you want to learn
-- A course format where each language is a folder of JSON files
-- A sample Italian A1 unit (greetings)
-- Automatic checks that catch mistakes in course files
-- Listen to pronunciation: tap 🔊 next to any word or sentence, or play a whole lesson, at normal or slow speed. It uses the voices already on your phone or computer, so it needs no server or account
+- **Courses:** Italian A1 for speakers of English, Spanish, French, German,
+  Portuguese and Hindi. Twelve hand-written units (greetings, numbers, essere
+  and avere, articles, café, family, time, -are verbs, questions, colours,
+  travel, irregular verbs) plus real sentences from Tatoeba.
+- **Practice:** multiple choice, translation both ways, typing or word tiles,
+  listening, and match-the-pairs. Answers forgive missing accents and small typos.
+  Wrong answers come back once before the end.
+- **Spaced review:** every word you learn gets a review schedule, so it comes
+  back just before you'd forget it.
+- **Progress:** XP, a daily goal, day streaks, stars per lesson, a weekly chart
+  and a word list with how well you know each word.
+- **Pronunciation:** tap 🔊 on any word or sentence, at normal or slow speed,
+  using the voices already on your device.
+- **Works offline and installs like an app** (PWA). No account, no ads, no
+  tracking: progress stays in your browser, with backup and restore in Settings.
+- **The app speaks your language:** the interface is in English, Spanish,
+  French, German, Portuguese and Hindi.
+- Mobile-first, keyboard friendly, light and dark themes.
 
-Coming next: interactive practice with spaced repetition review, the full
-Italian A1 course, a public site, and a contributor guide.
+Want to help? Read the [contributor guide](CONTRIBUTING.md).
 
 ## Run it locally
 
@@ -47,8 +59,11 @@ The app finds every folder automatically. The full format, with every field
 explained, is in [`src/course/types.ts`](src/course/types.ts).
 
 Exercise types: `multiple-choice`, `translate` (either direction) and `listen`.
+The app also builds practice questions from each lesson's vocabulary.
 
 ### Adding a language
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. In short:
 
 1. Copy `courses/it-en` to a new folder, such as `courses/es-en`.
 2. Edit `course.json` (set `id` to the folder name) and the unit files.
@@ -62,9 +77,13 @@ Courses use openly licensed material only, and every item keeps its credit.
 | Source | What it gives us | License |
 | --- | --- | --- |
 | [Tatoeba](https://tatoeba.org) | Real sentences with human translations in 400+ languages, so any "I speak X, I want to learn Y" pair can have a course | CC BY 2.0 FR |
-| [FSI courses](https://www.fsi-language-courses.org/fsi-italian-language-courses/) (US Foreign Service Institute) | Structured courses with audio, including Italian; planned for grammar units | Public domain |
-| [Wiktionary](https://www.wiktionary.org) via [Kaikki](https://kaikki.org) | Word definitions, gender, conjugations; planned for vocabulary notes | CC BY-SA 4.0 |
-| Hand-written lessons in this repo | Greetings and grammar explanations | CC BY-SA 4.0 |
+| Hand-written lessons in this repo | The 12 beginner units, grammar notes and exercises | CC BY-SA 4.0 |
+
+Other open sources that suit future units: the public domain
+[FSI courses](https://www.fsi-language-courses.org/fsi-italian-language-courses/)
+(structured lessons with audio) and [Wiktionary](https://www.wiktionary.org)
+data via [Kaikki](https://kaikki.org) (CC BY-SA 4.0) for vocabulary notes.
+They are not imported yet; see the contributor guide if you'd like to help.
 
 Material under a non-commercial license (for example CC BY-NC) is not used,
 because it can't be combined with this project's CC BY-SA content.
@@ -80,7 +99,10 @@ npm run validate
 
 This writes `courses/it-en/units/tatoeba-*.json` (and so on), keeps any
 hand-written units, and records the Tatoeba sentence ids and contributor
-names on every item.
+names on every item. For a language pair with few direct translations, add
+`--via en` to link through English (marked as indirect on each item).
+You can also run the **Import Tatoeba** workflow from the Actions tab on
+GitHub, which opens a branch with the new units.
 
 ## License
 
