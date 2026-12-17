@@ -8,7 +8,7 @@
  *
  * Bump VERSION to drop every old cache on the next visit.
  */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = `lingua-aperta-${VERSION}`;
 
 // Paths are relative to this file, so the app works under /language-learn/.
@@ -56,7 +56,9 @@ function store(request, response) {
 
 async function networkFirstPage(request) {
   try {
-    const response = await fetch(request);
+    // Ask the server whether the page changed, so a new release shows on the next visit
+    // instead of waiting for the browser's own cache to expire.
+    const response = await fetch(request.url, { cache: "no-cache", credentials: "same-origin" });
     // Keep the newest index.html so the app shell still opens offline.
     if (response.ok) {
       const copy = response.clone();
