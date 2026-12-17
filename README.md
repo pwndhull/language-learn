@@ -13,6 +13,7 @@ Early days. What works today:
 - A course format where each language is a folder of JSON files
 - A sample Italian A1 unit (greetings)
 - Automatic checks that catch mistakes in course files
+- Listen to pronunciation: tap 🔊 next to any word or sentence, or play a whole lesson, at normal or slow speed. It uses the voices already on your phone or computer, so it needs no server or account
 
 Coming next: interactive practice with spaced repetition review, the full
 Italian A1 course, a public site, and a contributor guide.

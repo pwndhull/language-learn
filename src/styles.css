@@ -45,3 +45,18 @@ main { max-width: 56rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .attribution a { color: var(--muted); }
 .credits { font-size: 0.875rem; margin-top: 2rem; }
 @media (max-width: 30rem) { .picker { grid-template-columns: 1fr; } }
+.term { display: inline-flex; align-items: center; gap: 0.4rem; }
+.speak { flex: none; display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border-radius: 50%; border: 1px solid var(--border); background: var(--card); color: var(--accent); cursor: pointer; touch-action: manipulation; }
+.speak:hover, .speak:focus-visible { border-color: var(--accent); }
+.speak.speaking { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.speak.speaking .waves { animation: speak-pulse 0.9s ease-in-out infinite; }
+@keyframes speak-pulse { 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .speak.speaking .waves { animation: none; } }
+.listen-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
+.listen-bar .button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.slow-toggle { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.slow-toggle input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
+.vocab tr.playing td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.voice-help { margin: 0 0 1rem; font-size: 0.95rem; }
+.voice-help summary { cursor: pointer; }
+.voice-help ul { padding-left: 1.25rem; }
