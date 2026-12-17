@@ -104,7 +104,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 999px; }
 .stat dt { font-size: 0.75rem; color: var(--muted); font-weight: 600; }
 .stat dd { margin: 0; font-size: 1.35rem; font-weight: 800; }
 .goal { margin: 0.5rem 0; }
-.goal-label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 0.3rem; }
+.goal-label { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); margin-bottom: 0.3rem; }
 .stars { color: var(--border); letter-spacing: 0.05em; white-space: nowrap; }
 .stars .on { color: var(--gold); }
 

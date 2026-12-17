@@ -119,6 +119,7 @@ export const en = {
   "fb.wrong": "Not quite. The answer is:",
   "fb.matchMistakes": "Done, with a few wrong taps. These pairs will come back later.",
   "fb.again": "You'll see this one again before the end.",
+  "q.retry": "Another try at one you missed.",
 
   // Results
   "res.lessonDone": "Lesson complete!",
