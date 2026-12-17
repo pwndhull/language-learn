@@ -1,0 +1,663 @@
+{
+  "id": "tatoeba-04",
+  "title": "Everyday sentences 4",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-16",
+      "title": "Phrases 16",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4585606",
+          "term": "Io cado.",
+          "translation": "Je tombe.",
+          "attribution": "Tatoeba #4585606 by Guybrush88; translation #1153650 by Wittydev",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4585606"
+        },
+        {
+          "id": "tatoeba-4585726",
+          "term": "In auto!",
+          "translation": "En voiture !",
+          "attribution": "Tatoeba #4585726 by Guybrush88; translation #2941478 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4585726"
+        },
+        {
+          "id": "tatoeba-4590744",
+          "term": "Lo beva!",
+          "translation": "Buvez-le !",
+          "attribution": "Tatoeba #4590744 by Guybrush88; translation #3645542 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4590744"
+        },
+        {
+          "id": "tatoeba-4590753",
+          "term": "Tu bevi?",
+          "translation": "Bois-tu ?",
+          "attribution": "Tatoeba #4590753 by Guybrush88; translation #3645591 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4590753"
+        },
+        {
+          "id": "tatoeba-4591755",
+          "term": "Io sudo.",
+          "translation": "Je transpire.",
+          "attribution": "Tatoeba #4591755 by Guybrush88; translation #3630496 by LdjuherTaqvaylit",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4591755"
+        },
+        {
+          "id": "tatoeba-4594842",
+          "term": "Si lava.",
+          "translation": "Il se lave.",
+          "attribution": "Tatoeba #4594842 by Guybrush88; translation #458200 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4594842"
+        },
+        {
+          "id": "tatoeba-4596545",
+          "term": "Mai più.",
+          "translation": "Jamais plus.",
+          "attribution": "Tatoeba #4596545 by Guybrush88; translation #1476632 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4596545"
+        },
+        {
+          "id": "tatoeba-4596745",
+          "term": "Si curi!",
+          "translation": "Soignez-vous !",
+          "attribution": "Tatoeba #4596745 by Guybrush88; translation #1401828 by reza_faghany",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4596745"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Io cado.\"",
+          "choices": [
+            "Buvez-le !",
+            "En voiture !",
+            "Je tombe."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "In auto!",
+          "direction": "to-source",
+          "answers": [
+            "En voiture !"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Buvez-le !",
+          "direction": "to-target",
+          "answers": [
+            "Lo beva!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Tu bevi?",
+          "answers": [
+            "Tu bevi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Io sudo.\"",
+          "choices": [
+            "Je tombe.",
+            "Je transpire.",
+            "En voiture !"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Si lava.",
+          "direction": "to-source",
+          "answers": [
+            "Il se lave."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Jamais plus.",
+          "direction": "to-target",
+          "answers": [
+            "Mai più."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Si curi!",
+          "answers": [
+            "Si curi!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-17",
+      "title": "Phrases 17",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4619147",
+          "term": "È fatto.",
+          "translation": "C'est fait.",
+          "attribution": "Tatoeba #4619147 by Guybrush88; translation #919340 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4619147"
+        },
+        {
+          "id": "tatoeba-4741993",
+          "term": "Mi odia?",
+          "translation": "Me déteste-t-il ?",
+          "attribution": "Tatoeba #4741993 by Guybrush88; translation #4614658 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4741993",
+          "alternatives": [
+            "Me détestez-vous ?",
+            "Me déteste-t-elle ?"
+          ]
+        },
+        {
+          "id": "tatoeba-4742506",
+          "term": "È falso!",
+          "translation": "C'est faux !",
+          "attribution": "Tatoeba #4742506 by gina; translation #8059908 by Rovo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4742506"
+        },
+        {
+          "id": "tatoeba-4947490",
+          "term": "Lo vede.",
+          "translation": "Elle le voit.",
+          "attribution": "Tatoeba #4947490 by Guybrush88; translation #4607666 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4947490"
+        },
+        {
+          "id": "tatoeba-5171793",
+          "term": "La vidi.",
+          "translation": "Tu la vis.",
+          "attribution": "Tatoeba #5171793 by Guybrush88; translation #5171786 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5171793"
+        },
+        {
+          "id": "tatoeba-5438333",
+          "term": "Si alza.",
+          "translation": "Elle se lève.",
+          "attribution": "Tatoeba #5438333 by Guybrush88; translation #2080391 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5438333"
+        },
+        {
+          "id": "tatoeba-5496093",
+          "term": "Ti rasi.",
+          "translation": "Tu te rases.",
+          "attribution": "Tatoeba #5496093 by Guybrush88; translation #1476610 by martin9",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5496093"
+        },
+        {
+          "id": "tatoeba-5686456",
+          "term": "Ti dirò.",
+          "translation": "Je te dirai.",
+          "attribution": "Tatoeba #5686456 by Guybrush88; translation #4686204 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5686456"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È fatto.\"",
+          "choices": [
+            "C'est fait.",
+            "C'est faux !",
+            "Me déteste-t-il ?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi odia?",
+          "direction": "to-source",
+          "answers": [
+            "Me déteste-t-il ?",
+            "Me détestez-vous ?",
+            "Me déteste-t-elle ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est faux !",
+          "direction": "to-target",
+          "answers": [
+            "È falso!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo vede.",
+          "answers": [
+            "Lo vede."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La vidi.\"",
+          "choices": [
+            "Me déteste-t-il ?",
+            "Tu la vis.",
+            "C'est fait."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Si alza.",
+          "direction": "to-source",
+          "answers": [
+            "Elle se lève."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu te rases.",
+          "direction": "to-target",
+          "answers": [
+            "Ti rasi."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ti dirò.",
+          "answers": [
+            "Ti dirò."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-18",
+      "title": "Phrases 18",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5686457",
+          "term": "Vi dirò.",
+          "translation": "Je vous dirai.",
+          "attribution": "Tatoeba #5686457 by Guybrush88; translation #4686205 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5686457"
+        },
+        {
+          "id": "tatoeba-5686458",
+          "term": "Le dirò.",
+          "translation": "Je vous dirai.",
+          "attribution": "Tatoeba #5686458 by Guybrush88; translation #4686205 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5686458"
+        },
+        {
+          "id": "tatoeba-5759904",
+          "term": "È umido.",
+          "translation": "C'est humide.",
+          "attribution": "Tatoeba #5759904 by Guybrush88; translation #1978162 by nimfeo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5759904"
+        },
+        {
+          "id": "tatoeba-5759905",
+          "term": "È umida.",
+          "translation": "C'est humide.",
+          "attribution": "Tatoeba #5759905 by Guybrush88; translation #1978162 by nimfeo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5759905"
+        },
+        {
+          "id": "tatoeba-5759919",
+          "term": "Lo vedo.",
+          "translation": "Je le vois.",
+          "attribution": "Tatoeba #5759919 by Guybrush88; translation #2366391 by nimfeo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5759919"
+        },
+        {
+          "id": "tatoeba-5949298",
+          "term": "Io fumo.",
+          "translation": "Je fume.",
+          "attribution": "Tatoeba #5949298 by dnnywld; translation #7713683 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5949298"
+        },
+        {
+          "id": "tatoeba-6371898",
+          "term": "È certo.",
+          "translation": "C'est certain.",
+          "attribution": "Tatoeba #6371898 by Guybrush88; translation #1157258 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6371898"
+        },
+        {
+          "id": "tatoeba-8091851",
+          "term": "Odi Tom.",
+          "translation": "Tu hais Tom.",
+          "attribution": "Tatoeba #8091851 by Guybrush88; translation #2296256 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8091851"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vi dirò.\"",
+          "choices": [
+            "Je vous dirai.",
+            "C'est humide.",
+            "Je vous dirai."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Le dirò.",
+          "direction": "to-source",
+          "answers": [
+            "Je vous dirai."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est humide.",
+          "direction": "to-target",
+          "answers": [
+            "È umido."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È umida.",
+          "answers": [
+            "È umida."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo vedo.\"",
+          "choices": [
+            "Je vous dirai.",
+            "Je vous dirai.",
+            "Je le vois."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Io fumo.",
+          "direction": "to-source",
+          "answers": [
+            "Je fume."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "C'est certain.",
+          "direction": "to-target",
+          "answers": [
+            "È certo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Odi Tom.",
+          "answers": [
+            "Odi Tom."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-19",
+      "title": "Phrases 19",
+      "vocabulary": [
+        {
+          "id": "tatoeba-10012861",
+          "term": "È greca.",
+          "translation": "Elle est Grecque.",
+          "attribution": "Tatoeba #10012861 by Guybrush88; translation #12629640 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10012861"
+        },
+        {
+          "id": "tatoeba-10207073",
+          "term": "Li lava.",
+          "translation": "Elle les lave.",
+          "attribution": "Tatoeba #10207073 by Guybrush88; translation #8939046 by Julien_PDC",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10207073"
+        },
+        {
+          "id": "tatoeba-10207076",
+          "term": "Le lava.",
+          "translation": "Elle les lave.",
+          "attribution": "Tatoeba #10207076 by Guybrush88; translation #8939046 by Julien_PDC",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10207076"
+        },
+        {
+          "id": "tatoeba-11442783",
+          "term": "Non può.",
+          "translation": "Vous ne pouvez pas.",
+          "attribution": "Tatoeba #11442783 by Guybrush88; translation #8876113 by Talwit",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/11442783"
+        },
+        {
+          "id": "tatoeba-13287615",
+          "term": "Ama Dio.",
+          "translation": "Aime Dieu.",
+          "attribution": "Tatoeba #13287615 by Guybrush88; translation #11964218 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13287615"
+        },
+        {
+          "id": "tatoeba-13287616",
+          "term": "Ami Dio.",
+          "translation": "Aimez Dieu.",
+          "attribution": "Tatoeba #13287616 by Guybrush88; translation #11964219 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13287616"
+        },
+        {
+          "id": "tatoeba-14043496",
+          "term": "Ti avrò!",
+          "translation": "Je t'aurai !",
+          "attribution": "Tatoeba #14043496 by Guybrush88; translation #6685221 by GB3",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14043496"
+        },
+        {
+          "id": "tatoeba-4380",
+          "term": "E allora?",
+          "translation": "Et alors ?",
+          "attribution": "Tatoeba #4380 by Pharamp; translation #3156 by ANH_DAO",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4380"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È greca.\"",
+          "choices": [
+            "Elle les lave.",
+            "Elle est Grecque.",
+            "Elle les lave."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Li lava.",
+          "direction": "to-source",
+          "answers": [
+            "Elle les lave."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Elle les lave.",
+          "direction": "to-target",
+          "answers": [
+            "Le lava."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non può.",
+          "answers": [
+            "Non può."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ama Dio.\"",
+          "choices": [
+            "Elle est Grecque.",
+            "Aime Dieu.",
+            "Elle les lave."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ami Dio.",
+          "direction": "to-source",
+          "answers": [
+            "Aimez Dieu."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Je t'aurai !",
+          "direction": "to-target",
+          "answers": [
+            "Ti avrò!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E allora?",
+          "answers": [
+            "E allora?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-20",
+      "title": "Phrases 20",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4515",
+          "term": "Dove vai?",
+          "translation": "Où vas-tu ?",
+          "attribution": "Tatoeba #4515 by Guybrush88; translation #3991 by zmoo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4515"
+        },
+        {
+          "id": "tatoeba-4528",
+          "term": "Di chi è?",
+          "translation": "À qui est-ce ?",
+          "attribution": "Tatoeba #4528 by Guybrush88; translation #4151 by TRANG",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4528"
+        },
+        {
+          "id": "tatoeba-342179",
+          "term": "Che noia.",
+          "translation": "Quel ennui.",
+          "attribution": "Tatoeba #342179 by grantortino; translation #378668 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/342179"
+        },
+        {
+          "id": "tatoeba-350318",
+          "term": "Sì, devi.",
+          "translation": "Oui, tu dois.",
+          "attribution": "Tatoeba #350318 by martin; translation #378614 by Pharamp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350318"
+        },
+        {
+          "id": "tatoeba-373324",
+          "term": "Come sta?",
+          "translation": "Comment allez-vous ?",
+          "attribution": "Tatoeba #373324 by Guybrush88; translation #11578 by sacredceltic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373324"
+        },
+        {
+          "id": "tatoeba-376172",
+          "term": "Dove sei?",
+          "translation": "Où es-tu ?",
+          "attribution": "Tatoeba #376172 by martin; translation #3989 by zmoo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376172"
+        },
+        {
+          "id": "tatoeba-379531",
+          "term": "È felice.",
+          "translation": "Il est heureux.",
+          "attribution": "Tatoeba #379531 by Pharamp; translation #4162854 by Eldad",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379531"
+        },
+        {
+          "id": "tatoeba-379692",
+          "term": "Hai fame?",
+          "translation": "As-tu faim ?",
+          "attribution": "Tatoeba #379692 by Pharamp; translation #119758 by 9h0ost",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379692"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Dove vai?\"",
+          "choices": [
+            "Quel ennui.",
+            "À qui est-ce ?",
+            "Où vas-tu ?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Di chi è?",
+          "direction": "to-source",
+          "answers": [
+            "À qui est-ce ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Quel ennui.",
+          "direction": "to-target",
+          "answers": [
+            "Che noia."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sì, devi.",
+          "answers": [
+            "Sì, devi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Come sta?\"",
+          "choices": [
+            "Où vas-tu ?",
+            "Comment allez-vous ?",
+            "À qui est-ce ?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove sei?",
+          "direction": "to-source",
+          "answers": [
+            "Où es-tu ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Il est heureux.",
+          "direction": "to-target",
+          "answers": [
+            "È felice."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Hai fame?",
+          "answers": [
+            "Hai fame?"
+          ]
+        }
+      ]
+    }
+  ]
+}

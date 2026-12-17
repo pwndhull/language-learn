@@ -1,0 +1,685 @@
+{
+  "id": "tatoeba-02",
+  "title": "Everyday sentences 2",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-6",
+      "title": "Phrases 6",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5288310",
+          "term": "È maturo.",
+          "translation": "Você é maduro.",
+          "attribution": "Tatoeba #5288310 by Guybrush88; translation #12037683 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5288310"
+        },
+        {
+          "id": "tatoeba-5446256",
+          "term": "Così sia!",
+          "translation": "Assim seja!",
+          "attribution": "Tatoeba #5446256 by Guybrush88; translation #1139470 by vekiano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5446256"
+        },
+        {
+          "id": "tatoeba-4371",
+          "term": "Che cos'è?",
+          "translation": "O que é isto?",
+          "attribution": "Tatoeba #4371 by TRANG; translation #341216 by tinacalysto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4371",
+          "alternatives": [
+            "O que é isso?"
+          ]
+        },
+        {
+          "id": "tatoeba-4378",
+          "term": "Mi manchi.",
+          "translation": "Saudades.",
+          "attribution": "Tatoeba #4378 by Pharamp; translation #3424881 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4378",
+          "alternatives": [
+            "Sinto sua falta.",
+            "Saudade de você!",
+            "Sinto a tua falta."
+          ]
+        },
+        {
+          "id": "tatoeba-119812",
+          "term": "Ciao, Tom.",
+          "translation": "Olá, Tom.",
+          "attribution": "Tatoeba #119812 by 9h0ost; translation #920620 by zvaigzne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/119812"
+        },
+        {
+          "id": "tatoeba-374432",
+          "term": "È a Tokyo.",
+          "translation": "Ele está em Tóquio.",
+          "attribution": "Tatoeba #374432 by Pharamp; translation #1206556 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/374432"
+        },
+        {
+          "id": "tatoeba-383499",
+          "term": "Perché io?",
+          "translation": "Por que eu?",
+          "attribution": "Tatoeba #383499 by Pharamp; translation #390842 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383499"
+        },
+        {
+          "id": "tatoeba-383501",
+          "term": "Perché no?",
+          "translation": "Por que não?",
+          "attribution": "Tatoeba #383501 by Pharamp; translation #390849 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383501"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È maturo.\"",
+          "choices": [
+            "Você é maduro.",
+            "Assim seja!",
+            "O que é isto?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Così sia!",
+          "direction": "to-source",
+          "answers": [
+            "Assim seja!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "O que é isto?",
+          "direction": "to-target",
+          "answers": [
+            "Che cos'è?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi manchi.",
+          "answers": [
+            "Mi manchi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ciao, Tom.\"",
+          "choices": [
+            "Olá, Tom.",
+            "Você é maduro.",
+            "Assim seja!"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È a Tokyo.",
+          "direction": "to-source",
+          "answers": [
+            "Ele está em Tóquio."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Por que eu?",
+          "direction": "to-target",
+          "answers": [
+            "Perché io?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Perché no?",
+          "answers": [
+            "Perché no?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-7",
+      "title": "Phrases 7",
+      "vocabulary": [
+        {
+          "id": "tatoeba-388460",
+          "term": "Lo odiava.",
+          "translation": "Ela o odiava.",
+          "attribution": "Tatoeba #388460 by Pharamp; translation #889407 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/388460"
+        },
+        {
+          "id": "tatoeba-429826",
+          "term": "Sei nuovo?",
+          "translation": "Você é novo?",
+          "attribution": "Tatoeba #429826 by Pharamp; translation #1206558 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/429826"
+        },
+        {
+          "id": "tatoeba-589633",
+          "term": "Sei pazza.",
+          "translation": "Você é doida.",
+          "attribution": "Tatoeba #589633 by Pharamp; translation #1199962 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/589633"
+        },
+        {
+          "id": "tatoeba-644870",
+          "term": "Dov'è Jim?",
+          "translation": "Onde está Jim?",
+          "attribution": "Tatoeba #644870 by Guybrush88; translation #1198203 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/644870"
+        },
+        {
+          "id": "tatoeba-699612",
+          "term": "Lui dov'è?",
+          "translation": "Cadê ele?",
+          "attribution": "Tatoeba #699612 by Heracleum; translation #651081 by orbpic",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/699612",
+          "alternatives": [
+            "Onde ele está?",
+            "Onde está ele?"
+          ]
+        },
+        {
+          "id": "tatoeba-741600",
+          "term": "Vieni qui!",
+          "translation": "Venha aqui!",
+          "attribution": "Tatoeba #741600 by rado; translation #1156200 by lazymoose",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/741600"
+        },
+        {
+          "id": "tatoeba-753285",
+          "term": "Dove vivi?",
+          "translation": "Onde vives?",
+          "attribution": "Tatoeba #753285 by Guybrush88; translation #340615 by tinacalysto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/753285",
+          "alternatives": [
+            "Onde você mora?",
+            "Onde você reside?"
+          ]
+        },
+        {
+          "id": "tatoeba-860644",
+          "term": "Dove sono?",
+          "translation": "Onde estou?",
+          "attribution": "Tatoeba #860644 by riccioberto; translation #979057 by bufo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/860644"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo odiava.\"",
+          "choices": [
+            "Você é doida.",
+            "Você é novo?",
+            "Ela o odiava."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei nuovo?",
+          "direction": "to-source",
+          "answers": [
+            "Você é novo?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Você é doida.",
+          "direction": "to-target",
+          "answers": [
+            "Sei pazza."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dov'è Jim?",
+          "answers": [
+            "Dov'è Jim?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lui dov'è?\"",
+          "choices": [
+            "Você é novo?",
+            "Ela o odiava.",
+            "Cadê ele?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Vieni qui!",
+          "direction": "to-source",
+          "answers": [
+            "Venha aqui!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Onde vives?",
+          "direction": "to-target",
+          "answers": [
+            "Dove vivi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dove sono?",
+          "answers": [
+            "Dove sono?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-8",
+      "title": "Phrases 8",
+      "vocabulary": [
+        {
+          "id": "tatoeba-921297",
+          "term": "Come stai?",
+          "translation": "Como vai?",
+          "attribution": "Tatoeba #921297 by riccioberto; translation #397685 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/921297",
+          "alternatives": [
+            "Como vai você?",
+            "Como você está?",
+            "Como está você?"
+          ]
+        },
+        {
+          "id": "tatoeba-1004030",
+          "term": "Non è qui.",
+          "translation": "Ele não está aqui.",
+          "attribution": "Tatoeba #1004030 by Guybrush88; translation #5980070 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1004030"
+        },
+        {
+          "id": "tatoeba-1005844",
+          "term": "Lo prendo.",
+          "translation": "Eu o levarei.",
+          "attribution": "Tatoeba #1005844 by riccioberto; translation #415010 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1005844"
+        },
+        {
+          "id": "tatoeba-1068342",
+          "term": "Chi è lei?",
+          "translation": "Quem é ela?",
+          "attribution": "Tatoeba #1068342 by Guybrush88; translation #1201966 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1068342"
+        },
+        {
+          "id": "tatoeba-1198620",
+          "term": "Gli sparo.",
+          "translation": "Eu vou atirar nele.",
+          "attribution": "Tatoeba #1198620 by riccioberto; translation #404806 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1198620"
+        },
+        {
+          "id": "tatoeba-1275436",
+          "term": "Io lavoro.",
+          "translation": "Eu estou trabalhando.",
+          "attribution": "Tatoeba #1275436 by zhou24; translation #882177 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1275436"
+        },
+        {
+          "id": "tatoeba-1325753",
+          "term": "È la vita!",
+          "translation": "É a vida!",
+          "attribution": "Tatoeba #1325753 by Guybrush88; translation #1204957 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1325753"
+        },
+        {
+          "id": "tatoeba-2190469",
+          "term": "È mattina.",
+          "translation": "É de manhã.",
+          "attribution": "Tatoeba #2190469 by Guybrush88; translation #9036758 by carlosalberto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190469"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Come stai?\"",
+          "choices": [
+            "Eu o levarei.",
+            "Como vai?",
+            "Ele não está aqui."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Non è qui.",
+          "direction": "to-source",
+          "answers": [
+            "Ele não está aqui."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Eu o levarei.",
+          "direction": "to-target",
+          "answers": [
+            "Lo prendo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Chi è lei?",
+          "answers": [
+            "Chi è lei?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Gli sparo.\"",
+          "choices": [
+            "Eu vou atirar nele.",
+            "Ele não está aqui.",
+            "Como vai?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Io lavoro.",
+          "direction": "to-source",
+          "answers": [
+            "Eu estou trabalhando."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "É a vida!",
+          "direction": "to-target",
+          "answers": [
+            "È la vita!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È mattina.",
+          "answers": [
+            "È mattina."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-9",
+      "title": "Phrases 9",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2190600",
+          "term": "Tom è qui.",
+          "translation": "Tom está aqui.",
+          "attribution": "Tatoeba #2190600 by Guybrush88; translation #2422113 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190600"
+        },
+        {
+          "id": "tatoeba-2560860",
+          "term": "So di lei.",
+          "translation": "Sei sobre ela.",
+          "attribution": "Tatoeba #2560860 by Guybrush88; translation #5998513 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2560860",
+          "alternatives": [
+            "Sei sobre você."
+          ]
+        },
+        {
+          "id": "tatoeba-2587939",
+          "term": "Povero me.",
+          "translation": "Pobre de mim.",
+          "attribution": "Tatoeba #2587939 by Guybrush88; translation #2587695 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2587939"
+        },
+        {
+          "id": "tatoeba-2587940",
+          "term": "Povera me.",
+          "translation": "Pobre de mim.",
+          "attribution": "Tatoeba #2587940 by Guybrush88; translation #2587695 by alexmarcelo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2587940"
+        },
+        {
+          "id": "tatoeba-2702532",
+          "term": "Tom guidò.",
+          "translation": "Tom dirigiu.",
+          "attribution": "Tatoeba #2702532 by Guybrush88; translation #4245379 by ceciliarb",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2702532"
+        },
+        {
+          "id": "tatoeba-2732866",
+          "term": "Mi mostri.",
+          "translation": "Me mostra.",
+          "attribution": "Tatoeba #2732866 by Guybrush88; translation #4360770 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2732866"
+        },
+        {
+          "id": "tatoeba-2844078",
+          "term": "Sei pigro.",
+          "translation": "Tu és preguiçoso.",
+          "attribution": "Tatoeba #2844078 by Guybrush88; translation #12030373 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2844078"
+        },
+        {
+          "id": "tatoeba-2844083",
+          "term": "Sei pigra.",
+          "translation": "Tu és preguiçosa.",
+          "attribution": "Tatoeba #2844083 by Guybrush88; translation #12030374 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2844083"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom è qui.\"",
+          "choices": [
+            "Sei sobre ela.",
+            "Tom está aqui.",
+            "Pobre de mim."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "So di lei.",
+          "direction": "to-source",
+          "answers": [
+            "Sei sobre ela.",
+            "Sei sobre você."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Pobre de mim.",
+          "direction": "to-target",
+          "answers": [
+            "Povero me."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Povera me.",
+          "answers": [
+            "Povera me."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom guidò.\"",
+          "choices": [
+            "Tom está aqui.",
+            "Sei sobre ela.",
+            "Tom dirigiu."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi mostri.",
+          "direction": "to-source",
+          "answers": [
+            "Me mostra."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu és preguiçoso.",
+          "direction": "to-target",
+          "answers": [
+            "Sei pigro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei pigra.",
+          "answers": [
+            "Sei pigra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-10",
+      "title": "Phrases 10",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2941932",
+          "term": "Siamo qui!",
+          "translation": "Nós conseguimos.",
+          "attribution": "Tatoeba #2941932 by Guybrush88; translation #10111831 by Silfarle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2941932",
+          "alternatives": [
+            "Nós estamos aqui."
+          ]
+        },
+        {
+          "id": "tatoeba-3282387",
+          "term": "Sei buono.",
+          "translation": "Tu és bom.",
+          "attribution": "Tatoeba #3282387 by Guybrush88; translation #12010635 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3282387"
+        },
+        {
+          "id": "tatoeba-3282389",
+          "term": "Sei buona.",
+          "translation": "Tu és boa.",
+          "attribution": "Tatoeba #3282389 by Guybrush88; translation #12010637 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3282389"
+        },
+        {
+          "id": "tatoeba-3342329",
+          "term": "È giovedì?",
+          "translation": "É quinta-feira?",
+          "attribution": "Tatoeba #3342329 by Guybrush88; translation #12959377 by Borbie",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3342329"
+        },
+        {
+          "id": "tatoeba-4569253",
+          "term": "Tom parlò.",
+          "translation": "Tom falou.",
+          "attribution": "Tatoeba #4569253 by Guybrush88; translation #4597793 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4569253"
+        },
+        {
+          "id": "tatoeba-4586699",
+          "term": "Lei legge.",
+          "translation": "Ela lê.",
+          "attribution": "Tatoeba #4586699 by Guybrush88; translation #13421024 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4586699"
+        },
+        {
+          "id": "tatoeba-5199381",
+          "term": "Aoi balla.",
+          "translation": "Aoi dança.",
+          "attribution": "Tatoeba #5199381 by Guybrush88; translation #576606 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5199381"
+        },
+        {
+          "id": "tatoeba-5326813",
+          "term": "Sei forte.",
+          "translation": "Tu és forte.",
+          "attribution": "Tatoeba #5326813 by Guybrush88; translation #5498945 by ajdavidl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5326813"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Siamo qui!\"",
+          "choices": [
+            "Tu és boa.",
+            "Tu és bom.",
+            "Nós conseguimos."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei buono.",
+          "direction": "to-source",
+          "answers": [
+            "Tu és bom."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu és boa.",
+          "direction": "to-target",
+          "answers": [
+            "Sei buona."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È giovedì?",
+          "answers": [
+            "È giovedì?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom parlò.\"",
+          "choices": [
+            "Tu és bom.",
+            "Tom falou.",
+            "Nós conseguimos."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Lei legge.",
+          "direction": "to-source",
+          "answers": [
+            "Ela lê."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Aoi dança.",
+          "direction": "to-target",
+          "answers": [
+            "Aoi balla."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei forte.",
+          "answers": [
+            "Sei forte."
+          ]
+        }
+      ]
+    }
+  ]
+}

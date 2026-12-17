@@ -1,0 +1,695 @@
+{
+  "id": "tatoeba-03",
+  "title": "Everyday sentences 3",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "Phrases 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1255615",
+          "term": "È uscita.",
+          "translation": "Sie ging raus.",
+          "attribution": "Tatoeba #1255615 by Guybrush88; translation #1166344 by Haehnchenpaella",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255615"
+        },
+        {
+          "id": "tatoeba-1255733",
+          "term": "È a casa?",
+          "translation": "Ist er daheim?",
+          "attribution": "Tatoeba #1255733 by Guybrush88; translation #989781 by Peanutfan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255733",
+          "alternatives": [
+            "Ist sie zu Hause?"
+          ]
+        },
+        {
+          "id": "tatoeba-1255790",
+          "term": "Mi evita.",
+          "translation": "Er geht mir aus dem Weg.",
+          "attribution": "Tatoeba #1255790 by Guybrush88; translation #1832972 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255790",
+          "alternatives": [
+            "Sie gehen mir aus dem Weg."
+          ]
+        },
+        {
+          "id": "tatoeba-1297525",
+          "term": "La aiuta.",
+          "translation": "Sie hilft ihr.",
+          "attribution": "Tatoeba #1297525 by Guybrush88; translation #8082743 by Luiaard",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1297525"
+        },
+        {
+          "id": "tatoeba-1307812",
+          "term": "È single?",
+          "translation": "Sind Sie Junggeselle?",
+          "attribution": "Tatoeba #1307812 by Guybrush88; translation #12957623 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1307812"
+        },
+        {
+          "id": "tatoeba-1344065",
+          "term": "Mi creda.",
+          "translation": "Glauben Sie mir.",
+          "attribution": "Tatoeba #1344065 by Guybrush88; translation #12540775 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1344065"
+        },
+        {
+          "id": "tatoeba-1389088",
+          "term": "Mi sparò.",
+          "translation": "Er schoss auf mich.",
+          "attribution": "Tatoeba #1389088 by Guybrush88; translation #1314466 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389088",
+          "alternatives": [
+            "Er hat auf mich geschossen."
+          ]
+        },
+        {
+          "id": "tatoeba-1424998",
+          "term": "Mi piaci.",
+          "translation": "Ich mag dich.",
+          "attribution": "Tatoeba #1424998 by Guybrush88; translation #1704575 by Espi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1424998"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È uscita.\"",
+          "choices": [
+            "Ist er daheim?",
+            "Er geht mir aus dem Weg.",
+            "Sie ging raus."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È a casa?",
+          "direction": "to-source",
+          "answers": [
+            "Ist er daheim?",
+            "Ist sie zu Hause?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Er geht mir aus dem Weg.",
+          "direction": "to-target",
+          "answers": [
+            "Mi evita."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "La aiuta.",
+          "answers": [
+            "La aiuta."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È single?\"",
+          "choices": [
+            "Sie ging raus.",
+            "Sind Sie Junggeselle?",
+            "Ist er daheim?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi creda.",
+          "direction": "to-source",
+          "answers": [
+            "Glauben Sie mir."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Er schoss auf mich.",
+          "direction": "to-target",
+          "answers": [
+            "Mi sparò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi piaci.",
+          "answers": [
+            "Mi piaci."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "Phrases 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1426846",
+          "term": "E quindi?",
+          "translation": "Na und?",
+          "attribution": "Tatoeba #1426846 by Guybrush88; translation #142 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1426846"
+        },
+        {
+          "id": "tatoeba-1561370",
+          "term": "Sono qua.",
+          "translation": "Ich bin hier.",
+          "attribution": "Tatoeba #1561370 by ninuzzo; translation #2323643 by pne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561370"
+        },
+        {
+          "id": "tatoeba-1561372",
+          "term": "Sono qui.",
+          "translation": "Ich bin hier.",
+          "attribution": "Tatoeba #1561372 by ninuzzo; translation #2323643 by pne",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561372"
+        },
+        {
+          "id": "tatoeba-1563087",
+          "term": "Vale oro.",
+          "translation": "Sie sind Gold wert.",
+          "attribution": "Tatoeba #1563087 by Guybrush88; translation #12309414 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1563087"
+        },
+        {
+          "id": "tatoeba-1659575",
+          "term": "È etiope.",
+          "translation": "Er ist Äthiopier.",
+          "attribution": "Tatoeba #1659575 by Guybrush88; translation #5853881 by list",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1659575"
+        },
+        {
+          "id": "tatoeba-1704226",
+          "term": "Che dite?",
+          "translation": "Was sagt ihr?",
+          "attribution": "Tatoeba #1704226 by Guybrush88; translation #2081944 by Tamy",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1704226"
+        },
+        {
+          "id": "tatoeba-1718925",
+          "term": "Tu parli.",
+          "translation": "Du sprichst.",
+          "attribution": "Tatoeba #1718925 by Guybrush88; translation #938137 by Dirk80",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1718925"
+        },
+        {
+          "id": "tatoeba-1966431",
+          "term": "A tavola!",
+          "translation": "Zu Tisch!",
+          "attribution": "Tatoeba #1966431 by Guybrush88; translation #1966037 by Sbgodin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1966431"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E quindi?\"",
+          "choices": [
+            "Ich bin hier.",
+            "Na und?",
+            "Ich bin hier."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono qua.",
+          "direction": "to-source",
+          "answers": [
+            "Ich bin hier."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich bin hier.",
+          "direction": "to-target",
+          "answers": [
+            "Sono qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Vale oro.",
+          "answers": [
+            "Vale oro."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È etiope.\"",
+          "choices": [
+            "Er ist Äthiopier.",
+            "Ich bin hier.",
+            "Na und?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Che dite?",
+          "direction": "to-source",
+          "answers": [
+            "Was sagt ihr?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Du sprichst.",
+          "direction": "to-target",
+          "answers": [
+            "Tu parli."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "A tavola!",
+          "answers": [
+            "A tavola!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "Phrases 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1980104",
+          "term": "Sono gay.",
+          "translation": "Sie sind schwul.",
+          "attribution": "Tatoeba #1980104 by Guybrush88; translation #6216336 by wxcraft",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1980104"
+        },
+        {
+          "id": "tatoeba-1996797",
+          "term": "Mi sposi.",
+          "translation": "Heiraten Sie mich.",
+          "attribution": "Tatoeba #1996797 by Guybrush88; translation #12747718 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1996797"
+        },
+        {
+          "id": "tatoeba-2020897",
+          "term": "È sicuro?",
+          "translation": "Ist es sicher?",
+          "attribution": "Tatoeba #2020897 by Guybrush88; translation #5235609 by Sciuro_Kvar",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2020897",
+          "alternatives": [
+            "Ist er sich sicher?",
+            "Sind Sie sich sicher?"
+          ]
+        },
+        {
+          "id": "tatoeba-2020898",
+          "term": "È sicura?",
+          "translation": "Ist es sicher?",
+          "attribution": "Tatoeba #2020898 by Guybrush88; translation #5235609 by Sciuro_Kvar",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2020898",
+          "alternatives": [
+            "Ist sie sich sicher?",
+            "Sind Sie sich sicher?"
+          ]
+        },
+        {
+          "id": "tatoeba-2078768",
+          "term": "Si salvi!",
+          "translation": "Rette dich selbst!",
+          "attribution": "Tatoeba #2078768 by Sirio60; translation #1851600 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2078768",
+          "alternatives": [
+            "Retten Sie sich selbst!"
+          ]
+        },
+        {
+          "id": "tatoeba-2190635",
+          "term": "Ti muovi?",
+          "translation": "Bewegst du dich?",
+          "attribution": "Tatoeba #2190635 by Guybrush88; translation #4974475 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190635"
+        },
+        {
+          "id": "tatoeba-2191193",
+          "term": "Tom beve.",
+          "translation": "Tom säuft.",
+          "attribution": "Tatoeba #2191193 by Guybrush88; translation #2411860 by Esperantostern",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2191193"
+        },
+        {
+          "id": "tatoeba-2193824",
+          "term": "È brutto.",
+          "translation": "Es ist schirch.",
+          "attribution": "Tatoeba #2193824 by Guybrush88; translation #4073113 by brunoalbinus",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193824"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sono gay.\"",
+          "choices": [
+            "Ist es sicher?",
+            "Heiraten Sie mich.",
+            "Sie sind schwul."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi sposi.",
+          "direction": "to-source",
+          "answers": [
+            "Heiraten Sie mich."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ist es sicher?",
+          "direction": "to-target",
+          "answers": [
+            "È sicuro?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È sicura?",
+          "answers": [
+            "È sicura?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Si salvi!\"",
+          "choices": [
+            "Heiraten Sie mich.",
+            "Rette dich selbst!",
+            "Sie sind schwul."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ti muovi?",
+          "direction": "to-source",
+          "answers": [
+            "Bewegst du dich?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Tom säuft.",
+          "direction": "to-target",
+          "answers": [
+            "Tom beve."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È brutto.",
+          "answers": [
+            "È brutto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "Phrases 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2193932",
+          "term": "È enorme.",
+          "translation": "Das ist enorm.",
+          "attribution": "Tatoeba #2193932 by Guybrush88; translation #773878 by BraveSentry",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193932"
+        },
+        {
+          "id": "tatoeba-2374587",
+          "term": "Mi aiuti.",
+          "translation": "Helfen Sie mir.",
+          "attribution": "Tatoeba #2374587 by Guybrush88; translation #12393193 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2374587"
+        },
+        {
+          "id": "tatoeba-2432597",
+          "term": "E adesso?",
+          "translation": "Und nun?",
+          "attribution": "Tatoeba #2432597 by Guybrush88; translation #595099 by juwu",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2432597"
+        },
+        {
+          "id": "tatoeba-2515072",
+          "term": "È triste.",
+          "translation": "Er ist traurig.",
+          "attribution": "Tatoeba #2515072 by Guybrush88; translation #3459047 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2515072",
+          "alternatives": [
+            "Es ist traurig.",
+            "Sie ist traurig.",
+            "Sie sind traurig."
+          ]
+        },
+        {
+          "id": "tatoeba-2524470",
+          "term": "Ho paura.",
+          "translation": "Ich habe Angst.",
+          "attribution": "Tatoeba #2524470 by Guybrush88; translation #783576 by Chris",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2524470"
+        },
+        {
+          "id": "tatoeba-2559860",
+          "term": "Vedo Tom.",
+          "translation": "Ich sehe Tom.",
+          "attribution": "Tatoeba #2559860 by Guybrush88; translation #2559901 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2559860"
+        },
+        {
+          "id": "tatoeba-2696809",
+          "term": "Fa caldo.",
+          "translation": "Es ist warm.",
+          "attribution": "Tatoeba #2696809 by Guybrush88; translation #1276494 by SigmaDelta",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2696809",
+          "alternatives": [
+            "Es ist heiß."
+          ]
+        },
+        {
+          "id": "tatoeba-2698182",
+          "term": "Paghi tu?",
+          "translation": "Zahlst du?",
+          "attribution": "Tatoeba #2698182 by Guybrush88; translation #3626325 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2698182",
+          "alternatives": [
+            "Bezahlst du?"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È enorme.\"",
+          "choices": [
+            "Das ist enorm.",
+            "Und nun?",
+            "Helfen Sie mir."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi aiuti.",
+          "direction": "to-source",
+          "answers": [
+            "Helfen Sie mir."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Und nun?",
+          "direction": "to-target",
+          "answers": [
+            "E adesso?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È triste.",
+          "answers": [
+            "È triste."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho paura.\"",
+          "choices": [
+            "Ich habe Angst.",
+            "Helfen Sie mir.",
+            "Das ist enorm."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Vedo Tom.",
+          "direction": "to-source",
+          "answers": [
+            "Ich sehe Tom."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Es ist warm.",
+          "direction": "to-target",
+          "answers": [
+            "Fa caldo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Paghi tu?",
+          "answers": [
+            "Paghi tu?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "Phrases 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2731143",
+          "term": "Sono Tom.",
+          "translation": "Ich bin Tom.",
+          "attribution": "Tatoeba #2731143 by Guybrush88; translation #2776004 by Gulo_Luscus",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2731143"
+        },
+        {
+          "id": "tatoeba-3179840",
+          "term": "È freddo.",
+          "translation": "Es ist kalt.",
+          "attribution": "Tatoeba #3179840 by Guybrush88; translation #623 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3179840"
+        },
+        {
+          "id": "tatoeba-3251745",
+          "term": "Hai sete?",
+          "translation": "Hast du Durst?",
+          "attribution": "Tatoeba #3251745 by Guybrush88; translation #781099 by marloncori",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3251745",
+          "alternatives": [
+            "Bist du durstig?"
+          ]
+        },
+        {
+          "id": "tatoeba-3379622",
+          "term": "È malata.",
+          "translation": "Sie ist krank.",
+          "attribution": "Tatoeba #3379622 by Guybrush88; translation #2366267 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3379622"
+        },
+        {
+          "id": "tatoeba-3567014",
+          "term": "Mi amava?",
+          "translation": "Liebte er mich?",
+          "attribution": "Tatoeba #3567014 by Guybrush88; translation #12654064 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3567014",
+          "alternatives": [
+            "Liebte sie mich?"
+          ]
+        },
+        {
+          "id": "tatoeba-3594127",
+          "term": "Siete lì?",
+          "translation": "Seid ihr da?",
+          "attribution": "Tatoeba #3594127 by Guybrush88; translation #13282438 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3594127"
+        },
+        {
+          "id": "tatoeba-3833478",
+          "term": "Ha paura.",
+          "translation": "Ihm ist bange.",
+          "attribution": "Tatoeba #3833478 by Guybrush88; translation #2506801 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3833478"
+        },
+        {
+          "id": "tatoeba-4568668",
+          "term": "Lo tenga.",
+          "translation": "Behalten Sie's.",
+          "attribution": "Tatoeba #4568668 by Guybrush88; translation #12462643 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4568668"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sono Tom.\"",
+          "choices": [
+            "Ich bin Tom.",
+            "Es ist kalt.",
+            "Hast du Durst?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È freddo.",
+          "direction": "to-source",
+          "answers": [
+            "Es ist kalt."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Hast du Durst?",
+          "direction": "to-target",
+          "answers": [
+            "Hai sete?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È malata.",
+          "answers": [
+            "È malata."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi amava?\"",
+          "choices": [
+            "Es ist kalt.",
+            "Ich bin Tom.",
+            "Liebte er mich?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Siete lì?",
+          "direction": "to-source",
+          "answers": [
+            "Seid ihr da?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ihm ist bange.",
+          "direction": "to-target",
+          "answers": [
+            "Ha paura."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo tenga.",
+          "answers": [
+            "Lo tenga."
+          ]
+        }
+      ]
+    }
+  ]
+}

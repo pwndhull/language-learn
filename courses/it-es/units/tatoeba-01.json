@@ -1,0 +1,671 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1003624",
+          "term": "E tu?",
+          "translation": "¿Y tú?",
+          "attribution": "Tatoeba #1003624 by Guybrush88; translation #524691 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003624"
+        },
+        {
+          "id": "tatoeba-398747",
+          "term": "E ora?",
+          "translation": "¿Y ahora?",
+          "attribution": "Tatoeba #398747 by Pharamp; translation #475007 by Fernanto",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/398747"
+        },
+        {
+          "id": "tatoeba-401784",
+          "term": "Lo so.",
+          "translation": "Yo lo sé.",
+          "attribution": "Tatoeba #401784 by Pharamp; translation #1672856 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/401784"
+        },
+        {
+          "id": "tatoeba-1068341",
+          "term": "Chi è?",
+          "translation": "¿Quién es?",
+          "attribution": "Tatoeba #1068341 by Guybrush88; translation #541328 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1068341"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "Te amo.",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #380198 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389",
+          "alternatives": [
+            "Te quiero."
+          ]
+        },
+        {
+          "id": "tatoeba-373871",
+          "term": "È vero?",
+          "translation": "¿Es verdad?",
+          "attribution": "Tatoeba #373871 by Pharamp; translation #743068 by chinopinyin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373871"
+        },
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "No sé.",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #376608 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606"
+        },
+        {
+          "id": "tatoeba-428083",
+          "term": "Mi ami?",
+          "translation": "¿Me quieres?",
+          "attribution": "Tatoeba #428083 by Pharamp; translation #460405 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/428083"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E tu?\"",
+          "choices": [
+            "¿Y ahora?",
+            "Yo lo sé.",
+            "¿Y tú?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "E ora?",
+          "direction": "to-source",
+          "answers": [
+            "¿Y ahora?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Yo lo sé.",
+          "direction": "to-target",
+          "answers": [
+            "Lo so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Chi è?",
+          "answers": [
+            "Chi è?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ti amo.\"",
+          "choices": [
+            "¿Y ahora?",
+            "¿Y tú?",
+            "Te amo."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È vero?",
+          "direction": "to-source",
+          "answers": [
+            "¿Es verdad?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "No sé.",
+          "direction": "to-target",
+          "answers": [
+            "Non so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi ami?",
+          "answers": [
+            "Mi ami?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2401355",
+          "term": "È duro.",
+          "translation": "Es duro.",
+          "attribution": "Tatoeba #2401355 by Guybrush88; translation #10342913 by ecorralest101",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2401355"
+        },
+        {
+          "id": "tatoeba-13272159",
+          "term": "Sì, sì.",
+          "translation": "Sí, sí.",
+          "attribution": "Tatoeba #13272159 by Guybrush88; translation #13272154 by Tom9358",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13272159"
+        },
+        {
+          "id": "tatoeba-4436",
+          "term": "È grave?",
+          "translation": "¿Es grave?",
+          "attribution": "Tatoeba #4436 by Guybrush88; translation #2840 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4436"
+        },
+        {
+          "id": "tatoeba-335151",
+          "term": "Sono io.",
+          "translation": "Soy yo.",
+          "attribution": "Tatoeba #335151 by axcutul; translation #503555 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335151"
+        },
+        {
+          "id": "tatoeba-335154",
+          "term": "Ho riso.",
+          "translation": "Me reí.",
+          "attribution": "Tatoeba #335154 by axcutul; translation #576614 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335154"
+        },
+        {
+          "id": "tatoeba-350954",
+          "term": "Che fai?",
+          "translation": "¿Qué haces?",
+          "attribution": "Tatoeba #350954 by martin; translation #4052592 by Georgelliot",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350954",
+          "alternatives": [
+            "¿Qué estás haciendo?"
+          ]
+        },
+        {
+          "id": "tatoeba-373325",
+          "term": "Come va?",
+          "translation": "¿Qué tal?",
+          "attribution": "Tatoeba #373325 by Guybrush88; translation #436132 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373325"
+        },
+        {
+          "id": "tatoeba-395849",
+          "term": "Chi sei?",
+          "translation": "¿Quién eres?",
+          "attribution": "Tatoeba #395849 by Pharamp; translation #356203 by yorickvidal",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/395849"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È duro.\"",
+          "choices": [
+            "¿Es grave?",
+            "Sí, sí.",
+            "Es duro."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sì, sì.",
+          "direction": "to-source",
+          "answers": [
+            "Sí, sí."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Es grave?",
+          "direction": "to-target",
+          "answers": [
+            "È grave?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sono io.",
+          "answers": [
+            "Sono io."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho riso.\"",
+          "choices": [
+            "Es duro.",
+            "Me reí.",
+            "Sí, sí."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Che fai?",
+          "direction": "to-source",
+          "answers": [
+            "¿Qué haces?",
+            "¿Qué estás haciendo?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Qué tal?",
+          "direction": "to-target",
+          "answers": [
+            "Come va?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Chi sei?",
+          "answers": [
+            "Chi sei?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "Phrases 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-475694",
+          "term": "Ho sete.",
+          "translation": "Tengo sed.",
+          "attribution": "Tatoeba #475694 by Pharamp; translation #455958 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/475694"
+        },
+        {
+          "id": "tatoeba-531438",
+          "term": "Lo vidi.",
+          "translation": "Lo vi.",
+          "attribution": "Tatoeba #531438 by Pharamp; translation #531463 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/531438"
+        },
+        {
+          "id": "tatoeba-531442",
+          "term": "Lo vivo.",
+          "translation": "Lo vivo.",
+          "attribution": "Tatoeba #531442 by Pharamp; translation #531462 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/531442"
+        },
+        {
+          "id": "tatoeba-628396",
+          "term": "Mi lavo.",
+          "translation": "Me lavo.",
+          "attribution": "Tatoeba #628396 by BraveSentry; translation #1089712 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/628396",
+          "alternatives": [
+            "Yo me lavo."
+          ]
+        },
+        {
+          "id": "tatoeba-762711",
+          "term": "Sì o no?",
+          "translation": "¿Sí o no?",
+          "attribution": "Tatoeba #762711 by Pharamp; translation #564505 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/762711"
+        },
+        {
+          "id": "tatoeba-848187",
+          "term": "Lo farò.",
+          "translation": "Lo haré.",
+          "attribution": "Tatoeba #848187 by riccioberto; translation #3949483 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/848187"
+        },
+        {
+          "id": "tatoeba-989670",
+          "term": "Vai via!",
+          "translation": "¡Vete de aquí!",
+          "attribution": "Tatoeba #989670 by riccioberto; translation #870324 by washisnein",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/989670"
+        },
+        {
+          "id": "tatoeba-1078508",
+          "term": "È pazza.",
+          "translation": "Está loca.",
+          "attribution": "Tatoeba #1078508 by Guybrush88; translation #1077595 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1078508"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho sete.\"",
+          "choices": [
+            "Tengo sed.",
+            "Lo vivo.",
+            "Lo vi."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo vidi.",
+          "direction": "to-source",
+          "answers": [
+            "Lo vi."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo vivo.",
+          "direction": "to-target",
+          "answers": [
+            "Lo vivo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi lavo.",
+          "answers": [
+            "Mi lavo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sì o no?\"",
+          "choices": [
+            "¿Sí o no?",
+            "Lo vi.",
+            "Tengo sed."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo farò.",
+          "direction": "to-source",
+          "answers": [
+            "Lo haré."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¡Vete de aquí!",
+          "direction": "to-target",
+          "answers": [
+            "Vai via!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È pazza.",
+          "answers": [
+            "È pazza."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "Phrases 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1230571",
+          "term": "È nuova?",
+          "translation": "¿Eres nueva?",
+          "attribution": "Tatoeba #1230571 by Guybrush88; translation #1596405 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1230571"
+        },
+        {
+          "id": "tatoeba-1255426",
+          "term": "È un DJ.",
+          "translation": "Él es DJ.",
+          "attribution": "Tatoeba #1255426 by Guybrush88; translation #1314247 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255426"
+        },
+        {
+          "id": "tatoeba-1255447",
+          "term": "È morta.",
+          "translation": "Ella está muerta.",
+          "attribution": "Tatoeba #1255447 by Guybrush88; translation #774112 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255447"
+        },
+        {
+          "id": "tatoeba-1341858",
+          "term": "È magia.",
+          "translation": "Es magia.",
+          "attribution": "Tatoeba #1341858 by Guybrush88; translation #1535476 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1341858"
+        },
+        {
+          "id": "tatoeba-1472383",
+          "term": "È russa.",
+          "translation": "Ella es rusa.",
+          "attribution": "Tatoeba #1472383 by Guybrush88; translation #1713612 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1472383"
+        },
+        {
+          "id": "tatoeba-1540908",
+          "term": "Si vede?",
+          "translation": "¿Se ve?",
+          "attribution": "Tatoeba #1540908 by Guybrush88; translation #8368725 by arh",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1540908"
+        },
+        {
+          "id": "tatoeba-1936946",
+          "term": "Mi vede?",
+          "translation": "¿Me ves?",
+          "attribution": "Tatoeba #1936946 by Guybrush88; translation #2194520 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1936946"
+        },
+        {
+          "id": "tatoeba-1989047",
+          "term": "Sam, no!",
+          "translation": "¡Sam, no!",
+          "attribution": "Tatoeba #1989047 by Guybrush88; translation #1989041 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1989047"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È nuova?\"",
+          "choices": [
+            "Ella está muerta.",
+            "¿Eres nueva?",
+            "Él es DJ."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È un DJ.",
+          "direction": "to-source",
+          "answers": [
+            "Él es DJ."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ella está muerta.",
+          "direction": "to-target",
+          "answers": [
+            "È morta."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È magia.",
+          "answers": [
+            "È magia."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È russa.\"",
+          "choices": [
+            "Él es DJ.",
+            "Ella es rusa.",
+            "¿Eres nueva?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Si vede?",
+          "direction": "to-source",
+          "answers": [
+            "¿Se ve?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Me ves?",
+          "direction": "to-target",
+          "answers": [
+            "Mi vede?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sam, no!",
+          "answers": [
+            "Sam, no!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "Phrases 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3427618",
+          "term": "Di già?!",
+          "translation": "¡¿Ya?!",
+          "attribution": "Tatoeba #3427618 by Guybrush88; translation #4410073 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3427618"
+        },
+        {
+          "id": "tatoeba-8476016",
+          "term": "Ci odia.",
+          "translation": "Nos odia.",
+          "attribution": "Tatoeba #8476016 by Guybrush88; translation #6813341 by arh",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8476016"
+        },
+        {
+          "id": "tatoeba-10012861",
+          "term": "È greca.",
+          "translation": "Es griega.",
+          "attribution": "Tatoeba #10012861 by Guybrush88; translation #10236618 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10012861"
+        },
+        {
+          "id": "tatoeba-10451579",
+          "term": "È greco.",
+          "translation": "Es griego.",
+          "attribution": "Tatoeba #10451579 by Guybrush88; translation #12629385 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10451579"
+        },
+        {
+          "id": "tatoeba-4380",
+          "term": "E allora?",
+          "translation": "¿Entonces qué?",
+          "attribution": "Tatoeba #4380 by Pharamp; translation #2546 by Raimondi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4380"
+        },
+        {
+          "id": "tatoeba-4515",
+          "term": "Dove vai?",
+          "translation": "¿Adónde vas?",
+          "attribution": "Tatoeba #4515 by Guybrush88; translation #2999 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4515",
+          "alternatives": [
+            "¿A dónde vas?"
+          ]
+        },
+        {
+          "id": "tatoeba-4528",
+          "term": "Di chi è?",
+          "translation": "¿De quién es?",
+          "attribution": "Tatoeba #4528 by Guybrush88; translation #1248533 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4528"
+        },
+        {
+          "id": "tatoeba-376172",
+          "term": "Dove sei?",
+          "translation": "¿Dónde estás?",
+          "attribution": "Tatoeba #376172 by martin; translation #2998 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376172"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Di già?!\"",
+          "choices": [
+            "Nos odia.",
+            "¡¿Ya?!",
+            "Es griega."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ci odia.",
+          "direction": "to-source",
+          "answers": [
+            "Nos odia."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Es griega.",
+          "direction": "to-target",
+          "answers": [
+            "È greca."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È greco.",
+          "answers": [
+            "È greco."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E allora?\"",
+          "choices": [
+            "¡¿Ya?!",
+            "Nos odia.",
+            "¿Entonces qué?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove vai?",
+          "direction": "to-source",
+          "answers": [
+            "¿Adónde vas?",
+            "¿A dónde vas?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿De quién es?",
+          "direction": "to-target",
+          "answers": [
+            "Di chi è?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dove sei?",
+          "answers": [
+            "Dove sei?"
+          ]
+        }
+      ]
+    }
+  ]
+}

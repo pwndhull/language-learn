@@ -1,0 +1,670 @@
+{
+  "id": "tatoeba-03",
+  "title": "Everyday sentences 3",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "Phrases 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4381741",
+          "term": "Ma che è?",
+          "translation": "Pero ¿qué es?",
+          "attribution": "Tatoeba #4381741 by Guybrush88; translation #7996491 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4381741"
+        },
+        {
+          "id": "tatoeba-4642482",
+          "term": "Dan cenò?",
+          "translation": "¿Dan cenó?",
+          "attribution": "Tatoeba #4642482 by Guybrush88; translation #4647870 by saverius",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4642482"
+        },
+        {
+          "id": "tatoeba-4897256",
+          "term": "È simile.",
+          "translation": "Es parecido.",
+          "attribution": "Tatoeba #4897256 by Guybrush88; translation #10006841 by ecorralest101",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4897256"
+        },
+        {
+          "id": "tatoeba-5767361",
+          "term": "Al ladro!",
+          "translation": "¡Al ladrón!",
+          "attribution": "Tatoeba #5767361 by Guybrush88; translation #10366615 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5767361"
+        },
+        {
+          "id": "tatoeba-7037662",
+          "term": "È freddo?",
+          "translation": "¿Está frío?",
+          "attribution": "Tatoeba #7037662 by Guybrush88; translation #6992412 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7037662"
+        },
+        {
+          "id": "tatoeba-7037663",
+          "term": "È fredda?",
+          "translation": "¿Está fría?",
+          "attribution": "Tatoeba #7037663 by Guybrush88; translation #6992413 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7037663"
+        },
+        {
+          "id": "tatoeba-8453036",
+          "term": "Sei Mary?",
+          "translation": "¿Tú eres Mary?",
+          "attribution": "Tatoeba #8453036 by Luiaard; translation #8453030 by Luiaard",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8453036"
+        },
+        {
+          "id": "tatoeba-14077747",
+          "term": "È sordo ?",
+          "translation": "¿Es sordo?",
+          "attribution": "Tatoeba #14077747 by unforgiven95; translation #12041105 by JSKabylie15",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14077747"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ma che è?\"",
+          "choices": [
+            "¿Dan cenó?",
+            "Pero ¿qué es?",
+            "Es parecido."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Dan cenò?",
+          "direction": "to-source",
+          "answers": [
+            "¿Dan cenó?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Es parecido.",
+          "direction": "to-target",
+          "answers": [
+            "È simile."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Al ladro!",
+          "answers": [
+            "Al ladro!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È freddo?\"",
+          "choices": [
+            "¿Está frío?",
+            "Pero ¿qué es?",
+            "¿Dan cenó?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È fredda?",
+          "direction": "to-source",
+          "answers": [
+            "¿Está fría?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Tú eres Mary?",
+          "direction": "to-target",
+          "answers": [
+            "Sei Mary?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È sordo ?",
+          "answers": [
+            "È sordo ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "Phrases 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4371",
+          "term": "Che cos'è?",
+          "translation": "¿Qué es eso?",
+          "attribution": "Tatoeba #4371 by TRANG; translation #2484 by TRANG",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4371",
+          "alternatives": [
+            "¿Qué es esto?"
+          ]
+        },
+        {
+          "id": "tatoeba-4378",
+          "term": "Mi manchi.",
+          "translation": "Te extraño.",
+          "attribution": "Tatoeba #4378 by Pharamp; translation #436802 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4378",
+          "alternatives": [
+            "Te echo de menos."
+          ]
+        },
+        {
+          "id": "tatoeba-4486",
+          "term": "Fa freddo.",
+          "translation": "Hace frío.",
+          "attribution": "Tatoeba #4486 by Guybrush88; translation #2926 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4486"
+        },
+        {
+          "id": "tatoeba-119812",
+          "term": "Ciao, Tom.",
+          "translation": "Hola, Tom.",
+          "attribution": "Tatoeba #119812 by 9h0ost; translation #351033 by batou187",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/119812",
+          "alternatives": [
+            "¡Hola, Tom!"
+          ]
+        },
+        {
+          "id": "tatoeba-347404",
+          "term": "Buon anno!",
+          "translation": "¡Feliz año!",
+          "attribution": "Tatoeba #347404 by grantortino; translation #3206623 by cueyayotl",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/347404"
+        },
+        {
+          "id": "tatoeba-374006",
+          "term": "Sono alto.",
+          "translation": "Soy alto.",
+          "attribution": "Tatoeba #374006 by Pharamp; translation #436276 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/374006"
+        },
+        {
+          "id": "tatoeba-374432",
+          "term": "È a Tokyo.",
+          "translation": "Él está en Tokio.",
+          "attribution": "Tatoeba #374432 by Pharamp; translation #1084769 by arashi_29",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/374432"
+        },
+        {
+          "id": "tatoeba-375424",
+          "term": "Ma perché?",
+          "translation": "¿Pero por qué?",
+          "attribution": "Tatoeba #375424 by martin; translation #457506 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/375424"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Che cos'è?\"",
+          "choices": [
+            "Hace frío.",
+            "Te extraño.",
+            "¿Qué es eso?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi manchi.",
+          "direction": "to-source",
+          "answers": [
+            "Te extraño.",
+            "Te echo de menos."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Hace frío.",
+          "direction": "to-target",
+          "answers": [
+            "Fa freddo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ciao, Tom.",
+          "answers": [
+            "Ciao, Tom."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Buon anno!\"",
+          "choices": [
+            "¿Qué es eso?",
+            "Te extraño.",
+            "¡Feliz año!"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono alto.",
+          "direction": "to-source",
+          "answers": [
+            "Soy alto."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Él está en Tokio.",
+          "direction": "to-target",
+          "answers": [
+            "È a Tokyo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ma perché?",
+          "answers": [
+            "Ma perché?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "Phrases 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-376531",
+          "term": "È mio zio.",
+          "translation": "Él es mi tío.",
+          "attribution": "Tatoeba #376531 by Pharamp; translation #1249591 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376531"
+        },
+        {
+          "id": "tatoeba-378892",
+          "term": "Mi annoio.",
+          "translation": "Me aburro.",
+          "attribution": "Tatoeba #378892 by Pharamp; translation #455882 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/378892"
+        },
+        {
+          "id": "tatoeba-379740",
+          "term": "Sono ateo.",
+          "translation": "Soy ateo.",
+          "attribution": "Tatoeba #379740 by Pharamp; translation #379742 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379740"
+        },
+        {
+          "id": "tatoeba-379779",
+          "term": "Ho freddo.",
+          "translation": "Tengo frío.",
+          "attribution": "Tatoeba #379779 by Pharamp; translation #436326 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379779"
+        },
+        {
+          "id": "tatoeba-383499",
+          "term": "Perché io?",
+          "translation": "¿Por qué yo?",
+          "attribution": "Tatoeba #383499 by Pharamp; translation #720463 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383499"
+        },
+        {
+          "id": "tatoeba-383501",
+          "term": "Perché no?",
+          "translation": "¿Por qué no?",
+          "attribution": "Tatoeba #383501 by Pharamp; translation #504549 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383501"
+        },
+        {
+          "id": "tatoeba-388460",
+          "term": "Lo odiava.",
+          "translation": "Ella le odiaba.",
+          "attribution": "Tatoeba #388460 by Pharamp; translation #581213 by darinmex",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/388460"
+        },
+        {
+          "id": "tatoeba-395958",
+          "term": "Vivono là.",
+          "translation": "Viven allá.",
+          "attribution": "Tatoeba #395958 by Pharamp; translation #1158691 by nancy",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/395958"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È mio zio.\"",
+          "choices": [
+            "Él es mi tío.",
+            "Me aburro.",
+            "Soy ateo."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi annoio.",
+          "direction": "to-source",
+          "answers": [
+            "Me aburro."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Soy ateo.",
+          "direction": "to-target",
+          "answers": [
+            "Sono ateo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ho freddo.",
+          "answers": [
+            "Ho freddo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Perché io?\"",
+          "choices": [
+            "¿Por qué yo?",
+            "Me aburro.",
+            "Él es mi tío."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Perché no?",
+          "direction": "to-source",
+          "answers": [
+            "¿Por qué no?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ella le odiaba.",
+          "direction": "to-target",
+          "answers": [
+            "Lo odiava."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Vivono là.",
+          "answers": [
+            "Vivono là."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "Phrases 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-429826",
+          "term": "Sei nuovo?",
+          "translation": "¿Eres nuevo?",
+          "attribution": "Tatoeba #429826 by Pharamp; translation #530655 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/429826"
+        },
+        {
+          "id": "tatoeba-644870",
+          "term": "Dov'è Jim?",
+          "translation": "¿Dónde está Jim?",
+          "attribution": "Tatoeba #644870 by Guybrush88; translation #644858 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/644870"
+        },
+        {
+          "id": "tatoeba-699612",
+          "term": "Lui dov'è?",
+          "translation": "¿Dónde está él?",
+          "attribution": "Tatoeba #699612 by Heracleum; translation #696545 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/699612"
+        },
+        {
+          "id": "tatoeba-706290",
+          "term": "Cosa vuoi?",
+          "translation": "¿Qué quieres?",
+          "attribution": "Tatoeba #706290 by Guybrush88; translation #2802 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/706290"
+        },
+        {
+          "id": "tatoeba-723122",
+          "term": "Ben fatto!",
+          "translation": "¡Bien hecho!",
+          "attribution": "Tatoeba #723122 by Guybrush88; translation #464479 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/723122"
+        },
+        {
+          "id": "tatoeba-724396",
+          "term": "C'è vento.",
+          "translation": "Hace viento.",
+          "attribution": "Tatoeba #724396 by Guybrush88; translation #2353315 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/724396"
+        },
+        {
+          "id": "tatoeba-737646",
+          "term": "Sono John.",
+          "translation": "Soy John.",
+          "attribution": "Tatoeba #737646 by Guybrush88; translation #1240847 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/737646"
+        },
+        {
+          "id": "tatoeba-803686",
+          "term": "Io esisto?",
+          "translation": "¿Yo existo?",
+          "attribution": "Tatoeba #803686 by Guybrush88; translation #1539886 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/803686"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sei nuovo?\"",
+          "choices": [
+            "¿Eres nuevo?",
+            "¿Dónde está él?",
+            "¿Dónde está Jim?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Dov'è Jim?",
+          "direction": "to-source",
+          "answers": [
+            "¿Dónde está Jim?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Dónde está él?",
+          "direction": "to-target",
+          "answers": [
+            "Lui dov'è?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Cosa vuoi?",
+          "answers": [
+            "Cosa vuoi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ben fatto!\"",
+          "choices": [
+            "¿Dónde está Jim?",
+            "¡Bien hecho!",
+            "¿Eres nuevo?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "C'è vento.",
+          "direction": "to-source",
+          "answers": [
+            "Hace viento."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Soy John.",
+          "direction": "to-target",
+          "answers": [
+            "Sono John."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io esisto?",
+          "answers": [
+            "Io esisto?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "Phrases 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-843132",
+          "term": "Non lo so.",
+          "translation": "No sé.",
+          "attribution": "Tatoeba #843132 by riccioberto; translation #376608 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/843132",
+          "alternatives": [
+            "No lo sé."
+          ]
+        },
+        {
+          "id": "tatoeba-848167",
+          "term": "È vecchio.",
+          "translation": "Él es viejo.",
+          "attribution": "Tatoeba #848167 by Mauritz; translation #1249857 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/848167"
+        },
+        {
+          "id": "tatoeba-860644",
+          "term": "Dove sono?",
+          "translation": "¿Dónde estoy?",
+          "attribution": "Tatoeba #860644 by riccioberto; translation #659096 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/860644"
+        },
+        {
+          "id": "tatoeba-968092",
+          "term": "Aoi danza.",
+          "translation": "Aoi baila.",
+          "attribution": "Tatoeba #968092 by riccioberto; translation #576607 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/968092"
+        },
+        {
+          "id": "tatoeba-1004030",
+          "term": "Non è qui.",
+          "translation": "Él no está aquí.",
+          "attribution": "Tatoeba #1004030 by Guybrush88; translation #5980069 by Ricardo14",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1004030"
+        },
+        {
+          "id": "tatoeba-1068342",
+          "term": "Chi è lei?",
+          "translation": "¿Quién es ella?",
+          "attribution": "Tatoeba #1068342 by Guybrush88; translation #687733 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1068342"
+        },
+        {
+          "id": "tatoeba-1086392",
+          "term": "Chi cerca?",
+          "translation": "¿Qué buscás?",
+          "attribution": "Tatoeba #1086392 by Guybrush88; translation #1086404 by hayastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1086392"
+        },
+        {
+          "id": "tatoeba-1158576",
+          "term": "Che vuole?",
+          "translation": "¿Qué quiere?",
+          "attribution": "Tatoeba #1158576 by Guybrush88; translation #2038287 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1158576"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non lo so.\"",
+          "choices": [
+            "¿Dónde estoy?",
+            "Él es viejo.",
+            "No sé."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È vecchio.",
+          "direction": "to-source",
+          "answers": [
+            "Él es viejo."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Dónde estoy?",
+          "direction": "to-target",
+          "answers": [
+            "Dove sono?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Aoi danza.",
+          "answers": [
+            "Aoi danza."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non è qui.\"",
+          "choices": [
+            "Él no está aquí.",
+            "Él es viejo.",
+            "No sé."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Chi è lei?",
+          "direction": "to-source",
+          "answers": [
+            "¿Quién es ella?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "¿Qué buscás?",
+          "direction": "to-target",
+          "answers": [
+            "Chi cerca?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Che vuole?",
+          "answers": [
+            "Che vuole?"
+          ]
+        }
+      ]
+    }
+  ]
+}

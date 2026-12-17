@@ -1,0 +1,686 @@
+{
+  "id": "tatoeba-02",
+  "title": "Everyday sentences 2",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-6",
+      "title": "Phrases 6",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5767936",
+          "term": "Li odio.",
+          "translation": "Ich hasse sie.",
+          "attribution": "Tatoeba #5767936 by Guybrush88; translation #7456457 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5767936"
+        },
+        {
+          "id": "tatoeba-5767938",
+          "term": "Le odio.",
+          "translation": "Ich hasse sie.",
+          "attribution": "Tatoeba #5767938 by Guybrush88; translation #7456457 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5767938"
+        },
+        {
+          "id": "tatoeba-7812414",
+          "term": "È un sì?",
+          "translation": "Ist das ein Ja?",
+          "attribution": "Tatoeba #7812414 by Guybrush88; translation #7850592 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7812414"
+        },
+        {
+          "id": "tatoeba-14084359",
+          "term": "Tu vedi.",
+          "translation": "Du siehst.",
+          "attribution": "Tatoeba #14084359 by Guybrush88; translation #8320356 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084359"
+        },
+        {
+          "id": "tatoeba-14084361",
+          "term": "Io vedo.",
+          "translation": "Ich sehe.",
+          "attribution": "Tatoeba #14084361 by Guybrush88; translation #8320355 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084361"
+        },
+        {
+          "id": "tatoeba-14084370",
+          "term": "Tu bevi.",
+          "translation": "Du trinkst.",
+          "attribution": "Tatoeba #14084370 by Guybrush88; translation #8320349 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084370"
+        },
+        {
+          "id": "tatoeba-4380",
+          "term": "E allora?",
+          "translation": "Na und?",
+          "attribution": "Tatoeba #4380 by Pharamp; translation #142 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4380"
+        },
+        {
+          "id": "tatoeba-4515",
+          "term": "Dove vai?",
+          "translation": "Wohin gehst du?",
+          "attribution": "Tatoeba #4515 by Guybrush88; translation #970 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4515"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Li odio.\"",
+          "choices": [
+            "Ich hasse sie.",
+            "Ist das ein Ja?",
+            "Ich hasse sie."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Le odio.",
+          "direction": "to-source",
+          "answers": [
+            "Ich hasse sie."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ist das ein Ja?",
+          "direction": "to-target",
+          "answers": [
+            "È un sì?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Tu vedi.",
+          "answers": [
+            "Tu vedi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Io vedo.\"",
+          "choices": [
+            "Ich sehe.",
+            "Ich hasse sie.",
+            "Ich hasse sie."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu bevi.",
+          "direction": "to-source",
+          "answers": [
+            "Du trinkst."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Na und?",
+          "direction": "to-target",
+          "answers": [
+            "E allora?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dove vai?",
+          "answers": [
+            "Dove vai?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-7",
+      "title": "Phrases 7",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4528",
+          "term": "Di chi è?",
+          "translation": "Wem gehört das?",
+          "attribution": "Tatoeba #4528 by Guybrush88; translation #1131 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4528"
+        },
+        {
+          "id": "tatoeba-376172",
+          "term": "Dove sei?",
+          "translation": "Wo bist du?",
+          "attribution": "Tatoeba #376172 by martin; translation #964 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376172"
+        },
+        {
+          "id": "tatoeba-379531",
+          "term": "È felice.",
+          "translation": "Er ist glücklich.",
+          "attribution": "Tatoeba #379531 by Pharamp; translation #652032 by Esperantostern",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379531",
+          "alternatives": [
+            "Sie ist glücklich."
+          ]
+        },
+        {
+          "id": "tatoeba-379692",
+          "term": "Hai fame?",
+          "translation": "Bist du hungrig?",
+          "attribution": "Tatoeba #379692 by Pharamp; translation #5501464 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379692"
+        },
+        {
+          "id": "tatoeba-380446",
+          "term": "Che vuoi?",
+          "translation": "Was willst du?",
+          "attribution": "Tatoeba #380446 by Pharamp; translation #457931 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380446",
+          "alternatives": [
+            "Was möchtest du?"
+          ]
+        },
+        {
+          "id": "tatoeba-380765",
+          "term": "Ti credo.",
+          "translation": "Ich glaube dir.",
+          "attribution": "Tatoeba #380765 by Pharamp; translation #593352 by cost",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380765"
+        },
+        {
+          "id": "tatoeba-384891",
+          "term": "È lunedì.",
+          "translation": "Es ist Montag.",
+          "attribution": "Tatoeba #384891 by Pharamp; translation #621616 by kolonjano",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/384891"
+        },
+        {
+          "id": "tatoeba-392313",
+          "term": "So tutto.",
+          "translation": "Ich weiß alles.",
+          "attribution": "Tatoeba #392313 by Guybrush88; translation #392312 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/392313"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Di chi è?\"",
+          "choices": [
+            "Wem gehört das?",
+            "Er ist glücklich.",
+            "Wo bist du?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Dove sei?",
+          "direction": "to-source",
+          "answers": [
+            "Wo bist du?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Er ist glücklich.",
+          "direction": "to-target",
+          "answers": [
+            "È felice."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Hai fame?",
+          "answers": [
+            "Hai fame?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Che vuoi?\"",
+          "choices": [
+            "Wem gehört das?",
+            "Was willst du?",
+            "Wo bist du?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ti credo.",
+          "direction": "to-source",
+          "answers": [
+            "Ich glaube dir."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Es ist Montag.",
+          "direction": "to-target",
+          "answers": [
+            "È lunedì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "So tutto.",
+          "answers": [
+            "So tutto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-8",
+      "title": "Phrases 8",
+      "vocabulary": [
+        {
+          "id": "tatoeba-397488",
+          "term": "Di nulla.",
+          "translation": "Bitte.",
+          "attribution": "Tatoeba #397488 by Pharamp; translation #397483 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/397488",
+          "alternatives": [
+            "Schon gut!"
+          ]
+        },
+        {
+          "id": "tatoeba-399098",
+          "term": "Non fumo.",
+          "translation": "Ich rauche nicht.",
+          "attribution": "Tatoeba #399098 by Pharamp; translation #398953 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/399098"
+        },
+        {
+          "id": "tatoeba-411429",
+          "term": "Io corro.",
+          "translation": "Ich renne.",
+          "attribution": "Tatoeba #411429 by shoras; translation #383311 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/411429"
+        },
+        {
+          "id": "tatoeba-602015",
+          "term": "A domani.",
+          "translation": "Bis morgen!",
+          "attribution": "Tatoeba #602015 by Guybrush88; translation #353258 by lilygilder",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/602015",
+          "alternatives": [
+            "Wir sehen uns dann morgen!"
+          ]
+        },
+        {
+          "id": "tatoeba-653767",
+          "term": "Sto bene.",
+          "translation": "Es geht mir gut.",
+          "attribution": "Tatoeba #653767 by Guybrush88; translation #2705321 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/653767"
+        },
+        {
+          "id": "tatoeba-737483",
+          "term": "Era così.",
+          "translation": "So war es.",
+          "attribution": "Tatoeba #737483 by Guybrush88; translation #1768964 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/737483",
+          "alternatives": [
+            "So ist es gewesen."
+          ]
+        },
+        {
+          "id": "tatoeba-772639",
+          "term": "Sono Lin.",
+          "translation": "Ich bin Lin.",
+          "attribution": "Tatoeba #772639 by Pharamp; translation #772638 by Shishir",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/772639"
+        },
+        {
+          "id": "tatoeba-817759",
+          "term": "Il pieno.",
+          "translation": "Volltanken.",
+          "attribution": "Tatoeba #817759 by Cocorico; translation #1004895 by Sudajaengi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/817759"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Di nulla.\"",
+          "choices": [
+            "Bitte.",
+            "Ich renne.",
+            "Ich rauche nicht."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Non fumo.",
+          "direction": "to-source",
+          "answers": [
+            "Ich rauche nicht."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich renne.",
+          "direction": "to-target",
+          "answers": [
+            "Io corro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "A domani.",
+          "answers": [
+            "A domani."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sto bene.\"",
+          "choices": [
+            "Es geht mir gut.",
+            "Bitte.",
+            "Ich rauche nicht."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Era così.",
+          "direction": "to-source",
+          "answers": [
+            "So war es.",
+            "So ist es gewesen."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich bin Lin.",
+          "direction": "to-target",
+          "answers": [
+            "Sono Lin."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Il pieno.",
+          "answers": [
+            "Il pieno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-9",
+      "title": "Phrases 9",
+      "vocabulary": [
+        {
+          "id": "tatoeba-938952",
+          "term": "Ti piace?",
+          "translation": "Gefällt es dir?",
+          "attribution": "Tatoeba #938952 by zhou24; translation #1792947 by BraveSentry",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/938952"
+        },
+        {
+          "id": "tatoeba-1054019",
+          "term": "Non fuma.",
+          "translation": "Er raucht nicht.",
+          "attribution": "Tatoeba #1054019 by Guybrush88; translation #367350 by lilygilder",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1054019",
+          "alternatives": [
+            "Sie raucht nicht."
+          ]
+        },
+        {
+          "id": "tatoeba-1073174",
+          "term": "Non male.",
+          "translation": "Nicht schlecht.",
+          "attribution": "Tatoeba #1073174 by Guybrush88; translation #425574 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1073174"
+        },
+        {
+          "id": "tatoeba-1081423",
+          "term": "Si calmi.",
+          "translation": "Beruhigen Sie sich!",
+          "attribution": "Tatoeba #1081423 by Guybrush88; translation #1215459 by PeterR",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1081423"
+        },
+        {
+          "id": "tatoeba-1084140",
+          "term": "Lo mangi!",
+          "translation": "Essen Sie es!",
+          "attribution": "Tatoeba #1084140 by Guybrush88; translation #7069413 by AmarMecheri",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1084140"
+        },
+        {
+          "id": "tatoeba-1087317",
+          "term": "È attiva.",
+          "translation": "Sie ist aktiv.",
+          "attribution": "Tatoeba #1087317 by riccioberto; translation #454014 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1087317"
+        },
+        {
+          "id": "tatoeba-1087382",
+          "term": "Lei fuma?",
+          "translation": "Raucht sie?",
+          "attribution": "Tatoeba #1087382 by riccioberto; translation #8082802 by Luiaard",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1087382",
+          "alternatives": [
+            "Rauchen Sie?"
+          ]
+        },
+        {
+          "id": "tatoeba-1098171",
+          "term": "È cinese?",
+          "translation": "Ist er Chinese?",
+          "attribution": "Tatoeba #1098171 by Guybrush88; translation #1880988 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1098171",
+          "alternatives": [
+            "Ist sie Chinesin?"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ti piace?\"",
+          "choices": [
+            "Nicht schlecht.",
+            "Er raucht nicht.",
+            "Gefällt es dir?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non fuma.",
+          "direction": "to-source",
+          "answers": [
+            "Er raucht nicht.",
+            "Sie raucht nicht."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Nicht schlecht.",
+          "direction": "to-target",
+          "answers": [
+            "Non male."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Si calmi.",
+          "answers": [
+            "Si calmi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo mangi!\"",
+          "choices": [
+            "Er raucht nicht.",
+            "Gefällt es dir?",
+            "Essen Sie es!"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È attiva.",
+          "direction": "to-source",
+          "answers": [
+            "Sie ist aktiv."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Raucht sie?",
+          "direction": "to-target",
+          "answers": [
+            "Lei fuma?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È cinese?",
+          "answers": [
+            "È cinese?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-10",
+      "title": "Phrases 10",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1115029",
+          "term": "Mi amate?",
+          "translation": "Liebt ihr mich?",
+          "attribution": "Tatoeba #1115029 by Guybrush88; translation #850869 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1115029"
+        },
+        {
+          "id": "tatoeba-1136250",
+          "term": "Mi segua!",
+          "translation": "Folgen Sie mir!",
+          "attribution": "Tatoeba #1136250 by Guybrush88; translation #1136225 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1136250"
+        },
+        {
+          "id": "tatoeba-1157732",
+          "term": "Si sieda!",
+          "translation": "Hinsetzen!",
+          "attribution": "Tatoeba #1157732 by Guybrush88; translation #12503109 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1157732",
+          "alternatives": [
+            "Setzen Sie sich!"
+          ]
+        },
+        {
+          "id": "tatoeba-1207390",
+          "term": "Ci pensi.",
+          "translation": "Überlegen Sie es sich.",
+          "attribution": "Tatoeba #1207390 by Guybrush88; translation #12537026 by kbylr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1207390"
+        },
+        {
+          "id": "tatoeba-1231819",
+          "term": "No, papà!",
+          "translation": "Nein, Papa!",
+          "attribution": "Tatoeba #1231819 by Guybrush88; translation #1367353 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1231819"
+        },
+        {
+          "id": "tatoeba-1255272",
+          "term": "È bianco.",
+          "translation": "Es ist weiß.",
+          "attribution": "Tatoeba #1255272 by Guybrush88; translation #2116799 by Tamy",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255272"
+        },
+        {
+          "id": "tatoeba-1255274",
+          "term": "È bianca.",
+          "translation": "Sie ist weiß.",
+          "attribution": "Tatoeba #1255274 by Guybrush88; translation #2124983 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255274"
+        },
+        {
+          "id": "tatoeba-1255429",
+          "term": "Mi piace.",
+          "translation": "Ich mag ihn.",
+          "attribution": "Tatoeba #1255429 by Guybrush88; translation #907721 by Sudajaengi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255429"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi amate?\"",
+          "choices": [
+            "Hinsetzen!",
+            "Folgen Sie mir!",
+            "Liebt ihr mich?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi segua!",
+          "direction": "to-source",
+          "answers": [
+            "Folgen Sie mir!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Hinsetzen!",
+          "direction": "to-target",
+          "answers": [
+            "Si sieda!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci pensi.",
+          "answers": [
+            "Ci pensi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"No, papà!\"",
+          "choices": [
+            "Folgen Sie mir!",
+            "Nein, Papa!",
+            "Liebt ihr mich?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È bianco.",
+          "direction": "to-source",
+          "answers": [
+            "Es ist weiß."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sie ist weiß.",
+          "direction": "to-target",
+          "answers": [
+            "È bianca."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi piace.",
+          "answers": [
+            "Mi piace."
+          ]
+        }
+      ]
+    }
+  ]
+}

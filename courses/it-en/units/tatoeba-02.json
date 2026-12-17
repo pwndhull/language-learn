@@ -1,0 +1,724 @@
+{
+  "id": "tatoeba-02",
+  "title": "Everyday sentences 2",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-6",
+      "title": "Phrases 6",
+      "vocabulary": [
+        {
+          "id": "tatoeba-9734851",
+          "term": "Lo ho!",
+          "translation": "I have it!",
+          "attribution": "Tatoeba #9734851 by Guybrush88; translation #9722981 by ariarin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9734851"
+        },
+        {
+          "id": "tatoeba-9734852",
+          "term": "La ho!",
+          "translation": "I have it!",
+          "attribution": "Tatoeba #9734852 by Guybrush88; translation #9722981 by ariarin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9734852"
+        },
+        {
+          "id": "tatoeba-13505871",
+          "term": "È Dio.",
+          "translation": "You are God.",
+          "attribution": "Tatoeba #13505871 by Guybrush88; translation #12732823 by menaud",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13505871"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "I love you.",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #1434 by awael58",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389"
+        },
+        {
+          "id": "tatoeba-373871",
+          "term": "È vero?",
+          "translation": "Is it true?",
+          "attribution": "Tatoeba #373871 by Pharamp; translation #378827 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373871",
+          "alternatives": [
+            "Is that true?",
+            "Is that real?"
+          ]
+        },
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "Dunno.",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #4422211 by emmarghx",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606",
+          "alternatives": [
+            "I don't know."
+          ]
+        },
+        {
+          "id": "tatoeba-380194",
+          "term": "Vi amo.",
+          "translation": "I love you.",
+          "attribution": "Tatoeba #380194 by Pharamp; translation #1434 by awael58",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380194"
+        },
+        {
+          "id": "tatoeba-428083",
+          "term": "Mi ami?",
+          "translation": "Do you love me?",
+          "attribution": "Tatoeba #428083 by Pharamp; translation #321497 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/428083"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo ho!\"",
+          "choices": [
+            "I have it!",
+            "I have it!",
+            "You are God."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "La ho!",
+          "direction": "to-source",
+          "answers": [
+            "I have it!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "You are God.",
+          "direction": "to-target",
+          "answers": [
+            "È Dio."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ti amo.",
+          "answers": [
+            "Ti amo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È vero?\"",
+          "choices": [
+            "I have it!",
+            "I have it!",
+            "Is it true?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non so.",
+          "direction": "to-source",
+          "answers": [
+            "Dunno.",
+            "I don't know."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "I love you.",
+          "direction": "to-target",
+          "answers": [
+            "Vi amo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi ami?",
+          "answers": [
+            "Mi ami?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-7",
+      "title": "Phrases 7",
+      "vocabulary": [
+        {
+          "id": "tatoeba-635287",
+          "term": "Lo sai?",
+          "translation": "Do you know?",
+          "attribution": "Tatoeba #635287 by Guybrush88; translation #619875 by ulyssemc1",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/635287",
+          "alternatives": [
+            "Do you know it?"
+          ]
+        },
+        {
+          "id": "tatoeba-635288",
+          "term": "La sai?",
+          "translation": "Do you know it?",
+          "attribution": "Tatoeba #635288 by Guybrush88; translation #590980 by jakov",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/635288"
+        },
+        {
+          "id": "tatoeba-637072",
+          "term": "Ma va'!",
+          "translation": "You don't say!",
+          "attribution": "Tatoeba #637072 by bruno_b; translation #637051 by Dejo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/637072"
+        },
+        {
+          "id": "tatoeba-776976",
+          "term": "La amo.",
+          "translation": "I love it.",
+          "attribution": "Tatoeba #776976 by remod; translation #3812708 by robbieheslop",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/776976",
+          "alternatives": [
+            "I love you.",
+            "I love her."
+          ]
+        },
+        {
+          "id": "tatoeba-990269",
+          "term": "Chi sa?",
+          "translation": "Who knows?",
+          "attribution": "Tatoeba #990269 by Guybrush88; translation #276369 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/990269"
+        },
+        {
+          "id": "tatoeba-1062101",
+          "term": "Di qua.",
+          "translation": "This way.",
+          "attribution": "Tatoeba #1062101 by Mofli; translation #464224 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1062101"
+        },
+        {
+          "id": "tatoeba-1097984",
+          "term": "È cosa?",
+          "translation": "He's what?",
+          "attribution": "Tatoeba #1097984 by Guybrush88; translation #2490782 by Opiejay888",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1097984",
+          "alternatives": [
+            "It's what?",
+            "She's what?",
+            "You're what?"
+          ]
+        },
+        {
+          "id": "tatoeba-1115028",
+          "term": "Mi ama?",
+          "translation": "Do you love me?",
+          "attribution": "Tatoeba #1115028 by Guybrush88; translation #321497 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1115028",
+          "alternatives": [
+            "Does he love me?",
+            "Does she love me?"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo sai?\"",
+          "choices": [
+            "Do you know it?",
+            "Do you know?",
+            "You don't say!"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "La sai?",
+          "direction": "to-source",
+          "answers": [
+            "Do you know it?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "You don't say!",
+          "direction": "to-target",
+          "answers": [
+            "Ma va'!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "La amo.",
+          "answers": [
+            "La amo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Chi sa?\"",
+          "choices": [
+            "Do you know it?",
+            "Who knows?",
+            "Do you know?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Di qua.",
+          "direction": "to-source",
+          "answers": [
+            "This way."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He's what?",
+          "direction": "to-target",
+          "answers": [
+            "È cosa?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi ama?",
+          "answers": [
+            "Mi ama?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-8",
+      "title": "Phrases 8",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1255444",
+          "term": "È alto?",
+          "translation": "Is he tall?",
+          "attribution": "Tatoeba #1255444 by Guybrush88; translation #302406 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255444"
+        },
+        {
+          "id": "tatoeba-1260025",
+          "term": "Sei tu?",
+          "translation": "Is it you?",
+          "attribution": "Tatoeba #1260025 by Guybrush88; translation #1259560 by Scott",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1260025",
+          "alternatives": [
+            "Is that you?"
+          ]
+        },
+        {
+          "id": "tatoeba-1292217",
+          "term": "È sexy.",
+          "translation": "He's sexy.",
+          "attribution": "Tatoeba #1292217 by Guybrush88; translation #288007 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1292217",
+          "alternatives": [
+            "She's smoking hot.",
+            "She is smoking hot."
+          ]
+        },
+        {
+          "id": "tatoeba-1386047",
+          "term": "Lo uso.",
+          "translation": "I use it.",
+          "attribution": "Tatoeba #1386047 by Guybrush88; translation #254813 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1386047"
+        },
+        {
+          "id": "tatoeba-1386048",
+          "term": "La uso.",
+          "translation": "I use it.",
+          "attribution": "Tatoeba #1386048 by Guybrush88; translation #254813 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1386048"
+        },
+        {
+          "id": "tatoeba-1389052",
+          "term": "La ama.",
+          "translation": "He loves it.",
+          "attribution": "Tatoeba #1389052 by Guybrush88; translation #8475905 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389052",
+          "alternatives": [
+            "He loves her.",
+            "He loves you.",
+            "You love her."
+          ]
+        },
+        {
+          "id": "tatoeba-1389600",
+          "term": "Lo ama.",
+          "translation": "He loves it.",
+          "attribution": "Tatoeba #1389600 by Guybrush88; translation #8475905 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1389600",
+          "alternatives": [
+            "He loves him.",
+            "She loves him.",
+            "He loves that."
+          ]
+        },
+        {
+          "id": "tatoeba-1548284",
+          "term": "Ci sto.",
+          "translation": "I'm game.",
+          "attribution": "Tatoeba #1548284 by Guybrush88; translation #835972 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1548284",
+          "alternatives": [
+            "I am game!",
+            "I'm game for it."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È alto?\"",
+          "choices": [
+            "He's sexy.",
+            "Is it you?",
+            "Is he tall?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Sei tu?",
+          "direction": "to-source",
+          "answers": [
+            "Is it you?",
+            "Is that you?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He's sexy.",
+          "direction": "to-target",
+          "answers": [
+            "È sexy."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo uso.",
+          "answers": [
+            "Lo uso."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La uso.\"",
+          "choices": [
+            "I use it.",
+            "Is he tall?",
+            "Is it you?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "La ama.",
+          "direction": "to-source",
+          "answers": [
+            "He loves it.",
+            "He loves her.",
+            "He loves you.",
+            "You love her.",
+            "She loves her."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He loves it.",
+          "direction": "to-target",
+          "answers": [
+            "Lo ama."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ci sto.",
+          "answers": [
+            "Ci sto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-9",
+      "title": "Phrases 9",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1819460",
+          "term": "È così?",
+          "translation": "Is that so?",
+          "attribution": "Tatoeba #1819460 by Guybrush88; translation #1120776 by cntrational",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1819460"
+        },
+        {
+          "id": "tatoeba-1826333",
+          "term": "È gaio.",
+          "translation": "He is gay.",
+          "attribution": "Tatoeba #1826333 by Guybrush88; translation #1764719 by AlanF_US",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826333"
+        },
+        {
+          "id": "tatoeba-2164077",
+          "term": "A dopo!",
+          "translation": "See you later!",
+          "attribution": "Tatoeba #2164077 by Guybrush88; translation #360558 by Kazune",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2164077"
+        },
+        {
+          "id": "tatoeba-2190375",
+          "term": "È cibo.",
+          "translation": "It's food.",
+          "attribution": "Tatoeba #2190375 by Guybrush88; translation #2187210 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2190375",
+          "alternatives": [
+            "That's food.",
+            "This is food."
+          ]
+        },
+        {
+          "id": "tatoeba-2191130",
+          "term": "Tom sa.",
+          "translation": "Tom knows.",
+          "attribution": "Tatoeba #2191130 by Guybrush88; translation #2111160 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2191130"
+        },
+        {
+          "id": "tatoeba-2193841",
+          "term": "È loro.",
+          "translation": "That's theirs.",
+          "attribution": "Tatoeba #2193841 by Guybrush88; translation #2111398 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193841"
+        },
+        {
+          "id": "tatoeba-2193944",
+          "term": "È caro.",
+          "translation": "That's expensive.",
+          "attribution": "Tatoeba #2193944 by Guybrush88; translation #2111442 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193944"
+        },
+        {
+          "id": "tatoeba-2193945",
+          "term": "È cara.",
+          "translation": "That's expensive.",
+          "attribution": "Tatoeba #2193945 by Guybrush88; translation #2111442 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193945"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È così?\"",
+          "choices": [
+            "Is that so?",
+            "See you later!",
+            "He is gay."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È gaio.",
+          "direction": "to-source",
+          "answers": [
+            "He is gay."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "See you later!",
+          "direction": "to-target",
+          "answers": [
+            "A dopo!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È cibo.",
+          "answers": [
+            "È cibo."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tom sa.\"",
+          "choices": [
+            "Tom knows.",
+            "He is gay.",
+            "Is that so?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È loro.",
+          "direction": "to-source",
+          "answers": [
+            "That's theirs."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "That's expensive.",
+          "direction": "to-target",
+          "answers": [
+            "È caro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È cara.",
+          "answers": [
+            "È cara."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-10",
+      "title": "Phrases 10",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2353093",
+          "term": "È vivo?",
+          "translation": "You're alive?",
+          "attribution": "Tatoeba #2353093 by Guybrush88; translation #12966320 by terrywallwork",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2353093",
+          "alternatives": [
+            "Are you alive?"
+          ]
+        },
+        {
+          "id": "tatoeba-2353094",
+          "term": "È viva?",
+          "translation": "You're alive?",
+          "attribution": "Tatoeba #2353094 by Guybrush88; translation #12966320 by terrywallwork",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2353094",
+          "alternatives": [
+            "Are you alive?"
+          ]
+        },
+        {
+          "id": "tatoeba-2401355",
+          "term": "È duro.",
+          "translation": "It's hard.",
+          "attribution": "Tatoeba #2401355 by Guybrush88; translation #1568774 by Sharaf78",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2401355",
+          "alternatives": [
+            "You're harsh."
+          ]
+        },
+        {
+          "id": "tatoeba-2401356",
+          "term": "È dura.",
+          "translation": "It's hard.",
+          "attribution": "Tatoeba #2401356 by Guybrush88; translation #1568774 by Sharaf78",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2401356",
+          "alternatives": [
+            "You're harsh."
+          ]
+        },
+        {
+          "id": "tatoeba-2477656",
+          "term": "È buio.",
+          "translation": "It's dark.",
+          "attribution": "Tatoeba #2477656 by Guybrush88; translation #2123608 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2477656"
+        },
+        {
+          "id": "tatoeba-2551861",
+          "term": "Ero lì.",
+          "translation": "I was there.",
+          "attribution": "Tatoeba #2551861 by Guybrush88; translation #2247523 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2551861"
+        },
+        {
+          "id": "tatoeba-2715664",
+          "term": "È vera?",
+          "translation": "Is that real?",
+          "attribution": "Tatoeba #2715664 by Guybrush88; translation #2248492 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2715664"
+        },
+        {
+          "id": "tatoeba-2742940",
+          "term": "Ti ama.",
+          "translation": "He loves you.",
+          "attribution": "Tatoeba #2742940 by Guybrush88; translation #2742841 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2742940"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È vivo?\"",
+          "choices": [
+            "It's hard.",
+            "You're alive?",
+            "You're alive?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È viva?",
+          "direction": "to-source",
+          "answers": [
+            "You're alive?",
+            "Are you alive?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "It's hard.",
+          "direction": "to-target",
+          "answers": [
+            "È duro."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È dura.",
+          "answers": [
+            "È dura."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È buio.\"",
+          "choices": [
+            "You're alive?",
+            "You're alive?",
+            "It's dark."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Ero lì.",
+          "direction": "to-source",
+          "answers": [
+            "I was there."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is that real?",
+          "direction": "to-target",
+          "answers": [
+            "È vera?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ti ama.",
+          "answers": [
+            "Ti ama."
+          ]
+        }
+      ]
+    }
+  ]
+}

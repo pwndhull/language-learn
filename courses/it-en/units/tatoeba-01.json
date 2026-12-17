@@ -1,0 +1,747 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1003624",
+          "term": "E tu?",
+          "translation": "And you?",
+          "attribution": "Tatoeba #1003624 by Guybrush88; translation #524168 by lugal",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003624",
+          "alternatives": [
+            "How about you?",
+            "What about you?"
+          ]
+        },
+        {
+          "id": "tatoeba-1561275",
+          "term": "È là.",
+          "translation": "He's there.",
+          "attribution": "Tatoeba #1561275 by ninuzzo; translation #8475896 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561275",
+          "alternatives": [
+            "It is there."
+          ]
+        },
+        {
+          "id": "tatoeba-1561277",
+          "term": "È lì.",
+          "translation": "He's there.",
+          "attribution": "Tatoeba #1561277 by ninuzzo; translation #8475896 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561277",
+          "alternatives": [
+            "It is there."
+          ]
+        },
+        {
+          "id": "tatoeba-13287454",
+          "term": "È tè.",
+          "translation": "It's tea.",
+          "attribution": "Tatoeba #13287454 by Guybrush88; translation #9510449 by sundown",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13287454",
+          "alternatives": [
+            "That's tea."
+          ]
+        },
+        {
+          "id": "tatoeba-13959932",
+          "term": "È OK.",
+          "translation": "That's OK.",
+          "attribution": "Tatoeba #13959932 by IdiomHunter; translation #2111418 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13959932",
+          "alternatives": [
+            "That's okay."
+          ]
+        },
+        {
+          "id": "tatoeba-398747",
+          "term": "E ora?",
+          "translation": "And now?",
+          "attribution": "Tatoeba #398747 by Pharamp; translation #397570 by FeuDRenais",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/398747"
+        },
+        {
+          "id": "tatoeba-401784",
+          "term": "Lo so.",
+          "translation": "I know.",
+          "attribution": "Tatoeba #401784 by Pharamp; translation #319990 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/401784",
+          "alternatives": [
+            "I know it.",
+            "I know that."
+          ]
+        },
+        {
+          "id": "tatoeba-737491",
+          "term": "Dio è.",
+          "translation": "God is.",
+          "attribution": "Tatoeba #737491 by Guybrush88; translation #269646 by shekitten",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/737491"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E tu?\"",
+          "choices": [
+            "He's there.",
+            "He's there.",
+            "And you?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È là.",
+          "direction": "to-source",
+          "answers": [
+            "He's there.",
+            "It is there."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He's there.",
+          "direction": "to-target",
+          "answers": [
+            "È lì."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È tè.",
+          "answers": [
+            "È tè."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È OK.\"",
+          "choices": [
+            "That's OK.",
+            "He's there.",
+            "And you?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "E ora?",
+          "direction": "to-source",
+          "answers": [
+            "And now?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "I know.",
+          "direction": "to-target",
+          "answers": [
+            "Lo so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dio è.",
+          "answers": [
+            "Dio è."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-861999",
+          "term": "È tuo?",
+          "translation": "Is it yours?",
+          "attribution": "Tatoeba #861999 by Guybrush88; translation #42344 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/861999"
+        },
+        {
+          "id": "tatoeba-1003625",
+          "term": "E voi?",
+          "translation": "And you?",
+          "attribution": "Tatoeba #1003625 by Guybrush88; translation #524168 by lugal",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003625",
+          "alternatives": [
+            "How about you?",
+            "What about you?"
+          ]
+        },
+        {
+          "id": "tatoeba-1003626",
+          "term": "E lei?",
+          "translation": "And you?",
+          "attribution": "Tatoeba #1003626 by Guybrush88; translation #524168 by lugal",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1003626",
+          "alternatives": [
+            "How about you?",
+            "What about you?",
+            "What about her?"
+          ]
+        },
+        {
+          "id": "tatoeba-1068341",
+          "term": "Chi è?",
+          "translation": "Who's he?",
+          "attribution": "Tatoeba #1068341 by Guybrush88; translation #2203694 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1068341",
+          "alternatives": [
+            "Who is he?",
+            "Who's she?",
+            "Who is she?"
+          ]
+        },
+        {
+          "id": "tatoeba-1213575",
+          "term": "È qui?",
+          "translation": "Is it here?",
+          "attribution": "Tatoeba #1213575 by Guybrush88; translation #1213514 by alec",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1213575",
+          "alternatives": [
+            "Is he here?",
+            "Is she here?",
+            "Are you here?"
+          ]
+        },
+        {
+          "id": "tatoeba-1213577",
+          "term": "È qua?",
+          "translation": "Is it here?",
+          "attribution": "Tatoeba #1213577 by Guybrush88; translation #1213514 by alec",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1213577",
+          "alternatives": [
+            "Is he here?",
+            "Is she here?"
+          ]
+        },
+        {
+          "id": "tatoeba-1260026",
+          "term": "È lei?",
+          "translation": "Is it you?",
+          "attribution": "Tatoeba #1260026 by Guybrush88; translation #1259560 by Scott",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1260026",
+          "alternatives": [
+            "Is that you?",
+            "Is that her?"
+          ]
+        },
+        {
+          "id": "tatoeba-1299278",
+          "term": "Oh no!",
+          "translation": "Oh no!",
+          "attribution": "Tatoeba #1299278 by Guybrush88; translation #1299275 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1299278",
+          "alternatives": [
+            "Oh, no!"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È tuo?\"",
+          "choices": [
+            "Is it yours?",
+            "And you?",
+            "And you?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "E voi?",
+          "direction": "to-source",
+          "answers": [
+            "And you?",
+            "How about you?",
+            "What about you?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "And you?",
+          "direction": "to-target",
+          "answers": [
+            "E lei?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Chi è?",
+          "answers": [
+            "Chi è?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È qui?\"",
+          "choices": [
+            "And you?",
+            "Is it yours?",
+            "Is it here?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È qua?",
+          "direction": "to-source",
+          "answers": [
+            "Is it here?",
+            "Is he here?",
+            "Is she here?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is it you?",
+          "direction": "to-target",
+          "answers": [
+            "È lei?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Oh no!",
+          "answers": [
+            "Oh no!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "Phrases 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1725513",
+          "term": "È tua?",
+          "translation": "Is it yours?",
+          "attribution": "Tatoeba #1725513 by Guybrush88; translation #42344 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1725513"
+        },
+        {
+          "id": "tatoeba-1725514",
+          "term": "È suo?",
+          "translation": "Is it yours?",
+          "attribution": "Tatoeba #1725514 by Guybrush88; translation #42344 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1725514"
+        },
+        {
+          "id": "tatoeba-1725515",
+          "term": "È sua?",
+          "translation": "Is it yours?",
+          "attribution": "Tatoeba #1725515 by Guybrush88; translation #42344 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1725515"
+        },
+        {
+          "id": "tatoeba-1826330",
+          "term": "È gay.",
+          "translation": "He's gay.",
+          "attribution": "Tatoeba #1826330 by Guybrush88; translation #8276371 by shekitten",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826330",
+          "alternatives": [
+            "He is gay."
+          ]
+        },
+        {
+          "id": "tatoeba-2193831",
+          "term": "È Tom.",
+          "translation": "It's Tom.",
+          "attribution": "Tatoeba #2193831 by Guybrush88; translation #2123573 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2193831",
+          "alternatives": [
+            "That's Tom."
+          ]
+        },
+        {
+          "id": "tatoeba-2885686",
+          "term": "Lo sa.",
+          "translation": "She knows.",
+          "attribution": "Tatoeba #2885686 by Guybrush88; translation #5006944 by tibuurcio",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2885686",
+          "alternatives": [
+            "You know it.",
+            "He knows it.",
+            "She knows it."
+          ]
+        },
+        {
+          "id": "tatoeba-3140030",
+          "term": "E Tom?",
+          "translation": "What about Tom?",
+          "attribution": "Tatoeba #3140030 by Guybrush88; translation #2735056 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3140030"
+        },
+        {
+          "id": "tatoeba-3140711",
+          "term": "È mio.",
+          "translation": "He's mine.",
+          "attribution": "Tatoeba #3140711 by Guybrush88; translation #3140708 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3140711",
+          "alternatives": [
+            "You're mine."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È tua?\"",
+          "choices": [
+            "Is it yours?",
+            "Is it yours?",
+            "Is it yours?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È suo?",
+          "direction": "to-source",
+          "answers": [
+            "Is it yours?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is it yours?",
+          "direction": "to-target",
+          "answers": [
+            "È sua?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È gay.",
+          "answers": [
+            "È gay."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È Tom.\"",
+          "choices": [
+            "Is it yours?",
+            "It's Tom.",
+            "Is it yours?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo sa.",
+          "direction": "to-source",
+          "answers": [
+            "She knows.",
+            "You know it.",
+            "He knows it.",
+            "She knows it.",
+            "He knows that.",
+            "You know that.",
+            "She knows that."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "What about Tom?",
+          "direction": "to-target",
+          "answers": [
+            "E Tom?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È mio.",
+          "answers": [
+            "È mio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "Phrases 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3140713",
+          "term": "È mia.",
+          "translation": "She's mine.",
+          "attribution": "Tatoeba #3140713 by Guybrush88; translation #3140712 by CM",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3140713",
+          "alternatives": [
+            "You're mine."
+          ]
+        },
+        {
+          "id": "tatoeba-3493264",
+          "term": "È lui?",
+          "translation": "Is that him?",
+          "attribution": "Tatoeba #3493264 by Guybrush88; translation #3907696 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3493264"
+        },
+        {
+          "id": "tatoeba-4203015",
+          "term": "La sa.",
+          "translation": "He knows it.",
+          "attribution": "Tatoeba #4203015 by Guybrush88; translation #2867251 by Amastan",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4203015",
+          "alternatives": [
+            "You know it.",
+            "She knows it."
+          ]
+        },
+        {
+          "id": "tatoeba-4271736",
+          "term": "E poi?",
+          "translation": "And then?",
+          "attribution": "Tatoeba #4271736 by bailujia; translation #407080 by FeuDRenais",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4271736"
+        },
+        {
+          "id": "tatoeba-4965601",
+          "term": "E noi?",
+          "translation": "What about us?",
+          "attribution": "Tatoeba #4965601 by Guybrush88; translation #1542297 by Spamster",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4965601"
+        },
+        {
+          "id": "tatoeba-5283288",
+          "term": "È ora.",
+          "translation": "It's time.",
+          "attribution": "Tatoeba #5283288 by Guybrush88; translation #2123574 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5283288"
+        },
+        {
+          "id": "tatoeba-5573804",
+          "term": "Di là!",
+          "translation": "Over there!",
+          "attribution": "Tatoeba #5573804 by Guybrush88; translation #2565991 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5573804"
+        },
+        {
+          "id": "tatoeba-5573805",
+          "term": "Di lì!",
+          "translation": "Over there!",
+          "attribution": "Tatoeba #5573805 by Guybrush88; translation #2565991 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5573805"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È mia.\"",
+          "choices": [
+            "Is that him?",
+            "He knows it.",
+            "She's mine."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È lui?",
+          "direction": "to-source",
+          "answers": [
+            "Is that him?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He knows it.",
+          "direction": "to-target",
+          "answers": [
+            "La sa."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "E poi?",
+          "answers": [
+            "E poi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E noi?\"",
+          "choices": [
+            "What about us?",
+            "Is that him?",
+            "She's mine."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È ora.",
+          "direction": "to-source",
+          "answers": [
+            "It's time."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Over there!",
+          "direction": "to-target",
+          "answers": [
+            "Di là!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Di lì!",
+          "answers": [
+            "Di lì!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "Phrases 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-5717922",
+          "term": "E lui?",
+          "translation": "What about him?",
+          "attribution": "Tatoeba #5717922 by Guybrush88; translation #3920589 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5717922"
+        },
+        {
+          "id": "tatoeba-6020554",
+          "term": "Che è?",
+          "translation": "What is it?",
+          "attribution": "Tatoeba #6020554 by Guybrush88; translation #42849 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6020554"
+        },
+        {
+          "id": "tatoeba-7252996",
+          "term": "Li ho.",
+          "translation": "I've got them.",
+          "attribution": "Tatoeba #7252996 by Guybrush88; translation #2248395 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7252996"
+        },
+        {
+          "id": "tatoeba-7252999",
+          "term": "Le ho.",
+          "translation": "I've got them.",
+          "attribution": "Tatoeba #7252999 by Guybrush88; translation #2248395 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7252999"
+        },
+        {
+          "id": "tatoeba-8542642",
+          "term": "Lo fa.",
+          "translation": "He does that.",
+          "attribution": "Tatoeba #8542642 by Guybrush88; translation #8476450 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8542642"
+        },
+        {
+          "id": "tatoeba-8574717",
+          "term": "È via.",
+          "translation": "He's away.",
+          "attribution": "Tatoeba #8574717 by Guybrush88; translation #8475788 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8574717",
+          "alternatives": [
+            "She's away.",
+            "He is away.",
+            "She is away."
+          ]
+        },
+        {
+          "id": "tatoeba-8785191",
+          "term": "A noi!",
+          "translation": "To us!",
+          "attribution": "Tatoeba #8785191 by Bethanielle; translation #5001061 by PvtMarc",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8785191"
+        },
+        {
+          "id": "tatoeba-8785236",
+          "term": "Ah si?",
+          "translation": "Oh, yeah?",
+          "attribution": "Tatoeba #8785236 by Bethanielle; translation #6089643 by Sethlang",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8785236"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E lui?\"",
+          "choices": [
+            "I've got them.",
+            "What about him?",
+            "What is it?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Che è?",
+          "direction": "to-source",
+          "answers": [
+            "What is it?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "I've got them.",
+          "direction": "to-target",
+          "answers": [
+            "Li ho."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Le ho.",
+          "answers": [
+            "Le ho."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo fa.\"",
+          "choices": [
+            "He does that.",
+            "What is it?",
+            "What about him?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È via.",
+          "direction": "to-source",
+          "answers": [
+            "He's away.",
+            "She's away.",
+            "He is away.",
+            "She is away."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "To us!",
+          "direction": "to-target",
+          "answers": [
+            "A noi!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ah si?",
+          "answers": [
+            "Ah si?"
+          ]
+        }
+      ]
+    }
+  ]
+}

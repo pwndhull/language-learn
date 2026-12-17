@@ -1,0 +1,703 @@
+{
+  "id": "tatoeba-04",
+  "title": "Everyday sentences 4",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-16",
+      "title": "Phrases 16",
+      "vocabulary": [
+        {
+          "id": "tatoeba-7800375",
+          "term": "Sia là.",
+          "translation": "Be there.",
+          "attribution": "Tatoeba #7800375 by Guybrush88; translation #6176216 by sundown",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7800375"
+        },
+        {
+          "id": "tatoeba-7804458",
+          "term": "È Jose?",
+          "translation": "Are you Jose?",
+          "attribution": "Tatoeba #7804458 by Guybrush88; translation #7781124 by sharris123",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7804458"
+        },
+        {
+          "id": "tatoeba-8220668",
+          "term": "È sale?",
+          "translation": "Is it salt?",
+          "attribution": "Tatoeba #8220668 by Guybrush88; translation #7949939 by Seael",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8220668",
+          "alternatives": [
+            "Is that salt?"
+          ]
+        },
+        {
+          "id": "tatoeba-8380086",
+          "term": "Mi odi.",
+          "translation": "You hate me.",
+          "attribution": "Tatoeba #8380086 by Guybrush88; translation #3282422 by dimitris",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8380086"
+        },
+        {
+          "id": "tatoeba-8380095",
+          "term": "Lo odi?",
+          "translation": "Do you hate it?",
+          "attribution": "Tatoeba #8380095 by Guybrush88; translation #3333998 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8380095"
+        },
+        {
+          "id": "tatoeba-8380096",
+          "term": "La odi?",
+          "translation": "Do you hate it?",
+          "attribution": "Tatoeba #8380096 by Guybrush88; translation #3333998 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8380096"
+        },
+        {
+          "id": "tatoeba-8501707",
+          "term": "Non va.",
+          "translation": "He isn't going.",
+          "attribution": "Tatoeba #8501707 by Guybrush88; translation #8477838 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8501707"
+        },
+        {
+          "id": "tatoeba-8516934",
+          "term": "È mite.",
+          "translation": "He's meek.",
+          "attribution": "Tatoeba #8516934 by Guybrush88; translation #8475718 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8516934"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Sia là.\"",
+          "choices": [
+            "Are you Jose?",
+            "Be there.",
+            "Is it salt?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È Jose?",
+          "direction": "to-source",
+          "answers": [
+            "Are you Jose?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is it salt?",
+          "direction": "to-target",
+          "answers": [
+            "È sale?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi odi.",
+          "answers": [
+            "Mi odi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lo odi?\"",
+          "choices": [
+            "Are you Jose?",
+            "Do you hate it?",
+            "Be there."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "La odi?",
+          "direction": "to-source",
+          "answers": [
+            "Do you hate it?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He isn't going.",
+          "direction": "to-target",
+          "answers": [
+            "Non va."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È mite.",
+          "answers": [
+            "È mite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-17",
+      "title": "Phrases 17",
+      "vocabulary": [
+        {
+          "id": "tatoeba-8516949",
+          "term": "È cupo.",
+          "translation": "He's glum.",
+          "attribution": "Tatoeba #8516949 by Guybrush88; translation #8475713 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8516949"
+        },
+        {
+          "id": "tatoeba-8542847",
+          "term": "È nudo.",
+          "translation": "He's naked.",
+          "attribution": "Tatoeba #8542847 by Guybrush88; translation #8475890 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8542847"
+        },
+        {
+          "id": "tatoeba-8574613",
+          "term": "Era là.",
+          "translation": "He was there.",
+          "attribution": "Tatoeba #8574613 by Guybrush88; translation #8476300 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8574613"
+        },
+        {
+          "id": "tatoeba-8574614",
+          "term": "Sa ora.",
+          "translation": "He knows now.",
+          "attribution": "Tatoeba #8574614 by Guybrush88; translation #8476311 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8574614"
+        },
+        {
+          "id": "tatoeba-8574837",
+          "term": "È teso.",
+          "translation": "He's tense.",
+          "attribution": "Tatoeba #8574837 by Guybrush88; translation #8475895 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8574837",
+          "alternatives": [
+            "He's jittery."
+          ]
+        },
+        {
+          "id": "tatoeba-8704590",
+          "term": "Non sa.",
+          "translation": "He doesn't know.",
+          "attribution": "Tatoeba #8704590 by Guybrush88; translation #8478941 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8704590"
+        },
+        {
+          "id": "tatoeba-8708886",
+          "term": "È Mary?",
+          "translation": "Is she Mary?",
+          "attribution": "Tatoeba #8708886 by Guybrush88; translation #6429989 by CF",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8708886"
+        },
+        {
+          "id": "tatoeba-8714100",
+          "term": "Va via.",
+          "translation": "He's going away.",
+          "attribution": "Tatoeba #8714100 by Guybrush88; translation #8480166 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8714100"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È cupo.\"",
+          "choices": [
+            "He's glum.",
+            "He was there.",
+            "He's naked."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È nudo.",
+          "direction": "to-source",
+          "answers": [
+            "He's naked."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "He was there.",
+          "direction": "to-target",
+          "answers": [
+            "Era là."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sa ora.",
+          "answers": [
+            "Sa ora."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È teso.\"",
+          "choices": [
+            "He's naked.",
+            "He's glum.",
+            "He's tense."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non sa.",
+          "direction": "to-source",
+          "answers": [
+            "He doesn't know."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Is she Mary?",
+          "direction": "to-target",
+          "answers": [
+            "È Mary?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Va via.",
+          "answers": [
+            "Va via."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-18",
+      "title": "Phrases 18",
+      "vocabulary": [
+        {
+          "id": "tatoeba-8785327",
+          "term": "Per te?",
+          "translation": "For you?",
+          "attribution": "Tatoeba #8785327 by Bethanielle; translation #6586596 by Eccles17",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8785327"
+        },
+        {
+          "id": "tatoeba-8899533",
+          "term": "È sola.",
+          "translation": "She's alone.",
+          "attribution": "Tatoeba #8899533 by Guybrush88; translation #8896284 by shekitten",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8899533",
+          "alternatives": [
+            "She is alone.",
+            "You are alone."
+          ]
+        },
+        {
+          "id": "tatoeba-8991449",
+          "term": "Lo ami?",
+          "translation": "Do you love him?",
+          "attribution": "Tatoeba #8991449 by Guybrush88; translation #2818769 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8991449"
+        },
+        {
+          "id": "tatoeba-10002780",
+          "term": "È roco.",
+          "translation": "He's hoarse.",
+          "attribution": "Tatoeba #10002780 by Guybrush88; translation #8476493 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10002780"
+        },
+        {
+          "id": "tatoeba-10148608",
+          "term": "È vino.",
+          "translation": "It's wine.",
+          "attribution": "Tatoeba #10148608 by Guybrush88; translation #10101065 by ddnktr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10148608"
+        },
+        {
+          "id": "tatoeba-10206926",
+          "term": "È ceco?",
+          "translation": "Is that Czech?",
+          "attribution": "Tatoeba #10206926 by Guybrush88; translation #10166408 by ddnktr",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/10206926"
+        },
+        {
+          "id": "tatoeba-11086973",
+          "term": "È nuda.",
+          "translation": "She's naked.",
+          "attribution": "Tatoeba #11086973 by Guybrush88; translation #10642639 by CH",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/11086973",
+          "alternatives": [
+            "She is naked."
+          ]
+        },
+        {
+          "id": "tatoeba-11712957",
+          "term": "È sano.",
+          "translation": "He is healthy.",
+          "attribution": "Tatoeba #11712957 by mugnozzo; translation #11428305 by Agestur",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/11712957"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Per te?\"",
+          "choices": [
+            "For you?",
+            "She's alone.",
+            "Do you love him?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "È sola.",
+          "direction": "to-source",
+          "answers": [
+            "She's alone.",
+            "She is alone.",
+            "You are alone."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Do you love him?",
+          "direction": "to-target",
+          "answers": [
+            "Lo ami?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È roco.",
+          "answers": [
+            "È roco."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È vino.\"",
+          "choices": [
+            "She's alone.",
+            "It's wine.",
+            "For you?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È ceco?",
+          "direction": "to-source",
+          "answers": [
+            "Is that Czech?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "She's naked.",
+          "direction": "to-target",
+          "answers": [
+            "È nuda."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È sano.",
+          "answers": [
+            "È sano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-19",
+      "title": "Phrases 19",
+      "vocabulary": [
+        {
+          "id": "tatoeba-12929832",
+          "term": "Ci sta?",
+          "translation": "Are you game?",
+          "attribution": "Tatoeba #12929832 by Guybrush88; translation #9756593 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/12929832"
+        },
+        {
+          "id": "tatoeba-13272159",
+          "term": "Sì, sì.",
+          "translation": "Yes, yes.",
+          "attribution": "Tatoeba #13272159 by Guybrush88; translation #13272156 by Tom9358",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13272159"
+        },
+        {
+          "id": "tatoeba-13297260",
+          "term": "Si ami!",
+          "translation": "Love yourself!",
+          "attribution": "Tatoeba #13297260 by Guybrush88; translation #9155468 by Gavbigav",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13297260"
+        },
+        {
+          "id": "tatoeba-13297817",
+          "term": "Li ami.",
+          "translation": "You love them.",
+          "attribution": "Tatoeba #13297817 by Guybrush88; translation #10202167 by shekitten",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13297817"
+        },
+        {
+          "id": "tatoeba-13297823",
+          "term": "Le ami.",
+          "translation": "You love them.",
+          "attribution": "Tatoeba #13297823 by Guybrush88; translation #10202167 by shekitten",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13297823"
+        },
+        {
+          "id": "tatoeba-13297858",
+          "term": "Lo amo.",
+          "translation": "I love it.",
+          "attribution": "Tatoeba #13297858 by Guybrush88; translation #3812708 by robbieheslop",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13297858",
+          "alternatives": [
+            "I love that.",
+            "I love that!"
+          ]
+        },
+        {
+          "id": "tatoeba-13966064",
+          "term": "Lo usi!",
+          "translation": "Use it!",
+          "attribution": "Tatoeba #13966064 by Guybrush88; translation #13965998 by Leglaine",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13966064"
+        },
+        {
+          "id": "tatoeba-13966066",
+          "term": "La usi!",
+          "translation": "Use it!",
+          "attribution": "Tatoeba #13966066 by Guybrush88; translation #13965998 by Leglaine",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13966066"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ci sta?\"",
+          "choices": [
+            "Are you game?",
+            "Love yourself!",
+            "Yes, yes."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sì, sì.",
+          "direction": "to-source",
+          "answers": [
+            "Yes, yes."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Love yourself!",
+          "direction": "to-target",
+          "answers": [
+            "Si ami!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Li ami.",
+          "answers": [
+            "Li ami."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Le ami.\"",
+          "choices": [
+            "Yes, yes.",
+            "You love them.",
+            "Are you game?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo amo.",
+          "direction": "to-source",
+          "answers": [
+            "I love it.",
+            "I love that.",
+            "I love that!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Use it!",
+          "direction": "to-target",
+          "answers": [
+            "Lo usi!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "La usi!",
+          "answers": [
+            "La usi!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-20",
+      "title": "Phrases 20",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4436",
+          "term": "È grave?",
+          "translation": "Is it bad?",
+          "attribution": "Tatoeba #4436 by Guybrush88; translation #1665 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4436",
+          "alternatives": [
+            "Is it serious?",
+            "Is it important?"
+          ]
+        },
+        {
+          "id": "tatoeba-335151",
+          "term": "Sono io.",
+          "translation": "It's me.",
+          "attribution": "Tatoeba #335151 by axcutul; translation #42400 by sysko",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335151",
+          "alternatives": [
+            "It is I."
+          ]
+        },
+        {
+          "id": "tatoeba-335154",
+          "term": "Ho riso.",
+          "translation": "I laughed.",
+          "attribution": "Tatoeba #335154 by axcutul; translation #258713 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335154"
+        },
+        {
+          "id": "tatoeba-350954",
+          "term": "Che fai?",
+          "translation": "Whatcha making?",
+          "attribution": "Tatoeba #350954 by martin; translation #954984 by FeuDRenais2",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/350954",
+          "alternatives": [
+            "What do you make?",
+            "What are you doing?"
+          ]
+        },
+        {
+          "id": "tatoeba-373325",
+          "term": "Come va?",
+          "translation": "What's up?",
+          "attribution": "Tatoeba #373325 by Guybrush88; translation #25164 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373325",
+          "alternatives": [
+            "How are you?",
+            "How goes it?",
+            "How do you do?"
+          ]
+        },
+        {
+          "id": "tatoeba-373837",
+          "term": "È nuovo.",
+          "translation": "It's new.",
+          "attribution": "Tatoeba #373837 by Pharamp; translation #42304 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373837",
+          "alternatives": [
+            "He's new.",
+            "It is new.",
+            "That's new."
+          ]
+        },
+        {
+          "id": "tatoeba-375326",
+          "term": "Sì, due.",
+          "translation": "Yes, two.",
+          "attribution": "Tatoeba #375326 by Pharamp; translation #35589 by shanghainese",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/375326"
+        },
+        {
+          "id": "tatoeba-378822",
+          "term": "Sì e no.",
+          "translation": "Yes and no.",
+          "attribution": "Tatoeba #378822 by Pharamp; translation #51133 by shanghainese",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/378822"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È grave?\"",
+          "choices": [
+            "Is it bad?",
+            "It's me.",
+            "I laughed."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono io.",
+          "direction": "to-source",
+          "answers": [
+            "It's me.",
+            "It is I."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "I laughed.",
+          "direction": "to-target",
+          "answers": [
+            "Ho riso."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Che fai?",
+          "answers": [
+            "Che fai?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Come va?\"",
+          "choices": [
+            "Is it bad?",
+            "It's me.",
+            "What's up?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "È nuovo.",
+          "direction": "to-source",
+          "answers": [
+            "It's new.",
+            "He's new.",
+            "It is new.",
+            "That's new."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Yes, two.",
+          "direction": "to-target",
+          "answers": [
+            "Sì, due."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sì e no.",
+          "answers": [
+            "Sì e no."
+          ]
+        }
+      ]
+    }
+  ]
+}

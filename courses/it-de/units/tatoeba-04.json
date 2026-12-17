@@ -1,0 +1,681 @@
+{
+  "id": "tatoeba-04",
+  "title": "Everyday sentences 4",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-16",
+      "title": "Phrases 16",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4582934",
+          "term": "Vedo Dan.",
+          "translation": "Ich sehe Dan.",
+          "attribution": "Tatoeba #4582934 by Guybrush88; translation #6462400 by wolfgangth",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4582934"
+        },
+        {
+          "id": "tatoeba-4593545",
+          "term": "Ha torto.",
+          "translation": "Sie irrt sich.",
+          "attribution": "Tatoeba #4593545 by Guybrush88; translation #2977745 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4593545",
+          "alternatives": [
+            "Sie hat unrecht."
+          ]
+        },
+        {
+          "id": "tatoeba-4671580",
+          "term": "Cosa odi?",
+          "translation": "Was hasst du?",
+          "attribution": "Tatoeba #4671580 by madriot; translation #5547493 by BlundaInte",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4671580"
+        },
+        {
+          "id": "tatoeba-5892311",
+          "term": "È chiusa.",
+          "translation": "Sie ist zu.",
+          "attribution": "Tatoeba #5892311 by dnnywld; translation #10759695 by Yorwba",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5892311"
+        },
+        {
+          "id": "tatoeba-5921836",
+          "term": "Tu puzzi.",
+          "translation": "Du stinkst.",
+          "attribution": "Tatoeba #5921836 by Guybrush88; translation #4942993 by Hans_Adler",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5921836"
+        },
+        {
+          "id": "tatoeba-6546798",
+          "term": "Mi persi.",
+          "translation": "Ich habe mich verlaufen.",
+          "attribution": "Tatoeba #6546798 by Guybrush88; translation #2707230 by daed56",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/6546798"
+        },
+        {
+          "id": "tatoeba-7037663",
+          "term": "È fredda?",
+          "translation": "Ist es kalt?",
+          "attribution": "Tatoeba #7037663 by Guybrush88; translation #8082807 by Luiaard",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/7037663"
+        },
+        {
+          "id": "tatoeba-8453036",
+          "term": "Sei Mary?",
+          "translation": "Bist du Mary?",
+          "attribution": "Tatoeba #8453036 by Luiaard; translation #8453009 by Luiaard",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8453036"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Vedo Dan.\"",
+          "choices": [
+            "Was hasst du?",
+            "Ich sehe Dan.",
+            "Sie irrt sich."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Ha torto.",
+          "direction": "to-source",
+          "answers": [
+            "Sie irrt sich.",
+            "Sie hat unrecht."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Was hasst du?",
+          "direction": "to-target",
+          "answers": [
+            "Cosa odi?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È chiusa.",
+          "answers": [
+            "È chiusa."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Tu puzzi.\"",
+          "choices": [
+            "Ich sehe Dan.",
+            "Sie irrt sich.",
+            "Du stinkst."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Mi persi.",
+          "direction": "to-source",
+          "answers": [
+            "Ich habe mich verlaufen."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ist es kalt?",
+          "direction": "to-target",
+          "answers": [
+            "È fredda?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei Mary?",
+          "answers": [
+            "Sei Mary?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-17",
+      "title": "Phrases 17",
+      "vocabulary": [
+        {
+          "id": "tatoeba-8542538",
+          "term": "La aiutò.",
+          "translation": "Er hat ihr geholfen.",
+          "attribution": "Tatoeba #8542538 by Guybrush88; translation #12378728 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8542538"
+        },
+        {
+          "id": "tatoeba-8668271",
+          "term": "Lo salvò.",
+          "translation": "Sie rettete ihn.",
+          "attribution": "Tatoeba #8668271 by Guybrush88; translation #12743006 by Waldelfe",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8668271"
+        },
+        {
+          "id": "tatoeba-8922031",
+          "term": "È immune.",
+          "translation": "Er ist immun.",
+          "attribution": "Tatoeba #8922031 by Guybrush88; translation #11990813 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/8922031"
+        },
+        {
+          "id": "tatoeba-9820920",
+          "term": "A lunedì!",
+          "translation": "Bis Montag!",
+          "attribution": "Tatoeba #9820920 by Guybrush88; translation #10141996 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9820920"
+        },
+        {
+          "id": "tatoeba-12656613",
+          "term": "È nubile.",
+          "translation": "Sie ist ledig.",
+          "attribution": "Tatoeba #12656613 by Adelpa; translation #12656616 by Adelpa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/12656613"
+        },
+        {
+          "id": "tatoeba-14084344",
+          "term": "Tu vieni.",
+          "translation": "Du kommst.",
+          "attribution": "Tatoeba #14084344 by Guybrush88; translation #8320362 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084344"
+        },
+        {
+          "id": "tatoeba-14084349",
+          "term": "Lei vede.",
+          "translation": "Sie sehen.",
+          "attribution": "Tatoeba #14084349 by Guybrush88; translation #8320361 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084349",
+          "alternatives": [
+            "Sie sieht."
+          ]
+        },
+        {
+          "id": "tatoeba-14084355",
+          "term": "Lui vede.",
+          "translation": "Er sieht.",
+          "attribution": "Tatoeba #14084355 by Guybrush88; translation #8320357 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084355"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La aiutò.\"",
+          "choices": [
+            "Sie rettete ihn.",
+            "Er hat ihr geholfen.",
+            "Er ist immun."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo salvò.",
+          "direction": "to-source",
+          "answers": [
+            "Sie rettete ihn."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Er ist immun.",
+          "direction": "to-target",
+          "answers": [
+            "È immune."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "A lunedì!",
+          "answers": [
+            "A lunedì!"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È nubile.\"",
+          "choices": [
+            "Sie rettete ihn.",
+            "Sie ist ledig.",
+            "Er hat ihr geholfen."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Tu vieni.",
+          "direction": "to-source",
+          "answers": [
+            "Du kommst."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Sie sehen.",
+          "direction": "to-target",
+          "answers": [
+            "Lei vede."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lui vede.",
+          "answers": [
+            "Lui vede."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-18",
+      "title": "Phrases 18",
+      "vocabulary": [
+        {
+          "id": "tatoeba-14084364",
+          "term": "Lei beve.",
+          "translation": "Sie trinken.",
+          "attribution": "Tatoeba #14084364 by Guybrush88; translation #8320354 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084364"
+        },
+        {
+          "id": "tatoeba-14084368",
+          "term": "Lui beve.",
+          "translation": "Er trinkt.",
+          "attribution": "Tatoeba #14084368 by Guybrush88; translation #8320350 by MisterTrouser",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/14084368"
+        },
+        {
+          "id": "tatoeba-4371",
+          "term": "Che cos'è?",
+          "translation": "Was ist das?",
+          "attribution": "Tatoeba #4371 by TRANG; translation #80 by TRANG",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4371"
+        },
+        {
+          "id": "tatoeba-4378",
+          "term": "Mi manchi.",
+          "translation": "Ich vermisse dich.",
+          "attribution": "Tatoeba #4378 by Pharamp; translation #110 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4378"
+        },
+        {
+          "id": "tatoeba-4486",
+          "term": "Fa freddo.",
+          "translation": "Es ist kalt.",
+          "attribution": "Tatoeba #4486 by Guybrush88; translation #623 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4486"
+        },
+        {
+          "id": "tatoeba-119812",
+          "term": "Ciao, Tom.",
+          "translation": "Hallo, Tom.",
+          "attribution": "Tatoeba #119812 by 9h0ost; translation #406777 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/119812"
+        },
+        {
+          "id": "tatoeba-374006",
+          "term": "Sono alto.",
+          "translation": "Ich bin groß.",
+          "attribution": "Tatoeba #374006 by Pharamp; translation #576296 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/374006"
+        },
+        {
+          "id": "tatoeba-374432",
+          "term": "È a Tokyo.",
+          "translation": "Er ist in Tokyo.",
+          "attribution": "Tatoeba #374432 by Pharamp; translation #357790 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/374432"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Lei beve.\"",
+          "choices": [
+            "Sie trinken.",
+            "Er trinkt.",
+            "Was ist das?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Lui beve.",
+          "direction": "to-source",
+          "answers": [
+            "Er trinkt."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Was ist das?",
+          "direction": "to-target",
+          "answers": [
+            "Che cos'è?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Mi manchi.",
+          "answers": [
+            "Mi manchi."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Fa freddo.\"",
+          "choices": [
+            "Es ist kalt.",
+            "Er trinkt.",
+            "Sie trinken."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Ciao, Tom.",
+          "direction": "to-source",
+          "answers": [
+            "Hallo, Tom."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich bin groß.",
+          "direction": "to-target",
+          "answers": [
+            "Sono alto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È a Tokyo.",
+          "answers": [
+            "È a Tokyo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-19",
+      "title": "Phrases 19",
+      "vocabulary": [
+        {
+          "id": "tatoeba-376531",
+          "term": "È mio zio.",
+          "translation": "Er ist mein Onkel.",
+          "attribution": "Tatoeba #376531 by Pharamp; translation #519180 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376531"
+        },
+        {
+          "id": "tatoeba-378815",
+          "term": "Sì, certo.",
+          "translation": "Ja, klar.",
+          "attribution": "Tatoeba #378815 by Pharamp; translation #536177 by Pfirsichbaeumchen",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/378815",
+          "alternatives": [
+            "Ja, natürlich."
+          ]
+        },
+        {
+          "id": "tatoeba-379779",
+          "term": "Ho freddo.",
+          "translation": "Ich friere.",
+          "attribution": "Tatoeba #379779 by Pharamp; translation #341912 by lilygilder",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/379779",
+          "alternatives": [
+            "Mir ist kalt."
+          ]
+        },
+        {
+          "id": "tatoeba-383499",
+          "term": "Perché io?",
+          "translation": "Warum ich?",
+          "attribution": "Tatoeba #383499 by Pharamp; translation #397532 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383499"
+        },
+        {
+          "id": "tatoeba-383501",
+          "term": "Perché no?",
+          "translation": "Warum nicht?",
+          "attribution": "Tatoeba #383501 by Pharamp; translation #489750 by swagner",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/383501"
+        },
+        {
+          "id": "tatoeba-388460",
+          "term": "Lo odiava.",
+          "translation": "Sie verabscheute ihn.",
+          "attribution": "Tatoeba #388460 by Pharamp; translation #940196 by Sudajaengi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/388460"
+        },
+        {
+          "id": "tatoeba-644870",
+          "term": "Dov'è Jim?",
+          "translation": "Wo ist Jim?",
+          "attribution": "Tatoeba #644870 by Guybrush88; translation #644869 by al_ex_an_der",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/644870"
+        },
+        {
+          "id": "tatoeba-666777",
+          "term": "Sei pazzo?",
+          "translation": "Bist du verrückt?",
+          "attribution": "Tatoeba #666777 by rado; translation #756344 by Vortarulo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/666777",
+          "alternatives": [
+            "Du hast sie nicht mehr alle."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È mio zio.\"",
+          "choices": [
+            "Er ist mein Onkel.",
+            "Ja, klar.",
+            "Ich friere."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sì, certo.",
+          "direction": "to-source",
+          "answers": [
+            "Ja, klar.",
+            "Ja, natürlich."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich friere.",
+          "direction": "to-target",
+          "answers": [
+            "Ho freddo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Perché io?",
+          "answers": [
+            "Perché io?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Perché no?\"",
+          "choices": [
+            "Er ist mein Onkel.",
+            "Ja, klar.",
+            "Warum nicht?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Lo odiava.",
+          "direction": "to-source",
+          "answers": [
+            "Sie verabscheute ihn."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Wo ist Jim?",
+          "direction": "to-target",
+          "answers": [
+            "Dov'è Jim?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sei pazzo?",
+          "answers": [
+            "Sei pazzo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-20",
+      "title": "Phrases 20",
+      "vocabulary": [
+        {
+          "id": "tatoeba-706290",
+          "term": "Cosa vuoi?",
+          "translation": "Was willst du?",
+          "attribution": "Tatoeba #706290 by Guybrush88; translation #457931 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/706290"
+        },
+        {
+          "id": "tatoeba-737205",
+          "term": "Hai torto.",
+          "translation": "Du irrst dich.",
+          "attribution": "Tatoeba #737205 by Guybrush88; translation #594371 by samueldora",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/737205"
+        },
+        {
+          "id": "tatoeba-737646",
+          "term": "Sono John.",
+          "translation": "Ich bin John.",
+          "attribution": "Tatoeba #737646 by Guybrush88; translation #1719761 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/737646"
+        },
+        {
+          "id": "tatoeba-753285",
+          "term": "Dove vivi?",
+          "translation": "Wo lebst du?",
+          "attribution": "Tatoeba #753285 by Guybrush88; translation #378035 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/753285",
+          "alternatives": [
+            "Wo wohnst du?"
+          ]
+        },
+        {
+          "id": "tatoeba-787712",
+          "term": "Fa il gay.",
+          "translation": "Er macht einen auf schwul.",
+          "attribution": "Tatoeba #787712 by Pharamp; translation #957663 by Sudajaengi",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/787712"
+        },
+        {
+          "id": "tatoeba-843132",
+          "term": "Non lo so.",
+          "translation": "Ich weiß es nicht.",
+          "attribution": "Tatoeba #843132 by riccioberto; translation #394166 by xtofu80",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/843132",
+          "alternatives": [
+            "Das weiß ich nicht."
+          ]
+        },
+        {
+          "id": "tatoeba-860644",
+          "term": "Dove sono?",
+          "translation": "Wo bin ich?",
+          "attribution": "Tatoeba #860644 by riccioberto; translation #587056 by MUIRIEL",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/860644"
+        },
+        {
+          "id": "tatoeba-908524",
+          "term": "Lo prenda!",
+          "translation": "Nehmen Sie es.",
+          "attribution": "Tatoeba #908524 by Guybrush88; translation #6023200 by Zaghawa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/908524"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Cosa vuoi?\"",
+          "choices": [
+            "Ich bin John.",
+            "Du irrst dich.",
+            "Was willst du?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Hai torto.",
+          "direction": "to-source",
+          "answers": [
+            "Du irrst dich."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Ich bin John.",
+          "direction": "to-target",
+          "answers": [
+            "Sono John."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Dove vivi?",
+          "answers": [
+            "Dove vivi?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Fa il gay.\"",
+          "choices": [
+            "Du irrst dich.",
+            "Was willst du?",
+            "Er macht einen auf schwul."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non lo so.",
+          "direction": "to-source",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Das weiß ich nicht."
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "Wo bin ich?",
+          "direction": "to-target",
+          "answers": [
+            "Dove sono?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Lo prenda!",
+          "answers": [
+            "Lo prenda!"
+          ]
+        }
+      ]
+    }
+  ]
+}

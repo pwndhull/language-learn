@@ -1,0 +1,267 @@
+{
+  "id": "tatoeba-01",
+  "title": "Everyday sentences 1",
+  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "lessons": [
+    {
+      "id": "phrases-1",
+      "title": "Phrases 1",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1002333",
+          "term": "Non ingrassare.",
+          "translation": "मोटे मत हो जाना।",
+          "attribution": "Tatoeba #1002333 by riccioberto; translation #588581 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1002333"
+        },
+        {
+          "id": "tatoeba-13325012",
+          "term": "Sono una madre.",
+          "translation": "मैं एक माँ हूँ।",
+          "attribution": "Tatoeba #13325012 by Adelpa; translation #10049642 by sabretou",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13325012"
+        },
+        {
+          "id": "tatoeba-836030",
+          "term": "Non bere alcool.",
+          "translation": "शराब की एक बूंद भी मत पियो।",
+          "attribution": "Tatoeba #836030 by riccioberto; translation #511175 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/836030"
+        },
+        {
+          "id": "tatoeba-13325002",
+          "term": "Sono un animale.",
+          "translation": "मैं एक जानवर हूँ I",
+          "attribution": "Tatoeba #13325002 by Adelpa; translation #3539283 by nurendra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/13325002"
+        },
+        {
+          "id": "tatoeba-1867236",
+          "term": "Mi serve del latte.",
+          "translation": "मुझे दूध चाहिए।",
+          "attribution": "Tatoeba #1867236 by sixtynine; translation #1841359 by LanguageExpert",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1867236"
+        },
+        {
+          "id": "tatoeba-1872682",
+          "term": "Noi due siamo amici.",
+          "translation": "हम दोनो दोस्त है |",
+          "attribution": "Tatoeba #1872682 by sixtynine; translation #1580797 by languagelearner",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1872682"
+        },
+        {
+          "id": "tatoeba-836020",
+          "term": "Mi piacciono i dolci.",
+          "translation": "मुझे केक अच्छा लगता है।",
+          "attribution": "Tatoeba #836020 by riccioberto; translation #485746 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/836020"
+        },
+        {
+          "id": "tatoeba-2436730",
+          "term": "Ho preparato la cena.",
+          "translation": "मैंने रात का खाना पकाया।",
+          "attribution": "Tatoeba #2436730 by Guybrush88; translation #514148 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2436730"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non ingrassare.\"",
+          "choices": [
+            "मैं एक माँ हूँ।",
+            "मोटे मत हो जाना।",
+            "शराब की एक बूंद भी मत पियो।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono una madre.",
+          "direction": "to-source",
+          "answers": [
+            "मैं एक माँ हूँ।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "शराब की एक बूंद भी मत पियो।",
+          "direction": "to-target",
+          "answers": [
+            "Non bere alcool."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sono un animale.",
+          "answers": [
+            "Sono un animale."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi serve del latte.\"",
+          "choices": [
+            "मुझे दूध चाहिए।",
+            "मैं एक माँ हूँ।",
+            "मोटे मत हो जाना।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Noi due siamo amici.",
+          "direction": "to-source",
+          "answers": [
+            "हम दोनो दोस्त है |"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मुझे केक अच्छा लगता है।",
+          "direction": "to-target",
+          "answers": [
+            "Mi piacciono i dolci."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ho preparato la cena.",
+          "answers": [
+            "Ho preparato la cena."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-2",
+      "title": "Phrases 2",
+      "vocabulary": [
+        {
+          "id": "tatoeba-829978",
+          "term": "Abbiamo buone notizie.",
+          "translation": "हमारे पास खुशखबर है।",
+          "attribution": "Tatoeba #829978 by riccioberto; translation #516840 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/829978"
+        },
+        {
+          "id": "tatoeba-1226492",
+          "term": "Va pazzo per la musica.",
+          "translation": "वह संगीत का बहुत शौकीन है।",
+          "attribution": "Tatoeba #1226492 by riccioberto; translation #483039 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1226492"
+        },
+        {
+          "id": "tatoeba-4967805",
+          "term": "Che cosa stai cercando?",
+          "translation": "आप क्या खोज रहें हैं?",
+          "attribution": "Tatoeba #4967805 by Valdast; translation #3620685 by sabretou",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4967805"
+        },
+        {
+          "id": "tatoeba-9788058",
+          "term": "Ha venduto la sua anima?",
+          "translation": "क्या उसने अपनी आत्मा बेच दी?",
+          "attribution": "Tatoeba #9788058 by Balamax; translation #9788078 by Balamax",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/9788058"
+        },
+        {
+          "id": "tatoeba-5778370",
+          "term": "Acquistò un appartamento.",
+          "translation": "उसने एक फ़्लैट ख़रीदा।",
+          "attribution": "Tatoeba #5778370 by Guybrush88; translation #13197760 by ElClonguero",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5778370"
+        },
+        {
+          "id": "tatoeba-1867231",
+          "term": "Io non ho paura di niente.",
+          "translation": "मुझे किसी भी चीज़ से डर नहीं लगता।",
+          "attribution": "Tatoeba #1867231 by sixtynine; translation #1843435 by LanguageExpert",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1867231"
+        },
+        {
+          "id": "tatoeba-1592254",
+          "term": "Non mi piace il cioccolato.",
+          "translation": "मुझे चोकोलेट अच्छी नहीं लगती.",
+          "attribution": "Tatoeba #1592254 by jackhayes; translation #1782145 by tatoebaman",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1592254"
+        },
+        {
+          "id": "tatoeba-928147",
+          "term": "Devi vedere subito un dottore.",
+          "translation": "तुम्हें जल्द-से-जल्द डॉक्टर के पास जाने की ज़रूरत है।",
+          "attribution": "Tatoeba #928147 by riccioberto; translation #486334 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/928147"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Abbiamo buone notizie.\"",
+          "choices": [
+            "हमारे पास खुशखबर है।",
+            "आप क्या खोज रहें हैं?",
+            "वह संगीत का बहुत शौकीन है।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Va pazzo per la musica.",
+          "direction": "to-source",
+          "answers": [
+            "वह संगीत का बहुत शौकीन है।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "आप क्या खोज रहें हैं?",
+          "direction": "to-target",
+          "answers": [
+            "Che cosa stai cercando?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ha venduto la sua anima?",
+          "answers": [
+            "Ha venduto la sua anima?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Acquistò un appartamento.\"",
+          "choices": [
+            "वह संगीत का बहुत शौकीन है।",
+            "उसने एक फ़्लैट ख़रीदा।",
+            "हमारे पास खुशखबर है।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Io non ho paura di niente.",
+          "direction": "to-source",
+          "answers": [
+            "मुझे किसी भी चीज़ से डर नहीं लगता।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मुझे चोकोलेट अच्छी नहीं लगती.",
+          "direction": "to-target",
+          "answers": [
+            "Non mi piace il cioccolato."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Devi vedere subito un dottore.",
+          "answers": [
+            "Devi vedere subito un dottore."
+          ]
+        }
+      ]
+    }
+  ]
+}
