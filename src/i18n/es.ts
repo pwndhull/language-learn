@@ -117,6 +117,7 @@ export const es: Messages = {
   "fb.wrong": "No exactamente. La respuesta es:",
   "fb.matchMistakes": "Hecho, con algunos toques equivocados. Estas parejas volverán más tarde.",
   "fb.again": "Volverás a ver esta antes del final.",
+  "q.retry": "Otra oportunidad con una que fallaste.",
 
   // Results
   "res.lessonDone": "¡Lección completada!",

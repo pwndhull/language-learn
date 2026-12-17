@@ -143,6 +143,8 @@ export function Session({
   };
 
   const instruction = instructionText(q, course, t);
+  // While feedback shows, the question just answered still counts as the current one.
+  const shown = Math.min(answered + (feedback && !entry.retry ? 0 : 1), total);
 
   return (
     <div className="session">
@@ -153,18 +155,18 @@ export function Session({
         <progress
           max={Math.max(total, 1)}
           value={answered}
-          aria-label={t("q.progress", { n: Math.min(answered + 1, total), total })}
+          aria-label={t("q.progress", { n: shown, total })}
         />
         <span className="muted small" aria-hidden="true">
-          {Math.min(answered + 1, total)}/{total}
+          {shown}/{total}
         </span>
       </div>
 
       <form className="question" onSubmit={check} key={entry.key}>
         <h1 className="instruction">{instruction}</h1>
-        {entry.retry && <p className="muted small">{t("fb.again")}</p>}
+        {entry.retry && <p className="muted small">{t("q.retry")}</p>}
         {q.kind === "choice" && (
-          <ChoiceView q={q} course={course} value={value as number | null} onChange={setValue} locked={!!feedback} feedback={feedback} />
+          <ChoiceView q={q} course={course} value={value as number | null} onChange={setValue} onSubmit={() => check()} locked={!!feedback} feedback={feedback} />
         )}
         {q.kind === "type" && (
           <TypeView q={q} course={course} value={(value as string) ?? ""} onChange={setValue} locked={!!feedback} />
@@ -210,6 +212,9 @@ export function Session({
                   <SpeakButton text={feedback.expected} lang={course.target} label={t("common.listen", { text: feedback.expected })} />
                 )}
               </span>
+            )}
+            {feedback.verdict === "wrong" && !entry.retry && q.kind !== "match" && (
+              <span className="small">{t("fb.again")}</span>
             )}
           </div>
           <button type="button" className="button big" ref={continueRef} onClick={next}>
@@ -277,6 +282,7 @@ function ChoiceView({
   course,
   value,
   onChange,
+  onSubmit,
   locked,
   feedback,
 }: {
@@ -284,6 +290,7 @@ function ChoiceView({
   course: Course;
   value: number | null;
   onChange: (v: number) => void;
+  onSubmit: () => void;
   locked: boolean;
   feedback: Feedback | null;
 }) {
@@ -295,12 +302,19 @@ function ChoiceView({
   useEffect(() => {
     if (locked) return;
     const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      // Enter checks the picked answer, unless a button has focus and handles Enter itself.
+      if (e.key === "Enter" && !(e.target instanceof HTMLButtonElement)) {
+        e.preventDefault();
+        onSubmit();
+        return;
+      }
       const n = Number(e.key);
-      if (n >= 1 && n <= q.choices.length && !(e.target instanceof HTMLInputElement)) onChange(n - 1);
+      if (n >= 1 && n <= q.choices.length) onChange(n - 1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [locked, q.choices.length, onChange]);
+  }, [locked, q.choices.length, onChange, onSubmit]);
 
   return (
     <>

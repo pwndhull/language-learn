@@ -59,7 +59,7 @@ describe("completeLesson", () => {
     const d = completeLesson(emptyProgress(), "it-en", "u1/l1", 80, ["ciao", "grazie"], TODAY, KEY);
     expect(d.courses["it-en"].lessons["u1/l1"]).toEqual({ best: 80, stars: 2, attempts: 1, completed: KEY });
     expect(Object.keys(d.courses["it-en"].cards)).toEqual(["ciao", "grazie"]);
-    expect(d.courses["it-en"].cards.ciao).toEqual(newCard("ciao", TODAY));
+    expect(d.courses["it-en"].cards.ciao).toEqual({ ...newCard("ciao", TODAY), due: TODAY + 1 });
     expect(d.lastCourse).toBe("it-en");
     expect(d.xp).toEqual({});
   });
@@ -71,7 +71,7 @@ describe("completeLesson", () => {
     d = completeLesson(d, "it-en", "u1/l1", 50, ["ciao", "sì"], TODAY + 1, "2026-12-18");
     expect(d.courses["it-en"].lessons["u1/l1"]).toEqual({ best: 95, stars: 3, attempts: 2, completed: KEY });
     expect(d.courses["it-en"].cards.ciao).toBe(reviewed);
-    expect(d.courses["it-en"].cards["sì"].due).toBe(TODAY + 1);
+    expect(d.courses["it-en"].cards["sì"].due).toBe(TODAY + 2);
   });
 
   it("clamps scores and does not mutate its input", () => {
@@ -143,7 +143,8 @@ describe("courseStats and weekXp", () => {
     d = completeLesson(d, "c", "u/b", 100, [], TODAY, KEY);
     const mastered: Card = { ...newCard("c", TODAY), interval: 30, reps: 6, due: TODAY + 30 };
     d = { ...d, courses: { c: { ...d.courses.c, cards: { ...d.courses.c.cards, c: mastered } } } };
-    expect(courseStats(d, "c", TODAY)).toEqual({ lessonsDone: 2, wordsLearned: 3, due: 2, mastered: 1 });
+    expect(courseStats(d, "c", TODAY)).toEqual({ lessonsDone: 2, wordsLearned: 3, due: 0, mastered: 1 });
+    expect(courseStats(d, "c", TODAY + 1).due).toBe(2);
     expect(courseStats(d, "missing", TODAY)).toEqual({ lessonsDone: 0, wordsLearned: 0, due: 0, mastered: 0 });
   });
 

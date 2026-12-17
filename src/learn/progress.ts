@@ -123,7 +123,8 @@ export function completeLesson(
   for (const id of itemIds) {
     if (!cards[id]) {
       if (cards === course.cards) cards = { ...cards };
-      cards[id] = newCard(id, today);
+      // Practice just covered these words, so the first review comes tomorrow.
+      cards[id] = { ...newCard(id, today), due: today + 1 };
     }
   }
   return {
