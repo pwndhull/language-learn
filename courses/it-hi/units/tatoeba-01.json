@@ -1,11 +1,11 @@
 {
   "id": "tatoeba-01",
-  "title": "Everyday sentences 1",
-  "description": "Short, real sentences with translations by Tatoeba contributors.",
+  "title": "रोज़मर्रा के वाक्य 1",
+  "description": "छोटे, असली वाक्य, जिनका अनुवाद Tatoeba के योगदानकर्ताओं ने किया है।",
   "lessons": [
     {
       "id": "phrases-1",
-      "title": "Phrases 1",
+      "title": "वाक्यांश 1",
       "vocabulary": [
         {
           "id": "tatoeba-1002333",
@@ -135,7 +135,7 @@
     },
     {
       "id": "phrases-2",
-      "title": "Phrases 2",
+      "title": "वाक्यांश 2",
       "vocabulary": [
         {
           "id": "tatoeba-829978",

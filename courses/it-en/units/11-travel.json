@@ -1,0 +1,82 @@
+{
+  "id": "11-travel",
+  "title": "Travel and the town",
+  "description": "Find places in town, buy train tickets and check in at a hotel.",
+  "lessons": [
+    {
+      "id": "places-in-town",
+      "title": "Places in town",
+      "intro": "Learn each place together with its article, because the article shows the gender: il museo is masculine, la banca is feminine. Before a vowel, il and la both become l': l'albergo.",
+      "vocabulary": [
+        { "id": "u11-la-stazione", "term": "la stazione", "translation": "the station", "alternatives": ["the train station", "the railway station"], "notes": "Feminine, even though it ends in -e." },
+        { "id": "u11-l-albergo", "term": "l'albergo", "translation": "the hotel", "notes": "Masculine. Plural: gli alberghi. L'hotel is also common." },
+        { "id": "u11-il-museo", "term": "il museo", "translation": "the museum", "notes": "Masculine. Plural: i musei." },
+        { "id": "u11-la-farmacia", "term": "la farmacia", "translation": "the pharmacy", "alternatives": ["the chemist", "the chemist's", "the drugstore"], "notes": "Stress on -ci-: far-ma-CI-a. Look for the green cross." },
+        { "id": "u11-il-supermercato", "term": "il supermercato", "translation": "the supermarket", "notes": "Masculine." },
+        { "id": "u11-la-banca", "term": "la banca", "translation": "the bank", "notes": "Feminine. Plural: le banche." },
+        { "id": "u11-la-spiaggia", "term": "la spiaggia", "translation": "the beach", "notes": "Feminine. Plural: le spiagge." },
+        { "id": "u11-il-centro", "term": "il centro", "translation": "the town centre", "alternatives": ["the city centre", "the centre", "the center", "the city center", "downtown"], "notes": "In centro = in or to the centre." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Where do you buy medicine?", "choices": ["la banca", "la farmacia", "la spiaggia", "il museo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Which article goes with \"albergo\"?", "choices": ["il", "la", "l'", "le"], "answer": 2 },
+        { "type": "translate", "prompt": "Where is the hotel?", "direction": "to-target", "answers": ["dov'è l'albergo?", "dove è l'albergo?", "dov'è l'hotel?", "dove è l'hotel?"] },
+        { "type": "translate", "prompt": "Is there a supermarket near here?", "direction": "to-target", "answers": ["c'è un supermercato qui vicino?", "c'è un supermercato qua vicino?", "c'è un supermercato vicino?"] },
+        { "type": "translate", "prompt": "La banca è chiusa.", "direction": "to-source", "answers": ["the bank is closed", "the bank is shut", "the bank's closed"] },
+        { "type": "translate", "prompt": "Il museo è in centro.", "direction": "to-source", "answers": ["the museum is in the centre", "the museum is in the center", "the museum is in the town centre", "the museum is in the town center", "the museum is in the city centre", "the museum is in the city center", "the museum is downtown"] },
+        { "type": "listen", "text": "La spiaggia è vicino all'albergo.", "answers": ["la spiaggia è vicino all'albergo"] },
+        { "type": "listen", "text": "La stazione è lontana.", "answers": ["la stazione è lontana"] }
+      ]
+    },
+    {
+      "id": "tickets-and-trains",
+      "title": "Tickets and trains",
+      "intro": "At the station ask for \"un biglietto\" and say \"solo andata\" (one way) or \"andata e ritorno\" (return). For times, use alle and the hour: il treno parte alle otto (the train leaves at eight), but all'una for one o'clock. Paper tickets for regional trains must be validated in the machine before you get on.",
+      "vocabulary": [
+        { "id": "u11-un-biglietto", "term": "un biglietto", "translation": "a ticket", "notes": "Masculine. Plural: i biglietti." },
+        { "id": "u11-andata-e-ritorno", "term": "andata e ritorno", "translation": "return ticket", "alternatives": ["return", "round trip", "round-trip ticket"], "notes": "Literally: going and return." },
+        { "id": "u11-solo-andata", "term": "solo andata", "translation": "one way", "alternatives": ["single", "single ticket", "one-way ticket"] },
+        { "id": "u11-il-binario", "term": "il binario", "translation": "the platform", "alternatives": ["the track"], "notes": "Dal binario 3 = from platform 3." },
+        { "id": "u11-il-treno", "term": "il treno", "translation": "the train", "notes": "Masculine. Plural: i treni." },
+        { "id": "u11-il-treno-parte-alle-otto", "term": "il treno parte alle otto", "translation": "the train leaves at eight", "alternatives": ["the train departs at eight", "the train leaves at 8"], "notes": "From partire (to leave)." },
+        { "id": "u11-arriva", "term": "arriva", "translation": "it arrives", "alternatives": ["arrives", "he arrives", "she arrives"], "notes": "From arrivare. Il treno arriva alle dieci." },
+        { "id": "u11-in-ritardo", "term": "in ritardo", "translation": "late", "alternatives": ["delayed"], "notes": "Il treno è in ritardo = the train is late." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "You want a return ticket. What do you say?", "choices": ["solo andata", "andata e ritorno", "in ritardo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "What does \"il binario\" mean?", "choices": ["the ticket", "the platform", "the train", "the station"], "answer": 1 },
+        { "type": "translate", "prompt": "A ticket for Florence, please.", "direction": "to-target", "answers": ["un biglietto per Firenze, per favore", "un biglietto per Firenze, per piacere"] },
+        { "type": "translate", "prompt": "The train leaves at nine.", "direction": "to-target", "answers": ["il treno parte alle nove", "il treno parte alle 9"] },
+        { "type": "translate", "prompt": "Da quale binario parte il treno?", "direction": "to-source", "answers": ["which platform does the train leave from?", "what platform does the train leave from?", "from which platform does the train leave?", "from what platform does the train leave?", "which platform does the train depart from?", "what platform does the train depart from?"] },
+        { "type": "translate", "prompt": "Il treno è in ritardo.", "direction": "to-source", "answers": ["the train is late", "the train's late", "the train is delayed", "the train's delayed"] },
+        { "type": "listen", "text": "Due biglietti, andata e ritorno.", "answers": ["due biglietti, andata e ritorno"] },
+        { "type": "listen", "text": "Il treno arriva al binario tre.", "answers": ["il treno arriva al binario tre", "il treno arriva al binario 3"] }
+      ]
+    },
+    {
+      "id": "at-the-hotel",
+      "title": "At the hotel",
+      "intro": "When you arrive, say \"Buongiorno, ho una prenotazione\" and give your name with \"a nome di\" (under the name of). A \"camera doppia\" is a room for two people, often with two beds; for one double bed ask for a \"camera matrimoniale\".",
+      "vocabulary": [
+        { "id": "u11-una-camera-singola", "term": "una camera singola", "translation": "a single room", "notes": "La camera = the room. Also just: una singola." },
+        { "id": "u11-una-camera-doppia", "term": "una camera doppia", "translation": "a double room", "alternatives": ["a twin room", "a room for two"], "notes": "Often two single beds." },
+        { "id": "u11-una-camera-matrimoniale", "term": "una camera matrimoniale", "translation": "a room with a double bed", "alternatives": ["a double room"], "notes": "Matrimoniale = for a couple, with one big bed." },
+        { "id": "u11-ho-una-prenotazione", "term": "ho una prenotazione", "translation": "I have a reservation", "alternatives": ["I have a booking", "I've got a reservation", "I've got a booking"], "notes": "La prenotazione = the reservation." },
+        { "id": "u11-a-nome-di", "term": "a nome di", "translation": "under the name of", "alternatives": ["in the name of"] },
+        { "id": "u11-per-due-notti", "term": "per due notti", "translation": "for two nights", "notes": "La notte, le notti." },
+        { "id": "u11-la-chiave", "term": "la chiave", "translation": "the key", "notes": "Feminine. Plural: le chiavi." },
+        { "id": "u11-la-colazione-e-inclusa", "term": "la colazione è inclusa?", "translation": "is breakfast included?", "notes": "La colazione = breakfast." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you say \"I have a reservation\"?", "choices": ["ho una prenotazione", "ho una camera", "ho una chiave"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "A \"camera matrimoniale\" has...", "choices": ["two single beds", "one double bed", "no bed"], "answer": 1 },
+        { "type": "translate", "prompt": "A single room for two nights, please.", "direction": "to-target", "answers": ["una camera singola per due notti, per favore", "una camera singola per due notti, per piacere", "una singola per due notti, per favore", "una singola per due notti, per piacere"] },
+        { "type": "translate", "prompt": "Is breakfast included?", "direction": "to-target", "answers": ["la colazione è inclusa?", "è inclusa la colazione?"] },
+        { "type": "translate", "prompt": "Ho una prenotazione a nome di Rossi.", "direction": "to-source", "answers": ["I have a reservation under the name of Rossi", "I have a reservation under the name Rossi", "I have a reservation in the name of Rossi", "I have a booking under the name of Rossi", "I have a booking under the name Rossi", "I have a booking in the name of Rossi", "I have a reservation for Rossi", "I have a booking for Rossi", "I've got a reservation under the name Rossi", "I've got a booking under the name Rossi"] },
+        { "type": "translate", "prompt": "Dov'è la chiave?", "direction": "to-source", "answers": ["where is the key?", "where's the key?"] },
+        { "type": "listen", "text": "Vorrei una camera doppia.", "answers": ["vorrei una camera doppia"] },
+        { "type": "listen", "text": "La colazione è inclusa.", "answers": ["la colazione è inclusa"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: New language
+description: Ask for a new course, or offer to help build one
+title: "[New language] "
+labels: ["new language"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Each course pairs a language to learn with the language the learner speaks, for example Italian for Hindi speakers.
+  - type: input
+    id: learn
+    attributes:
+      label: Language to learn
+      placeholder: "Italian"
+    validations:
+      required: true
+  - type: input
+    id: native
+    attributes:
+      label: Language the learners speak
+      placeholder: "Hindi"
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: How would you like to help?
+      options:
+        - I'd just like this course to exist
+        - I can check or correct sentences
+        - I can write lessons
+        - I can translate the app's interface
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Open material you know of (optional)
+      description: |
+        Only material we can reuse: your own writing, public domain, CC BY or CC BY-SA (for example Tatoeba).
+        Non-commercial (NC) or no-derivatives (ND) material can't be used.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

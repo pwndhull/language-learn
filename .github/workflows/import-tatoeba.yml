@@ -1,0 +1,108 @@
+name: Import Tatoeba
+
+# Builds or refreshes a course from Tatoeba sentences and pushes the result to
+# a new branch, tatoeba/<learn>-<native>-<run id>. Open a pull request from
+# that branch to review the sentences before they go live.
+#
+# Run it from the Actions tab: "Import Tatoeba" > "Run workflow".
+# Language codes are the two-letter codes in src/course/languages.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      learn:
+        description: "Language to learn (e.g. it)"
+        required: true
+        default: "it"
+      native:
+        description: "Learner's language, the one translations are in (e.g. hi)"
+        required: true
+      via:
+        description: "Optional bridge language when there are few direct translations (e.g. en)"
+        required: false
+        default: ""
+      count:
+        description: "How many sentences to import"
+        required: true
+        default: "160"
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    env:
+      LEARN: ${{ inputs.learn }}
+      NATIVE: ${{ inputs.native }}
+      VIA: ${{ inputs.via }}
+      COUNT: ${{ inputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Check inputs and look up Tatoeba codes
+        id: codes
+        run: |
+          node --input-type=module <<'JS' >> "$GITHUB_OUTPUT"
+          import { readFileSync } from "node:fs";
+          const { languages } = JSON.parse(readFileSync("src/course/languages.json", "utf8"));
+          const env = process.env;
+          const code = (name, value) => {
+            const lang = languages.find((l) => l.code === value.trim());
+            if (!lang) {
+              console.error(`Unknown ${name} language "${value}". Use a code from src/course/languages.json.`);
+              process.exit(1);
+            }
+            return lang.tatoeba;
+          };
+          if (!/^\d+$/.test(env.COUNT) || Number(env.COUNT) < 8) {
+            console.error(`count must be a whole number of at least 8, got "${env.COUNT}".`);
+            process.exit(1);
+          }
+          console.log(`learn3=${code("learn", env.LEARN)}`);
+          console.log(`native3=${code("native", env.NATIVE)}`);
+          console.log(`via3=${env.VIA.trim() ? code("via", env.VIA) : ""}`);
+          JS
+
+      - name: Download Tatoeba files
+        env:
+          LEARN3: ${{ steps.codes.outputs.learn3 }}
+          NATIVE3: ${{ steps.codes.outputs.native3 }}
+          VIA3: ${{ steps.codes.outputs.via3 }}
+        run: |
+          if [ -n "$VIA3" ]; then
+            bash scripts/download-tatoeba.sh data "$LEARN3" "$NATIVE3" --via "$VIA3"
+          else
+            bash scripts/download-tatoeba.sh data "$LEARN3" "$NATIVE3"
+          fi
+
+      - name: Import
+        run: |
+          args=(--data data --learn "$LEARN" --native "$NATIVE" --count "$COUNT")
+          [ -n "$VIA" ] && args+=(--via "$VIA")
+          node scripts/import-tatoeba.mjs "${args[@]}"
+
+      - run: npm test
+
+      - name: Push to a new branch
+        run: |
+          branch="tatoeba/${LEARN}-${NATIVE}-${GITHUB_RUN_ID}"
+          git add courses
+          if git diff --cached --quiet; then
+            echo "Nothing changed in courses/; no branch pushed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Import Tatoeba sentences for ${LEARN}-${NATIVE}${VIA:+ (via ${VIA})}"
+          git push origin "HEAD:refs/heads/${branch}"
+          {
+            echo "### Pushed \`${branch}\`"
+            echo
+            echo "Open a pull request: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/${GITHUB_REF_NAME}...${branch}?expand=1"
+          } >> "$GITHUB_STEP_SUMMARY"

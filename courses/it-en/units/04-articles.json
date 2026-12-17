@@ -1,0 +1,107 @@
+{
+  "id": "04-articles",
+  "title": "Nouns and articles",
+  "description": "Masculine and feminine nouns, the words for \"the\" and \"a\", and how to make plurals.",
+  "lessons": [
+    {
+      "id": "gender",
+      "title": "Masculine and feminine",
+      "intro": "Every Italian noun is either masculine or feminine. Most nouns ending in -o are masculine (libro) and most ending in -a are feminine (casa). Nouns ending in -e can be either, so learn them together with their article: il cane, la notte.",
+      "vocabulary": [
+        { "id": "u04-libro", "term": "libro", "translation": "book", "notes": "Noun, masculine: il libro, i libri." },
+        { "id": "u04-casa", "term": "casa", "translation": "house", "alternatives": ["home"], "notes": "Noun, feminine: la casa, le case. A casa = at home." },
+        { "id": "u04-ragazzo", "term": "ragazzo", "translation": "boy", "alternatives": ["young man", "boyfriend"], "notes": "Noun, masculine: il ragazzo, i ragazzi." },
+        { "id": "u04-ragazza", "term": "ragazza", "translation": "girl", "alternatives": ["young woman", "girlfriend"], "notes": "Noun, feminine: la ragazza, le ragazze." },
+        { "id": "u04-cane", "term": "cane", "translation": "dog", "notes": "Noun, masculine: il cane, i cani." },
+        { "id": "u04-pane", "term": "pane", "translation": "bread", "notes": "Noun, masculine: il pane." },
+        { "id": "u04-notte", "term": "notte", "translation": "night", "notes": "Noun, feminine: la notte, le notti." },
+        { "id": "u04-chiave", "term": "chiave", "translation": "key", "notes": "Noun, feminine: la chiave, le chiavi." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which noun is feminine?", "choices": ["libro", "casa", "cane", "ragazzo"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "These nouns all end in -e. Which one is masculine?", "choices": ["notte", "chiave", "pane"], "answer": 2 },
+        { "type": "translate", "prompt": "il ragazzo e la ragazza", "direction": "to-source", "answers": ["the boy and the girl"] },
+        { "type": "translate", "prompt": "the house", "direction": "to-target", "answers": ["la casa"] },
+        { "type": "listen", "text": "il libro", "answers": ["il libro"] },
+        { "type": "translate", "prompt": "the dog", "direction": "to-target", "answers": ["il cane"] },
+        { "type": "translate", "prompt": "la chiave", "direction": "to-source", "answers": ["the key"] },
+        { "type": "listen", "text": "La ragazza ha la chiave.", "answers": ["La ragazza ha la chiave."] }
+      ]
+    },
+    {
+      "id": "definite-articles",
+      "title": "The: il, la, l', lo",
+      "intro": "Masculine nouns take il, but lo before s + consonant (lo studente) or z (lo zaino). Feminine nouns take la. Before a vowel, both lo and la shorten to l': l'amico, l'acqua.",
+      "vocabulary": [
+        { "id": "u04-il-treno", "term": "il treno", "translation": "the train", "notes": "Noun, masculine: il treno, i treni." },
+        { "id": "u04-la-pizza", "term": "la pizza", "translation": "the pizza", "notes": "Noun, feminine: la pizza, le pizze." },
+        { "id": "u04-il-gelato", "term": "il gelato", "translation": "the ice cream", "alternatives": ["the gelato"], "notes": "Noun, masculine: il gelato, i gelati." },
+        { "id": "u04-l-amico", "term": "l'amico", "translation": "the friend", "notes": "Noun, masculine: l'amico, gli amici. l' because amico starts with a vowel." },
+        { "id": "u04-l-amica", "term": "l'amica", "translation": "the friend", "alternatives": ["the female friend"], "notes": "Noun, feminine: l'amica, le amiche." },
+        { "id": "u04-l-acqua", "term": "l'acqua", "translation": "the water", "alternatives": ["water"], "notes": "Noun, feminine: l'acqua." },
+        { "id": "u04-lo-studente", "term": "lo studente", "translation": "the student", "notes": "Noun, masculine: lo studente, gli studenti. Lo because of s + consonant. A female student is la studentessa." },
+        { "id": "u04-lo-zaino", "term": "lo zaino", "translation": "the backpack", "alternatives": ["the rucksack", "the schoolbag", "the school bag"], "notes": "Noun, masculine: lo zaino, gli zaini. Lo because of z." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which article goes with \"studente\"?", "choices": ["il", "lo", "la", "l'"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Which article goes with \"acqua\"?", "choices": ["la", "l'", "lo"], "answer": 1 },
+        { "type": "translate", "prompt": "the train", "direction": "to-target", "answers": ["il treno"] },
+        { "type": "translate", "prompt": "lo zaino", "direction": "to-source", "answers": ["the backpack", "the rucksack", "the schoolbag", "the school bag"] },
+        { "type": "listen", "text": "l'amico e l'amica", "answers": ["l'amico e l'amica"] },
+        { "type": "translate", "prompt": "the ice cream and the pizza", "direction": "to-target", "answers": ["il gelato e la pizza"] },
+        { "type": "translate", "prompt": "Lo studente ha fame.", "direction": "to-source", "answers": ["the student is hungry", "the student's hungry"] },
+        { "type": "listen", "text": "Dov'è lo zaino?", "answers": ["Dov'è lo zaino?", "Dove è lo zaino?"] }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "Plurals: i, gli, le",
+      "intro": "To make a plural, -o and -e become -i, and -a becomes -e: libro, libri; cane, cani; casa, case. Il becomes i, lo and masculine l' become gli, and la and feminine l' become le: i libri, gli studenti, le amiche.",
+      "vocabulary": [
+        { "id": "u04-i-libri", "term": "i libri", "translation": "the books", "notes": "Plural of il libro." },
+        { "id": "u04-le-case", "term": "le case", "translation": "the houses", "alternatives": ["the homes"], "notes": "Plural of la casa." },
+        { "id": "u04-i-cani", "term": "i cani", "translation": "the dogs", "notes": "Plural of il cane: -e becomes -i." },
+        { "id": "u04-le-chiavi", "term": "le chiavi", "translation": "the keys", "notes": "Plural of la chiave. Feminine nouns in -e also end in -i." },
+        { "id": "u04-gli-amici", "term": "gli amici", "translation": "the friends", "notes": "Plural of l'amico. Also used for a mixed group of friends." },
+        { "id": "u04-le-amiche", "term": "le amiche", "translation": "the friends", "alternatives": ["the female friends"], "notes": "Plural of l'amica. The h keeps the hard k sound." },
+        { "id": "u04-gli-studenti", "term": "gli studenti", "translation": "the students", "notes": "Plural of lo studente." },
+        { "id": "u04-gli-zaini", "term": "gli zaini", "translation": "the backpacks", "alternatives": ["the rucksacks", "the schoolbags", "the school bags"], "notes": "Plural of lo zaino." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "What is the plural of \"il ragazzo\"?", "choices": ["i ragazzi", "gli ragazzi", "le ragazze", "i ragazzo"], "answer": 0 },
+        { "type": "multiple-choice", "prompt": "What is the plural of \"lo studente\"?", "choices": ["i studenti", "gli studenti", "le studenti"], "answer": 1 },
+        { "type": "translate", "prompt": "the houses", "direction": "to-target", "answers": ["le case"] },
+        { "type": "translate", "prompt": "le chiavi", "direction": "to-source", "answers": ["the keys"] },
+        { "type": "listen", "text": "gli amici e le amiche", "answers": ["gli amici e le amiche"] },
+        { "type": "translate", "prompt": "The dogs are hungry.", "direction": "to-target", "answers": ["i cani hanno fame"] },
+        { "type": "translate", "prompt": "Ci sono tre pizze e due gelati.", "direction": "to-source", "answers": ["there are three pizzas and two ice creams", "there are 3 pizzas and 2 ice creams", "there are three pizzas and two gelatos", "there are three pizzas and two gelati"] },
+        { "type": "listen", "text": "Dove sono le chiavi?", "answers": ["Dove sono le chiavi?"] }
+      ]
+    },
+    {
+      "id": "indefinite-articles",
+      "title": "A, an: un, una, uno, un'",
+      "intro": "For \"a\" or \"an\", masculine nouns take un, or uno before s + consonant or z: uno studente, uno zaino. Feminine nouns take una, which becomes un' before a vowel: un'amica. Masculine un never takes an apostrophe: un amico.",
+      "vocabulary": [
+        { "id": "u04-un-caffe", "term": "un caffè", "translation": "a coffee", "alternatives": ["an espresso"], "notes": "Noun, masculine: il caffè, i caffè (no change in the plural). In Italy un caffè is an espresso." },
+        { "id": "u04-una-birra", "term": "una birra", "translation": "a beer", "notes": "Noun, feminine: la birra, le birre." },
+        { "id": "u04-un-amico", "term": "un amico", "translation": "a friend", "notes": "No apostrophe: masculine un stays un before a vowel." },
+        { "id": "u04-un-amica", "term": "un'amica", "translation": "a friend", "alternatives": ["a female friend"], "notes": "Apostrophe, because una drops its a before a vowel." },
+        { "id": "u04-uno-studente", "term": "uno studente", "translation": "a student", "notes": "Uno before s + consonant." },
+        { "id": "u04-uno-zaino", "term": "uno zaino", "translation": "a backpack", "alternatives": ["a rucksack", "a schoolbag", "a school bag"], "notes": "Uno before z." },
+        { "id": "u04-una-mela", "term": "una mela", "translation": "an apple", "notes": "Noun, feminine: la mela, le mele." },
+        { "id": "u04-un-arancia", "term": "un'arancia", "translation": "an orange", "notes": "Noun, feminine: l'arancia, le arance." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "Which is correct for \"a backpack\"?", "choices": ["un zaino", "uno zaino", "una zaino"], "answer": 1 },
+        { "type": "multiple-choice", "prompt": "Which is correct for \"a friend\" (female)?", "choices": ["un amica", "un'amica", "uno amica"], "answer": 1 },
+        { "type": "translate", "prompt": "a coffee, please", "direction": "to-target", "answers": ["un caffè, per favore", "un caffè, per piacere", "un caffè, per cortesia"] },
+        { "type": "translate", "prompt": "una birra e una mela", "direction": "to-source", "answers": ["a beer and an apple"] },
+        { "type": "listen", "text": "un amico e un'amica", "answers": ["un amico e un'amica"] },
+        { "type": "translate", "prompt": "There is a student here.", "direction": "to-target", "answers": ["c'è uno studente qui", "qui c'è uno studente"] },
+        { "type": "translate", "prompt": "Ho un'arancia.", "direction": "to-source", "answers": ["I have an orange", "I've got an orange", "I have got an orange"] },
+        { "type": "listen", "text": "Una birra e un caffè, per favore.", "answers": ["Una birra e un caffè, per favore."] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "08-are-verbs",
+  "title": "Everyday verbs (-are)",
+  "description": "The present tense of regular -are verbs, your daily routine, and saying no with non.",
+  "lessons": [
+    {
+      "id": "i-you-he-she",
+      "title": "I, you, he and she",
+      "intro": "Regular -are verbs drop -are and add an ending: parlare becomes io parlo, tu parli, lui or lei parla. Subject pronouns are usually left out, because the ending already shows who is speaking. Lei with a capital L is the formal \"you\" and uses the same form: Lei parla.",
+      "vocabulary": [
+        { "id": "u08-parlare", "term": "parlare", "translation": "to speak", "alternatives": ["to talk"], "notes": "Regular -are verb." },
+        { "id": "u08-parlo", "term": "parlo", "translation": "I speak", "alternatives": ["I am speaking", "I'm speaking", "I talk"], "notes": "io parlo. The present also means \"I am speaking\"." },
+        { "id": "u08-parli", "term": "parli", "translation": "you speak", "alternatives": ["you are speaking", "you're speaking", "you talk"], "notes": "tu parli: informal you, one person." },
+        { "id": "u08-parla", "term": "parla", "translation": "he speaks", "alternatives": ["she speaks", "you speak", "he is speaking", "she is speaking"], "notes": "lui/lei parla. Also formal you: Lei parla." },
+        { "id": "u08-abitare", "term": "abitare", "translation": "to live", "notes": "Where you live. Stress on the first syllable: io àbito." },
+        { "id": "u08-abito", "term": "abito", "translation": "I live", "alternatives": ["I am living", "I'm living"], "notes": "a + city (abito a Roma), in + country (abito in Italia)." },
+        { "id": "u08-lavorare", "term": "lavorare", "translation": "to work", "notes": "Regular -are verb: lavoro, lavori, lavora." },
+        { "id": "u08-inglese", "term": "inglese", "translation": "English", "notes": "Languages are lowercase: parlo inglese, parlo italiano." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you say \"I speak\"?", "choices": ["parlo", "parli", "parla"], "answer": 0 },
+        { "type": "translate", "prompt": "I speak Italian", "direction": "to-target", "answers": ["parlo italiano", "io parlo italiano", "parlo l'italiano", "io parlo l'italiano"] },
+        { "type": "translate", "prompt": "abiti a Roma?", "direction": "to-source", "answers": ["do you live in Rome?", "are you living in Rome?", "you live in Rome?"] },
+        { "type": "listen", "text": "Lei lavora a Milano.", "answers": ["lei lavora a Milano"] },
+        { "type": "multiple-choice", "prompt": "Complete: \"Tu ___ inglese.\" (you speak)", "choices": ["parlo", "parli", "parla", "parlano"], "answer": 1 },
+        { "type": "translate", "prompt": "she works in Naples", "direction": "to-target", "answers": ["lavora a Napoli", "lei lavora a Napoli"] },
+        { "type": "translate", "prompt": "Marco parla inglese", "direction": "to-source", "answers": ["Marco speaks English", "Marco is speaking English"] },
+        { "type": "listen", "text": "Abito in Italia.", "answers": ["abito in Italia"] }
+      ]
+    },
+    {
+      "id": "we-you-they",
+      "title": "We, you all and they",
+      "intro": "The plural endings of -are verbs are noi parliamo, voi parlate and loro parlano. In parlano the stress stays on the first syllable: PAR-la-no. Verbs ending in -iare, like mangiare and studiare, never double the i: tu mangi, noi mangiamo, tu studi.",
+      "vocabulary": [
+        { "id": "u08-parliamo", "term": "parliamo", "translation": "we speak", "alternatives": ["we are speaking", "we're speaking", "we talk"], "notes": "noi parliamo. Also means \"let's talk\"." },
+        { "id": "u08-parlate", "term": "parlate", "translation": "you speak", "alternatives": ["you all speak", "you are speaking", "you're speaking"], "notes": "voi parlate: you, more than one person." },
+        { "id": "u08-parlano", "term": "parlano", "translation": "they speak", "alternatives": ["they are speaking", "they're speaking", "they talk"], "notes": "loro parlano. Stress on the first syllable." },
+        { "id": "u08-mangiare", "term": "mangiare", "translation": "to eat", "notes": "-iare verb: mangio, mangi (one i), mangia, mangiamo, mangiate, mangiano." },
+        { "id": "u08-mangiamo", "term": "mangiamo", "translation": "we eat", "alternatives": ["we are eating", "we're eating", "let's eat"], "notes": "noi mangiamo. Also used as \"let's eat\"." },
+        { "id": "u08-studiare", "term": "studiare", "translation": "to study", "notes": "-iare verb: studio, studi, studia, studiamo, studiate, studiano." },
+        { "id": "u08-studiano", "term": "studiano", "translation": "they study", "alternatives": ["they are studying", "they're studying"], "notes": "loro studiano." },
+        { "id": "u08-abitate", "term": "abitate", "translation": "you live", "alternatives": ["you all live"], "notes": "voi abitate. Dove abitate? = Where do you live?" }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you say \"we speak\"?", "choices": ["parlano", "parliamo", "parlate"], "answer": 1 },
+        { "type": "translate", "prompt": "we eat at eight", "direction": "to-target", "answers": ["mangiamo alle otto", "noi mangiamo alle otto", "mangiamo alle 8", "noi mangiamo alle 8"] },
+        { "type": "translate", "prompt": "loro studiano italiano", "direction": "to-source", "answers": ["they study Italian", "they are studying Italian", "they're studying Italian"] },
+        { "type": "listen", "text": "Dove abitate?", "answers": ["dove abitate"] },
+        { "type": "multiple-choice", "prompt": "Complete: \"Voi ___ molto.\" (you all work)", "choices": ["lavoriamo", "lavorate", "lavorano"], "answer": 1 },
+        { "type": "translate", "prompt": "they speak English", "direction": "to-target", "answers": ["parlano inglese", "loro parlano inglese", "parlano l'inglese", "loro parlano l'inglese"] },
+        { "type": "translate", "prompt": "tu mangi la pizza", "direction": "to-source", "answers": ["you eat pizza", "you are eating pizza", "you're eating pizza", "you eat the pizza", "you are eating the pizza", "you're eating the pizza"] },
+        { "type": "listen", "text": "Noi studiamo insieme.", "answers": ["noi studiamo insieme"] }
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "title": "A day in my life",
+      "intro": "Use the present tense for daily habits: la mattina studio, la sera guardo la televisione. La mattina means in the morning, il pomeriggio in the afternoon and la sera in the evening.",
+      "vocabulary": [
+        { "id": "u08-ascoltare", "term": "ascoltare", "translation": "to listen to", "alternatives": ["to listen"], "notes": "No word for \"to\" is needed: ascolto la radio." },
+        { "id": "u08-ascolto-la-musica", "term": "ascolto la musica", "translation": "I listen to music", "alternatives": ["I am listening to music", "I'm listening to music", "I listen to the music"] },
+        { "id": "u08-guardare", "term": "guardare", "translation": "to watch", "alternatives": ["to look at", "to look"], "notes": "No word for \"at\" is needed: guardo il film." },
+        { "id": "u08-guardo-la-televisione", "term": "guardo la televisione", "translation": "I watch television", "alternatives": ["I watch TV", "I am watching television", "I'm watching television", "I am watching TV", "I'm watching TV"], "notes": "Often shortened to la tv (la tivù)." },
+        { "id": "u08-lavoro", "term": "lavoro", "translation": "I work", "alternatives": ["I am working", "I'm working"], "notes": "io lavoro. Also a noun: il lavoro = work, job." },
+        { "id": "u08-la-mattina", "term": "la mattina", "translation": "in the morning", "alternatives": ["the morning"], "notes": "Feminine. Also la mattinata." },
+        { "id": "u08-il-pomeriggio", "term": "il pomeriggio", "translation": "in the afternoon", "alternatives": ["the afternoon"], "notes": "Masculine." },
+        { "id": "u08-la-sera", "term": "la sera", "translation": "in the evening", "alternatives": ["the evening"], "notes": "Feminine. Buonasera = good evening." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "What does \"guardare\" mean?", "choices": ["to watch", "to listen to", "to guard"], "answer": 0 },
+        { "type": "translate", "prompt": "in the morning I work", "direction": "to-target", "answers": ["la mattina lavoro", "la mattina io lavoro", "lavoro la mattina", "io lavoro la mattina"] },
+        { "type": "translate", "prompt": "la sera guardo la televisione", "direction": "to-source", "answers": ["in the evening I watch television", "in the evening I watch TV", "I watch television in the evening", "I watch TV in the evening"] },
+        { "type": "listen", "text": "Il pomeriggio studio in biblioteca.", "answers": ["il pomeriggio studio in biblioteca"] },
+        { "type": "multiple-choice", "prompt": "How do you say \"I listen to music\"?", "choices": ["ascolto la musica", "ascolto a la musica", "ascolti la musica"], "answer": 0 },
+        { "type": "translate", "prompt": "we watch a film", "direction": "to-target", "answers": ["guardiamo un film", "noi guardiamo un film"] },
+        { "type": "translate", "prompt": "mia sorella ascolta la radio", "direction": "to-source", "answers": ["my sister listens to the radio", "my sister is listening to the radio", "my sister listens to radio"] },
+        { "type": "listen", "text": "Mangio alle sette e mezza.", "answers": ["mangio alle sette e mezza", "mangio alle 7 e mezza"] }
+      ]
+    },
+    {
+      "id": "saying-no",
+      "title": "Saying no with non",
+      "intro": "To make a sentence negative, put non right before the verb: parlo tedesco becomes non parlo tedesco. To answer a question, say no and then non: No, non lavoro oggi.",
+      "vocabulary": [
+        { "id": "u08-non", "term": "non", "translation": "not", "alternatives": ["don't", "doesn't"], "notes": "Always goes directly before the verb." },
+        { "id": "u08-no", "term": "no", "translation": "no", "notes": "The answer word. Non makes the verb negative." },
+        { "id": "u08-non-parlo-tedesco", "term": "non parlo tedesco", "translation": "I don't speak German", "alternatives": ["I do not speak German"], "notes": "tedesco = German (language)." },
+        { "id": "u08-non-lavoro-oggi", "term": "non lavoro oggi", "translation": "I'm not working today", "alternatives": ["I am not working today", "I don't work today", "I do not work today"] },
+        { "id": "u08-non-mangiano-carne", "term": "non mangiano carne", "translation": "they don't eat meat", "alternatives": ["they do not eat meat"], "notes": "la carne = meat (feminine)." },
+        { "id": "u08-non-capisco", "term": "non capisco", "translation": "I don't understand", "alternatives": ["I do not understand"], "notes": "capire is an -ire verb, but this phrase is too useful to wait for." },
+        { "id": "u08-anche", "term": "anche", "translation": "also", "alternatives": ["too", "as well"], "notes": "Anch'io = me too." },
+        { "id": "u08-perche", "term": "perché", "translation": "why", "alternatives": ["because"], "notes": "Means both why and because. Note the accent." }
+      ],
+      "exercises": [
+        { "type": "multiple-choice", "prompt": "How do you say \"I don't speak German\"?", "choices": ["parlo non tedesco", "non parlo tedesco", "no parlo tedesco"], "answer": 1 },
+        { "type": "translate", "prompt": "I don't work on Sundays", "direction": "to-target", "answers": ["non lavoro la domenica", "io non lavoro la domenica"] },
+        { "type": "translate", "prompt": "non guardiamo la televisione", "direction": "to-source", "answers": ["we don't watch television", "we don't watch TV", "we do not watch television", "we do not watch TV", "we aren't watching television", "we aren't watching TV", "we're not watching television", "we're not watching TV", "we are not watching television", "we are not watching TV"] },
+        { "type": "listen", "text": "No, non capisco.", "answers": ["no non capisco"] },
+        { "type": "multiple-choice", "prompt": "Make it negative: \"Abito a Roma.\"", "choices": ["Non abito a Roma.", "Abito non a Roma.", "Abito a Roma non."], "answer": 0 },
+        { "type": "translate", "prompt": "she doesn't eat meat", "direction": "to-target", "answers": ["non mangia carne", "lei non mangia carne", "non mangia la carne", "lei non mangia la carne"] },
+        { "type": "translate", "prompt": "perché non studi?", "direction": "to-source", "answers": ["why don't you study?", "why do you not study?", "why aren't you studying?", "why are you not studying?"] },
+        { "type": "listen", "text": "Non ascoltano la radio.", "answers": ["non ascoltano la radio"] }
+      ]
+    }
+  ]
+}
