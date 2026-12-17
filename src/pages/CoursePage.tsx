@@ -1,5 +1,7 @@
 import type { Course } from "../course/types";
 import { href } from "../router";
+import { languageInfo } from "../course/languages";
+import { Credits } from "./Credits";
 
 export function CoursePage({ course }: { course: Course }) {
   return (
@@ -9,6 +11,7 @@ export function CoursePage({ course }: { course: Course }) {
         {course.icon} {course.name} <span className="muted">({course.level})</span>
       </h1>
       <p>{course.description}</p>
+      <p className="muted">Taught in {languageInfo(course.source).name}.</p>
       <ol className="units">
         {course.unitData.map((unit, i) => (
           <li key={unit.id} className="card">
@@ -27,6 +30,7 @@ export function CoursePage({ course }: { course: Course }) {
           </li>
         ))}
       </ol>
+      <Credits credits={course.credits} />
     </>
   );
 }

@@ -23,6 +23,14 @@ export function validateManifest(data: Json, folder: string): string[] {
   if (data.id !== folder) errs.push(`${where}: "id" must equal the folder name "${folder}"`);
   if (!CEFR_LEVELS.includes(data.level as never))
     errs.push(`${where}: "level" must be one of ${CEFR_LEVELS.join(", ")}`);
+  if (data.credits !== undefined) {
+    if (!Array.isArray(data.credits)) errs.push(`${where}: "credits" must be a list`);
+    else
+      data.credits.forEach((c: Json, i: number) => {
+        if (!isObj(c) || !isStr(c.name) || !isStr(c.url) || !isStr(c.license))
+          errs.push(`${where}: credits[${i}] needs "name", "url" and "license"`);
+      });
+  }
   if (!isStrArr(data.units) || data.units.length === 0)
     errs.push(`${where}: "units" must be a non-empty list of unit ids`);
   else if (new Set(data.units).size !== data.units.length)

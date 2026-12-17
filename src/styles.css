@@ -37,3 +37,11 @@ main { max-width: 56rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .vocab { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; }
 .vocab th, .vocab td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 .coming-soon { color: var(--muted); }
+.picker { display: grid; gap: 0.5rem 1rem; grid-template-columns: max-content 1fr; align-items: center; margin: 1rem 0 2rem; }
+.picker select { font: inherit; padding: 0.5rem; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--fg); }
+.picker .button, .picker p { grid-column: 1 / -1; }
+.button { display: inline-block; text-align: center; background: var(--accent); color: #fff; padding: 0.65rem 1rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.attribution { display: block; font-size: 0.75rem; }
+.attribution a { color: var(--muted); }
+.credits { font-size: 0.875rem; margin-top: 2rem; }
+@media (max-width: 30rem) { .picker { grid-template-columns: 1fr; } }

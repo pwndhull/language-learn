@@ -1,0 +1,17 @@
+{
+  "_comment": "Languages the app knows how to name. code: the code used in course folder names. tatoeba: Tatoeba's ISO 639-3 code. Add a line to support a new language.",
+  "languages": [
+    { "code": "en", "tatoeba": "eng", "name": "English", "nativeName": "English" },
+    { "code": "it", "tatoeba": "ita", "name": "Italian", "nativeName": "Italiano", "icon": "🇮🇹" },
+    { "code": "es", "tatoeba": "spa", "name": "Spanish", "nativeName": "Español", "icon": "🇪🇸" },
+    { "code": "fr", "tatoeba": "fra", "name": "French", "nativeName": "Français", "icon": "🇫🇷" },
+    { "code": "de", "tatoeba": "deu", "name": "German", "nativeName": "Deutsch", "icon": "🇩🇪" },
+    { "code": "pt", "tatoeba": "por", "name": "Portuguese", "nativeName": "Português", "icon": "🇵🇹" },
+    { "code": "hi", "tatoeba": "hin", "name": "Hindi", "nativeName": "हिन्दी", "icon": "🇮🇳" },
+    { "code": "ja", "tatoeba": "jpn", "name": "Japanese", "nativeName": "日本語", "icon": "🇯🇵" },
+    { "code": "zh", "tatoeba": "cmn", "name": "Chinese (Mandarin)", "nativeName": "中文", "icon": "🇨🇳" },
+    { "code": "ru", "tatoeba": "rus", "name": "Russian", "nativeName": "Русский", "icon": "🇷🇺" },
+    { "code": "ar", "tatoeba": "ara", "name": "Arabic", "nativeName": "العربية", "icon": "🇸🇦" },
+    { "code": "pa", "tatoeba": "pan", "name": "Punjabi", "nativeName": "ਪੰਜਾਬੀ", "icon": "🇮🇳" }
+  ]
+}
