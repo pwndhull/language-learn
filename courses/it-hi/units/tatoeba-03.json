@@ -1,0 +1,774 @@
+{
+  "id": "tatoeba-03",
+  "title": "रोज़मर्रा के वाक्य 3",
+  "description": "छोटे, असली वाक्य, जिनका अनुवाद Tatoeba के योगदानकर्ताओं ने किया है।",
+  "lessons": [
+    {
+      "id": "phrases-11",
+      "title": "वाक्यांश 11",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1408749",
+          "term": "È uscito.",
+          "translation": "वह बाहर गये है।",
+          "attribution": "Tatoeba #1408749 by Guybrush88; translation #3803352 by sabretou, via English translation #294752 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1408749",
+          "alternatives": [
+            "वे बाहर गये हैं।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1426846",
+          "term": "E quindi?",
+          "translation": "तो क्या?",
+          "attribution": "Tatoeba #1426846 by Guybrush88; translation #4078574 by sabretou, via English translation #1340 by Sbgodin",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1426846",
+          "alternatives": [
+            "तो क्या हुआ?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1488523",
+          "term": "Vivo qui.",
+          "translation": "मैं यहाँ रहता हूं।",
+          "attribution": "Tatoeba #1488523 by Guybrush88; translation #13252771 by atitarev, via English translation #444986 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1488523",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1488524",
+          "term": "Vivo qua.",
+          "translation": "मैं यहाँ रहता हूं।",
+          "attribution": "Tatoeba #1488524 by Guybrush88; translation #13252771 by atitarev, via English translation #444986 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1488524",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1561983",
+          "term": "Per cosa?",
+          "translation": "किस वजह से?",
+          "attribution": "Tatoeba #1561983 by Guybrush88; translation #6830466 by aboi, via English translation #24867 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1561983",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1599153",
+          "term": "Di nuovo?",
+          "translation": "फिर?",
+          "attribution": "Tatoeba #1599153 by Guybrush88; translation #4078452 by sabretou, via English translation #1598991 by marcelostockle",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1599153",
+          "alternatives": [
+            "फिर से?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1673402",
+          "term": "È pronto?",
+          "translation": "क्या आप तैयार हैं?",
+          "attribution": "Tatoeba #1673402 by Guybrush88; translation #4156496 by richke, via English translation #376424 by saeb",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1673402",
+          "alternatives": [
+            "क्या तुम तैयार हो?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1741493",
+          "term": "Alla tua!",
+          "translation": "चियर्स!",
+          "attribution": "Tatoeba #1741493 by Guybrush88; translation #6179114 by fastrizwaan, via English translation #487006 by human600",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1741493",
+          "alternatives": [
+            "वाह-वाह!"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È uscito.\"",
+          "choices": [
+            "वह बाहर गये है।",
+            "तो क्या?",
+            "मैं यहाँ रहता हूं।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "E quindi?",
+          "direction": "to-source",
+          "answers": [
+            "तो क्या?",
+            "तो क्या हुआ?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मैं यहाँ रहता हूं।",
+          "direction": "to-target",
+          "answers": [
+            "Vivo qui."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Vivo qua.",
+          "answers": [
+            "Vivo qua."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Per cosa?\"",
+          "choices": [
+            "किस वजह से?",
+            "तो क्या?",
+            "वह बाहर गये है।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Di nuovo?",
+          "direction": "to-source",
+          "answers": [
+            "फिर?",
+            "फिर से?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "क्या आप तैयार हैं?",
+          "direction": "to-target",
+          "answers": [
+            "È pronto?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Alla tua!",
+          "answers": [
+            "Alla tua!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-12",
+      "title": "वाक्यांश 12",
+      "vocabulary": [
+        {
+          "id": "tatoeba-1814985",
+          "term": "Alla sua!",
+          "translation": "चियर्स!",
+          "attribution": "Tatoeba #1814985 by Guybrush88; translation #6179114 by fastrizwaan, via English translation #487006 by human600",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1814985",
+          "alternatives": [
+            "वाह-वाह!"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1980104",
+          "term": "Sono gay.",
+          "translation": "मैं गे हूँ।",
+          "attribution": "Tatoeba #1980104 by Guybrush88; translation #3645553 by sabretou, via English translation #1022461 by ellasevia",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1980104",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1996806",
+          "term": "Lo lasci.",
+          "translation": "छोड़।",
+          "attribution": "Tatoeba #1996806 by Guybrush88; translation #4081368 by sabretou, via English translation #1954272 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1996806",
+          "alternatives": [
+            "छोड़िए।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1996807",
+          "term": "La lasci.",
+          "translation": "छोड़।",
+          "attribution": "Tatoeba #1996807 by Guybrush88; translation #4081368 by sabretou, via English translation #1954272 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1996807",
+          "alternatives": [
+            "छोड़िए।",
+            "छोड़ दो उसे.",
+            "छोड़ दीजिए उसे."
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1996825",
+          "term": "È strana.",
+          "translation": "अजीब बात है।",
+          "attribution": "Tatoeba #1996825 by Guybrush88; translation #4078415 by sabretou, via English translation #320329 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1996825",
+          "alternatives": [
+            "अजीब हो तुम.",
+            "अजीब हैं आप.",
+            "तुम अजीब हो."
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2086887",
+          "term": "Che cosa?",
+          "translation": "क्या?",
+          "attribution": "Tatoeba #2086887 by hitori37; translation #2666296 by sabretou, via English translation #36088 by brauliobezerra",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2086887",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2234825",
+          "term": "Non rida!",
+          "translation": "हँस मत!",
+          "attribution": "Tatoeba #2234825 by Guybrush88; translation #4107561 by sabretou, via English translation #2234817 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2234825",
+          "alternatives": [
+            "हंसो मत!"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2463885",
+          "term": "È biondo.",
+          "translation": "उसके सुनहरे बाल है।",
+          "attribution": "Tatoeba #2463885 by Guybrush88; translation #2075329 by sabretou, via English translation #528260 by fanty",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2463885",
+          "alternatives": [
+            "उनके सुनहरे बाल हैं।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Alla sua!\"",
+          "choices": [
+            "मैं गे हूँ।",
+            "चियर्स!",
+            "छोड़।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sono gay.",
+          "direction": "to-source",
+          "answers": [
+            "मैं गे हूँ।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "छोड़।",
+          "direction": "to-target",
+          "answers": [
+            "Lo lasci."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "La lasci.",
+          "answers": [
+            "La lasci."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È strana.\"",
+          "choices": [
+            "चियर्स!",
+            "अजीब बात है।",
+            "मैं गे हूँ।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Che cosa?",
+          "direction": "to-source",
+          "answers": [
+            "क्या?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "हँस मत!",
+          "direction": "to-target",
+          "answers": [
+            "Non rida!"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È biondo.",
+          "answers": [
+            "È biondo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-13",
+      "title": "वाक्यांश 13",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2520166",
+          "term": "Mi scusi.",
+          "translation": "माफ़ कीजिए।",
+          "attribution": "Tatoeba #2520166 by Guybrush88; translation #588486 by minshirui, via English translation #433504 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2520166",
+          "alternatives": [
+            "क्षमा कीजिए ।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2534329",
+          "term": "Sta bene?",
+          "translation": "क्या आप ठीक हैं?",
+          "attribution": "Tatoeba #2534329 by Guybrush88; translation #13117115 by atitarev, via English translation #953106 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2534329",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2551864",
+          "term": "Ero nudo.",
+          "translation": "मैं नंगा था।",
+          "attribution": "Tatoeba #2551864 by Guybrush88; translation #3667845 by sabretou, via English translation #2247496 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2551864",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2551866",
+          "term": "Ero nuda.",
+          "translation": "मैं नंगा था।",
+          "attribution": "Tatoeba #2551866 by Guybrush88; translation #3667845 by sabretou, via English translation #2247496 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2551866",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2552757",
+          "term": "Ci credo.",
+          "translation": "मुझे उसमें विश्वास है।",
+          "attribution": "Tatoeba #2552757 by Guybrush88; translation #3638948 by sabretou, via English translation #3374176 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2552757",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2697449",
+          "term": "Io andrò.",
+          "translation": "मैं जाने वाला हूं।",
+          "attribution": "Tatoeba #2697449 by Guybrush88; translation #11371171 by Sorcien, via English translation #1312 by axcutul",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2697449",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2728526",
+          "term": "Io lo so.",
+          "translation": "पता है।",
+          "attribution": "Tatoeba #2728526 by Guybrush88; translation #4638776 by sabretou, via English translation #319990 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2728526",
+          "alternatives": [
+            "मुझे पता है।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-2731143",
+          "term": "Sono Tom.",
+          "translation": "मैं टौम हूँ।",
+          "attribution": "Tatoeba #2731143 by Guybrush88; translation #3788719 by RadiumCat, via English translation #2283732 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2731143",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Mi scusi.\"",
+          "choices": [
+            "माफ़ कीजिए।",
+            "क्या आप ठीक हैं?",
+            "मैं नंगा था।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Sta bene?",
+          "direction": "to-source",
+          "answers": [
+            "क्या आप ठीक हैं?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मैं नंगा था।",
+          "direction": "to-target",
+          "answers": [
+            "Ero nudo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Ero nuda.",
+          "answers": [
+            "Ero nuda."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ci credo.\"",
+          "choices": [
+            "क्या आप ठीक हैं?",
+            "माफ़ कीजिए।",
+            "मुझे उसमें विश्वास है।"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Io andrò.",
+          "direction": "to-source",
+          "answers": [
+            "मैं जाने वाला हूं।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "पता है।",
+          "direction": "to-target",
+          "answers": [
+            "Io lo so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Sono Tom.",
+          "answers": [
+            "Sono Tom."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-14",
+      "title": "वाक्यांश 14",
+      "vocabulary": [
+        {
+          "id": "tatoeba-2929081",
+          "term": "Ha figli?",
+          "translation": "क्या आपके बच्चे हैं?",
+          "attribution": "Tatoeba #2929081 by Guybrush88; translation #4170152 by richke, via English translation #434570 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/2929081",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3179840",
+          "term": "È freddo.",
+          "translation": "ठंड हो रही है।",
+          "attribution": "Tatoeba #3179840 by Guybrush88; translation #483769 by minshirui, via English translation #1813 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3179840",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3372584",
+          "term": "Io resto.",
+          "translation": "मैं रहने वाला हूँ।",
+          "attribution": "Tatoeba #3372584 by Guybrush88; translation #3617261 by sabretou, via English translation #2549072 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3372584",
+          "alternatives": [
+            "मैं रहने वाली हूँ।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3471186",
+          "term": "Non urli.",
+          "translation": "चिल्लाओ मत!",
+          "attribution": "Tatoeba #3471186 by Guybrush88; translation #450312 by minshirui, via English translation #279585 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3471186",
+          "alternatives": [
+            "चिल्लाईए मत।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3480295",
+          "term": "Ho vinto!",
+          "translation": "मैं जीत गया!",
+          "attribution": "Tatoeba #3480295 by Guybrush88; translation #4145126 by sabretou, via English translation #2005192 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3480295",
+          "alternatives": [
+            "मैं जीत गयी!"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3873546",
+          "term": "Tom morì.",
+          "translation": "टॉम मर गया।",
+          "attribution": "Tatoeba #3873546 by Guybrush88; translation #4145130 by sabretou, via English translation #2005188 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3873546",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3883222",
+          "term": "Ce l'hai?",
+          "translation": "आपके पास है?",
+          "attribution": "Tatoeba #3883222 by Guybrush88; translation #3617041 by sabretou, via English translation #2192241 by acbarbosa",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3883222",
+          "alternatives": [
+            "तुम्हारे पास है?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4543176",
+          "term": "Io provo.",
+          "translation": "मैं कोशिश करता हूँ।",
+          "attribution": "Tatoeba #4543176 by Guybrush88; translation #6829744 by aboi, via English translation #20776 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4543176",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ha figli?\"",
+          "choices": [
+            "ठंड हो रही है।",
+            "क्या आपके बच्चे हैं?",
+            "मैं रहने वाला हूँ।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "È freddo.",
+          "direction": "to-source",
+          "answers": [
+            "ठंड हो रही है।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मैं रहने वाला हूँ।",
+          "direction": "to-target",
+          "answers": [
+            "Io resto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Non urli.",
+          "answers": [
+            "Non urli."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ho vinto!\"",
+          "choices": [
+            "ठंड हो रही है।",
+            "मैं जीत गया!",
+            "क्या आपके बच्चे हैं?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Tom morì.",
+          "direction": "to-source",
+          "answers": [
+            "टॉम मर गया।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "आपके पास है?",
+          "direction": "to-target",
+          "answers": [
+            "Ce l'hai?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Io provo.",
+          "answers": [
+            "Io provo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-15",
+      "title": "वाक्यांश 15",
+      "vocabulary": [
+        {
+          "id": "tatoeba-4560065",
+          "term": "Fila via!",
+          "translation": "धत!",
+          "attribution": "Tatoeba #4560065 by Guybrush88; translation #6179156 by fastrizwaan, via English translation #1115430 by Manfredo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4560065",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4560068",
+          "term": "Fili via!",
+          "translation": "धत!",
+          "attribution": "Tatoeba #4560068 by Guybrush88; translation #6179156 by fastrizwaan, via English translation #1115430 by Manfredo",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4560068",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4561877",
+          "term": "È venuto.",
+          "translation": "वे आए।",
+          "attribution": "Tatoeba #4561877 by Guybrush88; translation #6830429 by aboi, via English translation #853153 by piksea",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4561877",
+          "alternatives": [
+            "वह आया।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4564384",
+          "term": "State lì.",
+          "translation": "वहीं रह।",
+          "attribution": "Tatoeba #4564384 by Guybrush88; translation #6830407 by aboi, via English translation #462476 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564384",
+          "alternatives": [
+            "वहीं रहो।",
+            "वहीं रहिए।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4564386",
+          "term": "Resta lì.",
+          "translation": "वहीं रह।",
+          "attribution": "Tatoeba #4564386 by Guybrush88; translation #6830407 by aboi, via English translation #462476 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564386",
+          "alternatives": [
+            "वहीं रहो।",
+            "वहीं रहिए।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4564388",
+          "term": "Resti lì.",
+          "translation": "वहीं रह।",
+          "attribution": "Tatoeba #4564388 by Guybrush88; translation #6830407 by aboi, via English translation #462476 by lukaszpp",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4564388",
+          "alternatives": [
+            "वहीं रहो।",
+            "वहीं रहिए।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4580998",
+          "term": "Si piegò.",
+          "translation": "वह नीचे झुकी।",
+          "attribution": "Tatoeba #4580998 by Guybrush88; translation #455243 by minshirui, via English translation #313646 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4580998",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-5404515",
+          "term": "Era nero.",
+          "translation": "काला था।",
+          "attribution": "Tatoeba #5404515 by dnnywld; translation #3315713 by sabretou, via English translation #2549766 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5404515",
+          "alternatives": [
+            "काली थी।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Fila via!\"",
+          "choices": [
+            "धत!",
+            "धत!",
+            "वे आए।"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "translate",
+          "prompt": "Fili via!",
+          "direction": "to-source",
+          "answers": [
+            "धत!"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "वे आए।",
+          "direction": "to-target",
+          "answers": [
+            "È venuto."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "State lì.",
+          "answers": [
+            "State lì."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Resta lì.\"",
+          "choices": [
+            "धत!",
+            "धत!",
+            "वहीं रह।"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Resti lì.",
+          "direction": "to-source",
+          "answers": [
+            "वहीं रह।",
+            "वहीं रहो।",
+            "वहीं रहिए।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "वह नीचे झुकी।",
+          "direction": "to-target",
+          "answers": [
+            "Si piegò."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Era nero.",
+          "answers": [
+            "Era nero."
+          ]
+        }
+      ]
+    }
+  ]
+}

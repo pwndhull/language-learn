@@ -262,6 +262,482 @@
           ]
         }
       ]
+    },
+    {
+      "id": "phrases-3",
+      "title": "वाक्यांश 3",
+      "vocabulary": [
+        {
+          "id": "tatoeba-930993",
+          "term": "Non hanno una casa dove vivere.",
+          "translation": "उनके पास रहने के लिए कोई घर नहीं है।",
+          "attribution": "Tatoeba #930993 by riccioberto; translation #483781 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/930993"
+        },
+        {
+          "id": "tatoeba-1892218",
+          "term": "Sto pensando di cambiare lavoro.",
+          "translation": "मैं नौकरी बदलने की सोच रही हूँ।",
+          "attribution": "Tatoeba #1892218 by sixtynine; translation #443055 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1892218"
+        },
+        {
+          "id": "tatoeba-1412880",
+          "term": "Non c'erano bambini al parco ieri.",
+          "translation": "कल पार्क में एक भी बच्चा नहीं था।",
+          "attribution": "Tatoeba #1412880 by Guybrush88; translation #516669 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1412880"
+        },
+        {
+          "id": "tatoeba-914316",
+          "term": "Legge il giornale tutte le mattine.",
+          "translation": "वह हर सुबह अखबार पढ़ता है।",
+          "attribution": "Tatoeba #914316 by riccioberto; translation #465656 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/914316"
+        },
+        {
+          "id": "tatoeba-1002616",
+          "term": "Abitiamo nei dintorni della scuola.",
+          "translation": "हम स्कूल के पास रहते हैं।",
+          "attribution": "Tatoeba #1002616 by riccioberto; translation #443156 by minshirui",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1002616"
+        },
+        {
+          "id": "tatoeba-11017439",
+          "term": "Non capisco questo problema di matematica.",
+          "translation": "मैं यह माथ प्रॉब्लम नहीं समझ पाता।",
+          "attribution": "Tatoeba #11017439 by ml_tatoeba; translation #13198558 by ElClonguero",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/11017439"
+        },
+        {
+          "id": "tatoeba-401784",
+          "term": "Lo so.",
+          "translation": "पता है।",
+          "attribution": "Tatoeba #401784 by Pharamp; translation #4638776 by sabretou, via English translation #319990 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/401784",
+          "alternatives": [
+            "मुझे पता है।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1826330",
+          "term": "È gay.",
+          "translation": "वह गे है।",
+          "attribution": "Tatoeba #1826330 by Guybrush88; translation #2081885 by sabretou, via English translation #1764719 by AlanF_US",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826330",
+          "alternatives": [
+            "वे गे हैं।",
+            "वह समलैंगिक है।",
+            "वे समलैंगिक हैं।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Non hanno una casa dove vivere.\"",
+          "choices": [
+            "कल पार्क में एक भी बच्चा नहीं था।",
+            "उनके पास रहने के लिए कोई घर नहीं है।",
+            "मैं नौकरी बदलने की सोच रही हूँ।"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Sto pensando di cambiare lavoro.",
+          "direction": "to-source",
+          "answers": [
+            "मैं नौकरी बदलने की सोच रही हूँ।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "कल पार्क में एक भी बच्चा नहीं था।",
+          "direction": "to-target",
+          "answers": [
+            "Non c'erano bambini al parco ieri."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Legge il giornale tutte le mattine.",
+          "answers": [
+            "Legge il giornale tutte le mattine."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Abitiamo nei dintorni della scuola.\"",
+          "choices": [
+            "उनके पास रहने के लिए कोई घर नहीं है।",
+            "मैं नौकरी बदलने की सोच रही हूँ।",
+            "हम स्कूल के पास रहते हैं।"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non capisco questo problema di matematica.",
+          "direction": "to-source",
+          "answers": [
+            "मैं यह माथ प्रॉब्लम नहीं समझ पाता।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "पता है।",
+          "direction": "to-target",
+          "answers": [
+            "Lo so."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È gay.",
+          "answers": [
+            "È gay."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-4",
+      "title": "वाक्यांश 4",
+      "vocabulary": [
+        {
+          "id": "tatoeba-3140030",
+          "term": "E Tom?",
+          "translation": "टॉम का क्या?",
+          "attribution": "Tatoeba #3140030 by Guybrush88; translation #4080248 by sabretou, via English translation #2735056 by Hybrid",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3140030",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4965601",
+          "term": "E noi?",
+          "translation": "हमारा क्या?",
+          "attribution": "Tatoeba #4965601 by Guybrush88; translation #3535923 by nurendra, via English translation #1542297 by Spamster",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4965601",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-5283288",
+          "term": "È ora.",
+          "translation": "समय हो गया है।",
+          "attribution": "Tatoeba #5283288 by Guybrush88; translation #3616906 by sabretou, via English translation #2123574 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5283288",
+          "alternatives": [
+            "वक़्त हो गया है।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-5293584",
+          "term": "È Tom?",
+          "translation": "वह टॉम है?",
+          "attribution": "Tatoeba #5293584 by Guybrush88; translation #2072081 by sabretou, via English translation #1886899 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5293584",
+          "alternatives": [
+            "वे टॉम हैं?",
+            "क्या वह टॉम है?",
+            "क्या वे टॉम हैं?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-4389",
+          "term": "Ti amo.",
+          "translation": "मुझे तुमसे प्यार है।",
+          "attribution": "Tatoeba #4389 by Pharamp; translation #3223740 by anubhav93, via English translation #1434 by awael58",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/4389",
+          "alternatives": [
+            "मैं आपसे प्यार करता हूँ।",
+            "मैं आपसे प्यार करती हूँ।",
+            "मैं तुमसे प्यार करती हूँ।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-376606",
+          "term": "Non so.",
+          "translation": "नहीं पता।",
+          "attribution": "Tatoeba #376606 by Pharamp; translation #8879544 by simranbansal, via English translation #4422211 by emmarghx",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/376606",
+          "alternatives": [
+            "मुझे नहीं पता।",
+            "मुझे नहीं मालूम।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-380194",
+          "term": "Vi amo.",
+          "translation": "मुझे तुमसे प्यार है।",
+          "attribution": "Tatoeba #380194 by Pharamp; translation #3223740 by anubhav93, via English translation #1434 by awael58",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/380194",
+          "alternatives": [
+            "मैं आपसे प्यार करता हूँ।",
+            "मैं आपसे प्यार करती हूँ।",
+            "मैं तुमसे प्यार करती हूँ।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-628785",
+          "term": "È vero!",
+          "translation": "ठीक!",
+          "attribution": "Tatoeba #628785 by rado; translation #6179118 by fastrizwaan, via English translation #628213 by Eldad",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/628785",
+          "alternatives": [
+            "सही!"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"E Tom?\"",
+          "choices": [
+            "समय हो गया है।",
+            "टॉम का क्या?",
+            "हमारा क्या?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "E noi?",
+          "direction": "to-source",
+          "answers": [
+            "हमारा क्या?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "समय हो गया है।",
+          "direction": "to-target",
+          "answers": [
+            "È ora."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È Tom?",
+          "answers": [
+            "È Tom?"
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"Ti amo.\"",
+          "choices": [
+            "हमारा क्या?",
+            "टॉम का क्या?",
+            "मुझे तुमसे प्यार है।"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Non so.",
+          "direction": "to-source",
+          "answers": [
+            "नहीं पता।",
+            "मुझे नहीं पता।",
+            "मुझे नहीं मालूम।"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मुझे तुमसे प्यार है।",
+          "direction": "to-target",
+          "answers": [
+            "Vi amo."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È vero!",
+          "answers": [
+            "È vero!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-5",
+      "title": "वाक्यांश 5",
+      "vocabulary": [
+        {
+          "id": "tatoeba-776976",
+          "term": "La amo.",
+          "translation": "मुझे तुमसे प्यार है।",
+          "attribution": "Tatoeba #776976 by remod; translation #3223740 by anubhav93, via English translation #1434 by awael58",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/776976",
+          "alternatives": [
+            "मैं आपसे प्यार करता हूँ।",
+            "मैं आपसे प्यार करती हूँ।",
+            "मैं तुमसे प्यार करती हूँ।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-990269",
+          "term": "Chi sa?",
+          "translation": "कौन जाने?",
+          "attribution": "Tatoeba #990269 by Guybrush88; translation #505387 by minshirui, via English translation #276369 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/990269",
+          "alternatives": [
+            "किसे पता है?",
+            "किसको पता है?",
+            "किसे मालूम है?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1255444",
+          "term": "È alto?",
+          "translation": "क्या वह लंबा है?",
+          "attribution": "Tatoeba #1255444 by Guybrush88; translation #6825097 by basim14, via English translation #302406 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1255444",
+          "alternatives": [
+            "क्या वो लंबा है?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-1826333",
+          "term": "È gaio.",
+          "translation": "वह गे है।",
+          "attribution": "Tatoeba #1826333 by Guybrush88; translation #2081885 by sabretou, via English translation #1764719 by AlanF_US",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/1826333",
+          "alternatives": [
+            "वे गे हैं।",
+            "वह समलैंगिक है।",
+            "वे समलैंगिक हैं।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-3002044",
+          "term": "È Tony.",
+          "translation": "वह टोनी है।",
+          "attribution": "Tatoeba #3002044 by Guybrush88; translation #3621528 by sabretou, via English translation #292177 by CN",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/3002044",
+          "alternatives": [
+            "यह टोनी है।"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-5313147",
+          "term": "Tom sa?",
+          "translation": "टॉम को पता है?",
+          "attribution": "Tatoeba #5313147 by Guybrush88; translation #3673107 by sabretou, via English translation #1886024 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/5313147",
+          "alternatives": [
+            "क्या टॉम को पता है?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-335154",
+          "term": "Ho riso.",
+          "translation": "मैं हँसा।",
+          "attribution": "Tatoeba #335154 by axcutul; translation #588494 by minshirui, via English translation #258713 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/335154",
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        },
+        {
+          "id": "tatoeba-373325",
+          "term": "Come va?",
+          "translation": "कैसे हो?",
+          "attribution": "Tatoeba #373325 by Guybrush88; translation #10979871 by glitter23, via English translation #373320 by CK",
+          "sourceUrl": "https://tatoeba.org/en/sentences/show/373325",
+          "alternatives": [
+            "तू कैसा है?",
+            "तू कैसी है?",
+            "आप कैसे हो?"
+          ],
+          "notes": "अंग्रेज़ी के ज़रिए अनुवादित"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple-choice",
+          "prompt": "\"La amo.\"",
+          "choices": [
+            "क्या वह लंबा है?",
+            "मुझे तुमसे प्यार है।",
+            "कौन जाने?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "translate",
+          "prompt": "Chi sa?",
+          "direction": "to-source",
+          "answers": [
+            "कौन जाने?",
+            "किसे पता है?",
+            "किसको पता है?",
+            "किसे मालूम है?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "क्या वह लंबा है?",
+          "direction": "to-target",
+          "answers": [
+            "È alto?"
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "È gaio.",
+          "answers": [
+            "È gaio."
+          ]
+        },
+        {
+          "type": "multiple-choice",
+          "prompt": "\"È Tony.\"",
+          "choices": [
+            "कौन जाने?",
+            "मुझे तुमसे प्यार है।",
+            "वह टोनी है।"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "translate",
+          "prompt": "Tom sa?",
+          "direction": "to-source",
+          "answers": [
+            "टॉम को पता है?",
+            "क्या टॉम को पता है?"
+          ]
+        },
+        {
+          "type": "translate",
+          "prompt": "मैं हँसा।",
+          "direction": "to-target",
+          "answers": [
+            "Ho riso."
+          ]
+        },
+        {
+          "type": "listen",
+          "text": "Come va?",
+          "answers": [
+            "Come va?"
+          ]
+        }
+      ]
     }
   ]
 }
